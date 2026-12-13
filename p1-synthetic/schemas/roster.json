@@ -1,0 +1,48 @@
+{
+  "entities": [
+    {
+      "id": "ALPHA",
+      "parent": null
+    },
+    {
+      "id": "BETA",
+      "parent": "ALPHA"
+    },
+    {
+      "id": "GAMMA",
+      "parent": null
+    }
+  ],
+  "timeline": [
+    {
+      "at": 0,
+      "event": "INITIAL",
+      "entity": "ALPHA",
+      "cell": "WEST.HUB"
+    },
+    {
+      "at": 0,
+      "event": "INITIAL",
+      "entity": "GAMMA",
+      "cell": "EAST.DOCK"
+    },
+    {
+      "at": 1,
+      "event": "ARRIVE",
+      "entity": "BETA",
+      "cell": "EAST.GATE"
+    },
+    {
+      "at": 2,
+      "event": "WITHDRAW",
+      "entity": "GAMMA",
+      "cell": null
+    },
+    {
+      "at": 3,
+      "event": "RETURN",
+      "entity": "GAMMA",
+      "cell": "EAST.DOCK"
+    }
+  ]
+}

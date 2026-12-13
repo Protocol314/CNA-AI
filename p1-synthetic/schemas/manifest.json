@@ -1,0 +1,18 @@
+{
+  "schema": "slice.sources/1",
+  "profile": "DEV-SLICE",
+  "sources": [
+    {
+      "id": "geography",
+      "kind": "SYNTHETIC",
+      "status": "APPROVED",
+      "sha256": "a8a40038f6174022ce7020576f1f2ec66d924457e5fef2ebea964a32b8db508c"
+    },
+    {
+      "id": "roster",
+      "kind": "SYNTHETIC",
+      "status": "APPROVED",
+      "sha256": "223fe88491f9634fb11e5a1b1c9fcdbdd4ad25aa3af97c63f3ea75fb8c4c79b7"
+    }
+  ]
+}

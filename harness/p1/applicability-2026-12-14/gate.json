@@ -1,0 +1,30 @@
+{
+  "id": "AP-01",
+  "date_kst": "2026-12-14",
+  "source_lock_sha256": "a27d73d36c40273629647c8aee60d1f8dfc4b8d0679af3be79736764d393248c",
+  "scope": "CORE_10_PRIVATE",
+  "authority": "USER_ATTESTED",
+  "user_statement_ko": "비공개 전사·변환·로컬 시뮬레이션까지 권한 보유, 공개·배포 제외",
+  "independent_license_verified": false,
+  "task": "REVIEW_ONLY",
+  "private_use": ["review", "transcription", "conversion", "local_simulation"],
+  "excluded": ["publication", "redistribution"],
+  "not_in_scope": ["other_sources", "third_party_transfer", "external_model_execution", "P2"],
+  "source_reviewed": 0,
+  "canonical_patches": 0,
+  "originals_imported": 0,
+  "games_played": 0,
+  "gates": {
+    "P0": "PARTIAL",
+    "P1_SYNTHETIC": "PASS",
+    "P1_PRIVATE_SOURCE_REVIEW": "READY",
+    "P1_PRIVATE_STAGING_RIGHTS": "USER_CONFIRMED",
+    "P1_DIRECT_IMPORT": "BLOCKED",
+    "P1_VERIFIED_ORIGINAL_DATA": "BLOCKED",
+    "FULL-STRICT": "BLOCKED",
+    "FULL-ADJUDICATED": "BLOCKED",
+    "seat_isolation": "UNRESTRICTED",
+    "competitive": "BLOCKED",
+    "P2": "NOT_STARTED"
+  }
+}

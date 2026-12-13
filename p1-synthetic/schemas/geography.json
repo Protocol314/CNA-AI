@@ -1,0 +1,29 @@
+{
+  "cells": [
+    {
+      "id": "WEST.HUB",
+      "neighbors": [
+        "EAST.GATE"
+      ]
+    },
+    {
+      "id": "WEST.GATE",
+      "neighbors": [
+        "WEST.HUB",
+        "EAST.DOCK"
+      ]
+    },
+    {
+      "id": "EAST.DOCK",
+      "neighbors": [
+        "WEST.GATE"
+      ]
+    }
+  ],
+  "aliases": [
+    {
+      "alias": "EAST.GATE",
+      "target": "WEST.GATE"
+    }
+  ]
+}

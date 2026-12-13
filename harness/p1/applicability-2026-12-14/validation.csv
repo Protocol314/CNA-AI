@@ -1,0 +1,13 @@
+id,scope,existing_evidence,strict_status,holds,acceptance
+V01,P0/P1,PRIVATE_AUDIT_ONLY,BLOCKED,H01 H02 H03 H04 H05 H06,판본과 원본·정오표 해시 고정 및 면·셀·각주·선행값 이중 대조. 지도·편제 완전성 및 중복면 제외 확인
+V02,P2-P4,NOT_RUN,NOT_RUN,H02 H03 H05,세 모듈의 GT·OS·단계·반응·반복 순서와 전환 전후 사건 전수 대조
+V03,P1-P4,SYNTHETIC_ONLY,NOT_RUN,H04 H05 H06,단위별 정확 수치·반올림·최솟값·최댓값·표 경계와 판독 실패 차단
+V04,P1-P4,SYNTHETIC_ONLY,NOT_RUN,H01 H02 H03 H05 H06,시점별 별칭·배치·소속·배속과 상한 검증. 순환·중복·허용되지 않은 음수·손실 원인 누락 방지
+V05,P2-P4,NOT_RUN,NOT_RUN,H02 H03 H04 H05,GT1/OS1 상태와 GT111/OS3 종결 및 양측 조기 종료 경계·지속 기간·결측·종료 후 거부 대조
+V06,P1/P5,SYNTHETIC_ONLY,NOT_RUN,H02 H03,좌석 인증 및 단계·대상·역할·결정창 검증. 과거 버전·명령 재전송·잘못된 형식 거부와 원자성 확인
+V07,P1-P4,SYNTHETIC_ONLY,NOT_RUN,H05,고정 시험 벡터와 규칙별 범위·분포·횟수·순서 및 거부 비소비·재개 동치 검증
+V08,P5/P6,NOT_RUN,NOT_RUN,,2~10명과 분할 2704개에 대한 권한 및 팀 충돌·시간 초과·재할당 검증
+V09,P5/P6,UNRESTRICTED,BLOCKED,,좌석별 원본·시드·상대 정보·검증 파일 접근과 오류 경로 유출 차단 및 주입 텍스트 거부 확인
+V10,P1/P6,SYNTHETIC_ONLY,NOT_RUN,H05,고정 판본·자료·규칙·빌드에서 원명령·시드 재실행. 사건·난수·최종 해시와 독립 기대값 대조 및 변조·누락·재정렬 탐지
+V11,P1/P6/P9,SYNTHETIC_ONLY,NOT_RUN,,장기 실행·디스크 고갈·장애 복원·부분 파일·중복 작성·임대 만료·재시도 및 화면 유무에 따른 사건 동치 확인
+V12,P6-P9,NOT_RUN,BLOCKED,,실패 포함 전수 분모·오라클·대체 정책·프로필·실시간과 게임 내 시간·기록 자격 분리
