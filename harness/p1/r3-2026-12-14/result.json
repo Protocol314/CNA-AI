@@ -1,0 +1,154 @@
+{
+  "id": "P1-R3",
+  "date_kst": "2026-12-14",
+  "phase": "PARTIAL",
+  "archive": "review-003",
+  "anchor": "1aee0ea4822661165452a189613eee5b419ce895d56659e685ed46aa1760b551",
+  "applied": 0,
+  "errata": {
+    "applied": 0,
+    "candidate_scope": "TEXT_ONLY",
+    "coded_agreement": 92,
+    "groups": {
+      "ADD": 19,
+      "COUNTER": 6,
+      "SEP": 69
+    },
+    "open_comparisons": [
+      "SEP-005-1",
+      "SEP-007-1",
+      "SEP-009-1",
+      "SEP-011-1",
+      "SEP-012-1",
+      "SEP-016-1",
+      "SEP-068-1",
+      "SEP-083-1",
+      "SEP-087-1",
+      "ADD-13"
+    ],
+    "ordered": 94,
+    "statuses": {
+      "DIFFERENT": 25,
+      "DISPUTED": 2,
+      "EXTEND": 59,
+      "RELATED": 8
+    }
+  },
+  "first_subjects": {
+    "FIRST_SUBJECT": 26
+  },
+  "game_ready": false,
+  "holds": {
+    "H01": "UNRESOLVED",
+    "H02": "UNRESOLVED",
+    "H03": "UNRESOLVED",
+    "H04": "UNRESOLVED",
+    "H05": "UNRESOLVED",
+    "H06": "UNRESOLVED"
+  },
+  "identity": {
+    "agreed": 76,
+    "automatic_propagations": 0,
+    "conditional_events": 6,
+    "cw_marker_coverage": {
+      "HELD": 1,
+      "LINKED_SAMPLE": 21,
+      "UNLINKED": 26
+    },
+    "date_review": {
+      "FORMATION_ONLY": 1,
+      "SCHEDULE_FIRST": 3
+    },
+    "events": {
+      "arrive": 25,
+      "initial": 15,
+      "return": 9,
+      "withdraw": 15
+    },
+    "held": {
+      "HQ_DATE_NOT_INFERRED": 1,
+      "NO_EXPLICIT_PREVIOUS_WD": 2,
+      "REPLACEMENT_NOT_ARRIVAL": 1
+    },
+    "id_status": {
+      "CONDITIONAL": 2,
+      "REFERENCE": 38
+    },
+    "ids": {
+      "AX": 18,
+      "CW": 22
+    },
+    "mixed_coverage": 1,
+    "uncertain": [
+      "C6.3"
+    ]
+  },
+  "map": {
+    "access": "BLOCKED",
+    "by_row": {
+      "ALIAS": 5,
+      "HOLD": 28,
+      "OPEN_PAIR": 1,
+      "PROVISIONAL_ADJACENCY": 4
+    },
+    "by_status": {
+      "DISPUTED": 2,
+      "INCOMPLETE": 34,
+      "SUPPORTED": 14
+    },
+    "fields": {
+      "closure": 39,
+      "digits": 23,
+      "surface": 50
+    },
+    "prior_differences": 4,
+    "probes": 50,
+    "rows": 38
+  },
+  "operation": "verify",
+  "pages_including_prior": 86,
+  "printed_backrefs": 2,
+  "profile": "PRIVATE-STAGING",
+  "sources": 8,
+  "strict": "BLOCKED",
+  "verify": "python -I -B -X utf8 p1-r3/cli.py verify --anchor 1aee0ea4822661165452a189613eee5b419ce895d56659e685ed46aa1760b551",
+  "previous_anchor": "430e8690ee87fa8f88d5446696909f6245f38ce9fbbf4b851c9f2637036fb077",
+  "authority": "PROJECT_ONLY",
+  "distribution": "EXCLUDED",
+  "source_reviewed": 0,
+  "full_adjudicated": "BLOCKED",
+  "games": 0,
+  "seat_isolation": "UNRESTRICTED",
+  "model": "gpt-6.3-astra",
+  "readers": [
+    "r3ea",
+    "r3eb",
+    "r3m",
+    "r3o",
+    "r3wd",
+    "root"
+  ],
+  "reviewers": [
+    "r3check",
+    "r3qa"
+  ],
+  "model_metering": null,
+  "unit_tests": {
+    "new": 45,
+    "r2": 52,
+    "r1": 48,
+    "synthetic": 45,
+    "applicability": 14
+  },
+  "coverage": {
+    "prior_linked": 45,
+    "r1": 3,
+    "r2": 10,
+    "r3": 94,
+    "unvisited": 0,
+    "r3_followup": 10,
+    "approved_changes": 0
+  },
+  "ruleset_hash": null,
+  "commit": null
+}

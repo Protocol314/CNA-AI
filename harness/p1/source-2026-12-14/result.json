@@ -1,0 +1,52 @@
+{
+  "id": "P1-R1",
+  "date_kst": "2026-12-14",
+  "type": "PRIVATE_REVIEW",
+  "agreed": 22,
+  "anchor": "d3d9bee40aaac68e27382145f4a54548966e0293a8e760a24d7f3f1ef52dd822",
+  "applied": 0,
+  "archive": "review-001",
+  "correction_candidates": 3,
+  "history_hash": "02e559172e92b67787eea4b4fbabb22e651893329c3b15defc1eba6662cf3f0c",
+  "map": {
+    "aliases": 0,
+    "blocked": 3,
+    "candidates": 1,
+    "edges": 1,
+    "positions": 4
+  },
+  "opening_events": 5,
+  "profile": "PRIVATE-STAGING",
+  "schedule_events": 7,
+  "scope": "f4a616915b2d48116ce6a135866a993cdc4032da514db256029118577323194a",
+  "sources": 5,
+  "state_hash": "293d806b255565ef7651fd450ee88883b83e1cb8a886bc86918bb85da301685a",
+  "strict": "BLOCKED",
+  "opening_history_hash": "5f859975743be843c3d123bc44df01f23a9bd76fc79ac4420448949bc2873cfa",
+  "opening_state_hash": "8d9e1aa540ac8501c5d9e9d93161b41364781631adf6ba8f1f1a3793504cf68f",
+  "unit_tests": {
+    "new": 48,
+    "synthetic": 45,
+    "applicability": 14
+  },
+  "source_pages": 11,
+  "reader_counts": {
+    "A": 22,
+    "B": 22
+  },
+  "unresolved_holds": [
+    "H01",
+    "H02",
+    "H03",
+    "H04",
+    "H05",
+    "H06"
+  ],
+  "source_reviewed": 0,
+  "game_ready": false,
+  "distribution": "EXCLUDED",
+  "full_adjudicated": "BLOCKED",
+  "seat_isolation": "UNRESTRICTED",
+  "games": 0,
+  "verify": "python -I -B -X utf8 p1-source/cli.py verify review-001 --anchor d3d9bee40aaac68e27382145f4a54548966e0293a8e760a24d7f3f1ef52dd822"
+}

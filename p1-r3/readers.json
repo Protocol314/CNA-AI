@@ -1,0 +1,18 @@
+{
+  "A": {
+    "errata": "1222b9752020e5a7c5582818a71fb62ba6ac58291cad8b256bd35ca92836a1c6"
+  },
+  "B": {
+    "errata": "02f22d1c702695842dd3334bd45f2a92772ba3167ab1161173e447409fbf8553"
+  },
+  "M": {
+    "maps": "240026090e07a02385e53b30ac3d2a27d6cff87db109ca3904c5c6b6607bdfa1"
+  },
+  "O": {
+    "roster": "83906583b1b56f9bdedefa0f0d1fb699fdc2dae913536b8efa7283f161831f7b"
+  },
+  "R": {
+    "maps": "15a79b44a3c2ff3039266c1d26315dfeb0293095df588b305af177252fc9d7f3",
+    "roster": "8444aa26040763f18bdf14dbbbd1785b16fb041004921c256be90b4114d1e4af"
+  }
+}

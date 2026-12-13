@@ -1,0 +1,12 @@
+{
+  "A": {
+    "seams": "18b93bb748fdbb6ed08a42a0a8c2d580f090d663a568f5a084ed3587294a4aeb",
+    "roster": "d7179d4495d78bf92987aa65b450c567e3f6941d0b061dab5df333737dd86f59",
+    "errata": "dc7e891f3d57ccaa8c4b214d88e6a185704f02f069941f40e292af2ba1da7d29"
+  },
+  "B": {
+    "seams": "5eefc4ebdb06e29d6b930bf88b9caa3fb3a6443b2753c541aacd5cf6fa9916a7",
+    "roster": "e4f8f712839cde96533ad71de9dad2e52390d9891ad78fbd785485cf529050af",
+    "errata": "5714d26934a505fd02bcd2705d622012f5ee9d6a74b68f0bee2f3286554212d9"
+  }
+}

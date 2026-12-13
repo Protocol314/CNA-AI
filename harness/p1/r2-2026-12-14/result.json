@@ -1,0 +1,204 @@
+{
+  "id": "P1-R2",
+  "date_kst": "2026-12-14",
+  "phase": "PARTIAL",
+  "archive": "review-002",
+  "anchor": "430e8690ee87fa8f88d5446696909f6245f38ce9fbbf4b851c9f2637036fb077",
+  "applied": 0,
+  "context": {
+    "CHART_RENUMBERING": 1,
+    "CONFLICT_WITH_NEIGHBORING_TEXT": 1,
+    "NOT_ADJUDICATED": 4,
+    "PARTIAL_CLAUSE": 2,
+    "RELATED_CORRECTION": 1,
+    "UNRESOLVED_TARGET": 1
+  },
+  "coverage": {
+    "R1": 3,
+    "R2_checked": 10,
+    "prior_linked": 45,
+    "remaining": 94,
+    "routes": 152
+  },
+  "errata": {
+    "CANDIDATE": 10
+  },
+  "holds": {
+    "H01": "UNRESOLVED",
+    "H02": "UNRESOLVED",
+    "H03": "UNRESOLVED",
+    "H04": "UNRESOLVED",
+    "H05": "UNRESOLVED",
+    "H06": "UNRESOLVED"
+  },
+  "joins": {
+    "AB": {
+      "issues": {
+        "UNREADABLE": 21
+      },
+      "matched": 159,
+      "rows": 60,
+      "statuses": {
+        "COAST": 1,
+        "OPEN_PAIR": 20,
+        "OUTSIDE": 3,
+        "PROVISIONAL_ADJACENCY": 21,
+        "UNREADABLE": 15
+      }
+    },
+    "BC": {
+      "issues": {
+        "UNREADABLE": 12
+      },
+      "matched": 168,
+      "rows": 60,
+      "statuses": {
+        "ALIAS": 2,
+        "CHECK_CLOSURE": 1,
+        "COAST": 2,
+        "OPEN_PAIR": 13,
+        "OUTSIDE": 9,
+        "PROVISIONAL_ADJACENCY": 24,
+        "UNREADABLE": 9
+      }
+    },
+    "CD": {
+      "issues": {
+        "UNREADABLE": 6
+      },
+      "matched": 174,
+      "rows": 60,
+      "statuses": {
+        "ALIAS": 16,
+        "COAST": 3,
+        "OUTSIDE": 18,
+        "PROVISIONAL_ADJACENCY": 19,
+        "UNREADABLE": 4
+      }
+    },
+    "DE": {
+      "issues": {
+        "UNREADABLE": 10
+      },
+      "matched": 170,
+      "rows": 60,
+      "statuses": {
+        "ALIAS": 7,
+        "COAST": 2,
+        "OPEN_PAIR": 2,
+        "OUTSIDE": 27,
+        "PROVISIONAL_ADJACENCY": 13,
+        "UNREADABLE": 9
+      }
+    }
+  },
+  "map": {
+    "issues": {
+      "UNREADABLE": 49
+    },
+    "matched": 671,
+    "rows": 240,
+    "statuses": {
+      "ALIAS": 25,
+      "CHECK_CLOSURE": 1,
+      "COAST": 8,
+      "OPEN_PAIR": 35,
+      "OUTSIDE": 57,
+      "PROVISIONAL_ADJACENCY": 77,
+      "UNREADABLE": 37
+    }
+  },
+  "operation": "verify",
+  "pages": 32,
+  "profile": "PRIVATE-STAGING",
+  "roster": {
+    "axis_markers": [
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "checks": {
+      "DATE_CONFLICT": 4,
+      "DEPLOYED": 4,
+      "KEEP_SEPARATE": 2,
+      "NOT_LISTED": 1,
+      "SAME_DATE": 7,
+      "SEPARATE": 1
+    },
+    "cw_inventory_match": true,
+    "cw_markers": {
+      "CW7": {
+        "RTN": 9,
+        "WD": 20
+      },
+      "CW8": {
+        "RTN": 6,
+        "WD": 13
+      }
+    },
+    "cw_supplement": {
+      "CANDIDATE": 3
+    },
+    "disputed": 0,
+    "matched": 58,
+    "traces": {
+      "CONDITIONAL": 2,
+      "REFERENCE": 3
+    }
+  },
+  "sources": 7,
+  "strict": "BLOCKED",
+  "verify": "python -I -B -X utf8 p1-r2/cli.py verify --anchor 430e8690ee87fa8f88d5446696909f6245f38ce9fbbf4b851c9f2637036fb077",
+  "type": "PRIVATE_REVIEW",
+  "distribution": "EXCLUDED",
+  "source_reviewed": 0,
+  "game_ready": false,
+  "full_adjudicated": "BLOCKED",
+  "games": 0,
+  "seat_isolation": "UNRESTRICTED",
+  "readers": [
+    "r2a",
+    "r2b"
+  ],
+  "reviewers": [
+    "r2check",
+    "r2qa"
+  ],
+  "development_model": "gpt-6.3-astra",
+  "model_metering": null,
+  "unit_tests": {
+    "new": 52,
+    "prior_r1": 48,
+    "synthetic": 45,
+    "applicability": 14
+  },
+  "observed": {
+    "map_probes": 720,
+    "coast_access": "UNRESOLVED",
+    "opening_sample": {
+      "axis": 3,
+      "cw": 3
+    },
+    "date_conflicts": {
+      "axis": 3,
+      "cw": 1
+    },
+    "cw_printed_marker_occurrences": {
+      "WD": 33,
+      "RTN": 15
+    },
+    "axis_coverage": "charts-axis pp.2-3 explicit WD/Rtn only",
+    "cw_supplement_in_prior_linked": "SEP-006-1",
+    "map_note_in_prior_linked": "MAP-D",
+    "rechecked_zoom": 49,
+    "promotions": 0
+  },
+  "evidence": {
+    "reader_set_sha256": "9a0b6e8a838e922dd94c8e08af9be176a064019e9447d1256a4d6ac05f24d453",
+    "previous_anchor": "d3d9bee40aaac68e27382145f4a54548966e0293a8e760a24d7f3f1ef52dd822",
+    "test_fixture_hash_definition": "test module bytes sha256",
+    "ruleset_hash": null,
+    "commit": null
+  }
+}
