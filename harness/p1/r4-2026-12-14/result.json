@@ -1,0 +1,100 @@
+{
+  "anchor": "00267c6142378a57a337d9055f3806c7fcf11111e52a73fe9d26a48a6b024972",
+  "applied": 0,
+  "corrections": {
+    "LOCATED": 2,
+    "PROJECT_REVIEW": 7,
+    "UNRESOLVED": 1
+  },
+  "counts": {
+    "collectives": 5,
+    "corrections": 10,
+    "decisions4": 5,
+    "edges": 28,
+    "entries": 1011,
+    "exceptions": 2,
+    "faces": 1014,
+    "history": 526,
+    "mentions": 576,
+    "oa": 1033,
+    "rows": 315,
+    "subjects": 1105
+  },
+  "edges": {
+    "CANDIDATE": 1,
+    "KEEP_SEPARATE": 1,
+    "UNRESOLVED": 26
+  },
+  "entries": {
+    "INDEXED": 1003,
+    "UNRESOLVED": 8
+  },
+  "entry_basis": {
+    "CORROBORATED": 384,
+    "D05": 7,
+    "HQ_DATE_NOT_INFERRED": 1,
+    "MISSING": 1,
+    "OA-3": 1,
+    "OA_DEPLOYED": 224,
+    "OA_ONLY": 388,
+    "R3": 5
+  },
+  "faces": {
+    "AGREE": 992,
+    "POSSIBLE": 4,
+    "REVIEW_MATCH": 14,
+    "ROOT_REREAD": 1,
+    "SPECIAL_ALTERNATE": 2,
+    "SPECIAL_SINGLE": 1
+  },
+  "first_subjects": 26,
+  "flags": {
+    "CHECK_PREDECESSOR": 8,
+    "D05-R3": 4,
+    "D05-R4": 4,
+    "D08": 3,
+    "HQ_ONLY": 2,
+    "NOT_ARRIVAL": 15,
+    "NO_DIRECT_WITHDRAWAL": 6,
+    "OA-3-R4": 1,
+    "OA_DEPLOYED": 2,
+    "OA_ONLY": 3,
+    "QUALIFIED": 12,
+    "R2_D08": 2,
+    "REPLACEMENT_ONLY": 2
+  },
+  "game_ready": false,
+  "holds": {
+    "H01": "UNRESOLVED",
+    "H02": "UNRESOLVED",
+    "H03": "UNRESOLVED",
+    "H04": "UNRESOLVED",
+    "H05": "UNRESOLVED",
+    "H06": "UNRESOLVED"
+  },
+  "initial_and_schedule": {
+    "ARRIVE": 217,
+    "INITIAL": 41,
+    "NOTE": 8,
+    "REPLACE": 1,
+    "RTN": 15,
+    "WD": 33
+  },
+  "legacy_events": 64,
+  "markers": 48,
+  "mentions": {
+    "AMBIGUOUS": 14,
+    "D06": 2,
+    "LINK": 556,
+    "QUALIFIED": 4
+  },
+  "oa": {
+    "AX": 599,
+    "CW": 434
+  },
+  "operation": "verify",
+  "pages": 118,
+  "profile": "PRIVATE-STAGING",
+  "sources": 8,
+  "strict": "BLOCKED"
+}

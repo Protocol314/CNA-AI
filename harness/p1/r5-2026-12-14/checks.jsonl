@@ -1,0 +1,24 @@
+{"command": "python -I -B -X utf8 p1-r4/cli.py verify --anchor 00267c6142378a57a337d9055f3806c7fcf11111e52a73fe9d26a48a6b024972", "detail": "00267c6142378a57a337d9055f3806c7fcf11111e52a73fe9d26a48a6b024972", "exit": 0, "expected": "PASS", "id": "prev", "seconds": 1.137}
+{"command": "python -I -B -X utf8 p1-r5/cli.py test", "detail": "FAILED (errors=1)", "exit": 1, "expected": "pre_implementation_failure", "id": "red", "seconds": 0.827}
+{"command": "python -I -B -X utf8 p1-r5/cli.py test", "detail": "Ran 31 tests", "exit": 0, "expected": "PASS", "id": "testcase", "seconds": 2.459}
+{"command": "python -I -B -X utf8 p1-r5/cli.py audit", "detail": "686ab61134aeff215c3133e1e9eba550d0ef747451bbd7ffb7ca4c16609f32c0", "exit": 0, "expected": "PASS", "id": "auditcase", "seconds": 2.123}
+{"command": "python -I -B -X utf8 p1-r4/cli.py test", "detail": "Ran 40 tests", "exit": 0, "expected": "PASS", "id": "reg0", "seconds": 2.372}
+{"command": "python -I -B -X utf8 p1-r4/cli.py verify --anchor 00267c6142378a57a337d9055f3806c7fcf11111e52a73fe9d26a48a6b024972", "detail": "00267c6142378a57a337d9055f3806c7fcf11111e52a73fe9d26a48a6b024972", "exit": 0, "expected": "PASS", "id": "reg1", "seconds": 1.42}
+{"command": "python -I -B -X utf8 p1-r3/cli.py test", "detail": "Ran 45 tests", "exit": 0, "expected": "PASS", "id": "reg2", "seconds": 1.934}
+{"command": "python -I -B -X utf8 p1-r3/cli.py verify --anchor 1aee0ea4822661165452a189613eee5b419ce895d56659e685ed46aa1760b551", "detail": "1aee0ea4822661165452a189613eee5b419ce895d56659e685ed46aa1760b551", "exit": 0, "expected": "PASS", "id": "reg3", "seconds": 1.707}
+{"command": "python -I -B -X utf8 p1-r2/cli.py test", "detail": "Ran 52 tests", "exit": 0, "expected": "PASS", "id": "reg4", "seconds": 1.929}
+{"command": "python -I -B -X utf8 p1-r2/cli.py verify --anchor 430e8690ee87fa8f88d5446696909f6245f38ce9fbbf4b851c9f2637036fb077", "detail": "430e8690ee87fa8f88d5446696909f6245f38ce9fbbf4b851c9f2637036fb077", "exit": 0, "expected": "PASS", "id": "reg5", "seconds": 1.146}
+{"command": "python -I -B -X utf8 p1-source/cli.py test", "detail": "Ran 48 tests", "exit": 0, "expected": "PASS", "id": "reg6", "seconds": 3.803}
+{"command": "python -I -B -X utf8 p1-source/cli.py verify review-001 --anchor d3d9bee40aaac68e27382145f4a54548966e0293a8e760a24d7f3f1ef52dd822", "detail": "d3d9bee40aaac68e27382145f4a54548966e0293a8e760a24d7f3f1ef52dd822", "exit": 0, "expected": "PASS", "id": "reg7", "seconds": 1.184}
+{"command": "python -I -B -X utf8 p1-synthetic/src/cna_core/cli.py test", "detail": "Ran 45 tests", "exit": 0, "expected": "PASS", "id": "reg8", "seconds": 2.832}
+{"command": "python -I -B -X utf8 p1-synthetic/src/cna_core/cli.py verify p1-ad-001 --anchor fbd4bc2e462d264b1e98369575642ae3c25fdc71730013ffba44f6bb548ecd66", "detail": "fbd4bc2e462d264b1e98369575642ae3c25fdc71730013ffba44f6bb548ecd66", "exit": 0, "expected": "PASS", "id": "reg9", "seconds": 0.957}
+{"command": "python -I -B -X utf8 harness/p1/applicability-2026-12-14/verify.py", "detail": "Ran 14 tests", "exit": 0, "expected": "PASS", "id": "reg10", "seconds": 1.385}
+{"command": "python -I -B -X utf8 harness/p0/decisions-2026-12-14/verify.py", "detail": "P0-D1 | DEV-SLICE design READY | strict BLOCKED | engine tests NOT_RUN | applied=0", "exit": 0, "expected": "PASS", "id": "reg11", "seconds": 0.915}
+{"command": "python -I -B -X utf8 harness/p0/final-2026-12-14/verify.py", "detail": "SOURCE AUDIT ONLY | P0 PARTIAL | P1 HOLD | strict BLOCKED | applied=0", "exit": 0, "expected": "PASS", "id": "reg12", "seconds": 11.207}
+{"command": "python -I -B -X utf8 p1-r5/cli.py test", "detail": "Ran 45 tests", "exit": 0, "expected": "PASS", "id": "second", "seconds": 2.384}
+{"command": "python -I -B -X utf8 p1-r5/cli.py test", "detail": "Ran 46 tests", "exit": 0, "expected": "PASS", "id": "test", "seconds": 2.336}
+{"command": "python -I -O -B -X utf8 p1-r5/cli.py test", "detail": "Ran 46 tests", "exit": 0, "expected": "PASS", "id": "opt", "seconds": 2.595}
+{"command": "python -I -B -X utf8 p1-r5/cli.py audit", "detail": "08fb470b8c28654e6f86c5f6c4e44fb3a9dd2baebdaabc0c0c6a139cb5d2b8d5", "exit": 0, "expected": "PASS", "id": "audit", "seconds": 1.835}
+{"command": "python -I -B -X utf8 p1-r5/cli.py seal", "detail": "08fb470b8c28654e6f86c5f6c4e44fb3a9dd2baebdaabc0c0c6a139cb5d2b8d5", "exit": 0, "expected": "PASS", "id": "seal", "seconds": 2.469}
+{"command": "python -I -B -X utf8 p1-r5/cli.py verify --anchor 08fb470b8c28654e6f86c5f6c4e44fb3a9dd2baebdaabc0c0c6a139cb5d2b8d5", "detail": "08fb470b8c28654e6f86c5f6c4e44fb3a9dd2baebdaabc0c0c6a139cb5d2b8d5", "exit": 0, "expected": "PASS", "id": "verify", "seconds": 1.941}
+{"command": "python -I -B -X utf8 p1-r5/cli.py verify --anchor ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff; exit $LASTEXITCODE", "detail": "{\"status\":\"BLOCKED\",\"reason\":\"EVIDENCE_OR_ARCHIVE\"}", "exit": 5, "expected": "BLOCKED", "id": "badpin", "seconds": 1.79}

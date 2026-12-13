@@ -1,0 +1,153 @@
+{
+  "anchor": "08fb470b8c28654e6f86c5f6c4e44fb3a9dd2baebdaabc0c0c6a139cb5d2b8d5",
+  "applied": 0,
+  "approvals": 0,
+  "archive": {
+    "bytes": 700061,
+    "files": 20,
+    "largest": 65507,
+    "stages": 4
+  },
+  "cell_numbers": {
+    "ABSENT": 4,
+    "BOTH": 39,
+    "CORROBORATED": 9,
+    "MASKED": 26
+  },
+  "closure_pending": 7,
+  "counts": {
+    "arrivals": 466,
+    "checks": 19,
+    "contexts": 315,
+    "edges": 26,
+    "entities": 8,
+    "entries": 1011,
+    "errata": 152,
+    "links": 14,
+    "schedule": 59,
+    "scopes": 5
+  },
+  "date_kst": "2026-12-14",
+  "edges": {
+    "FEATURE_ONLY": 10,
+    "MULTI_READ": 3,
+    "NO_NUMBER": 4,
+    "PRINT_PAIR": 9
+  },
+  "entities": {
+    "CONDITIONAL": 2,
+    "DOCUMENTED": 2,
+    "PROJECT_MATCH": 2,
+    "UNRESOLVED": 2
+  },
+  "entries": {
+    "CONDITIONAL": 2,
+    "DOCUMENTED": 2,
+    "INDEXED": 1003,
+    "PROJECT_MATCH": 2,
+    "UNRESOLVED": 2
+  },
+  "errata": {
+    "ALREADY_PRESENT": 2,
+    "CONTEXT_ONLY": 5,
+    "DEPENDENCY_REQUIRED": 1,
+    "INCOMPLETE_TEXT": 1,
+    "INDEX_ONLY": 2,
+    "NEEDS_RULING": 15,
+    "OTHER_START": 8,
+    "PREVIEW_ONLY": 6,
+    "SCOPE_REVIEW": 14,
+    "SECTION_SAMPLE": 6,
+    "SOURCE_COMPARED": 69,
+    "TARGET_REVIEW": 23
+  },
+  "errata_prior": {
+    "P0": 45,
+    "R1": 3,
+    "R2": 10,
+    "R3": 84,
+    "R4": 10
+  },
+  "events": {
+    "return": 21,
+    "withdraw": 38
+  },
+  "exclusions": {
+    "ARRIVE": 13,
+    "INITIAL": 13,
+    "RTN": 2,
+    "WD": 13
+  },
+  "game_ready": false,
+  "holds": {
+    "H01": "UNRESOLVED",
+    "H02": "UNRESOLVED",
+    "H03": "UNRESOLVED",
+    "H04": "UNRESOLVED",
+    "H05": "UNRESOLVED",
+    "H06": "UNRESOLVED"
+  },
+  "integrity": "PASS",
+  "links": {
+    "COMPONENTS_ONLY": 1,
+    "DOCUMENTED": 2,
+    "GROUP_LINK": 10,
+    "UNRESOLVED": 1
+  },
+  "locations": {
+    "CLOSED_PAIR": 2,
+    "CUT_PENDING": 6,
+    "HOLD": 10,
+    "KEEP_SEPARATE": 4,
+    "MORE_EVIDENCE": 1,
+    "OPEN_EDGE": 3
+  },
+  "model": "gpt-6.3-astra",
+  "onsets": {
+    "arrive": 367,
+    "attach": 15,
+    "initial": 82,
+    "replace": 2
+  },
+  "pages": 132,
+  "preview_references": 16,
+  "previous": "00267c6142378a57a337d9055f3806c7fcf11111e52a73fe9d26a48a6b024972",
+  "profile": "PRIVATE-STAGING",
+  "qa": "P1-QA-007",
+  "release": false,
+  "reread": 7,
+  "result": "PARTIAL",
+  "schedule": {
+    "AFTER_REPLACEMENT": 1,
+    "COMBINED": 3,
+    "COMPONENTS_ONLY": 3,
+    "DIRECT": 39,
+    "DOCUMENTED": 2,
+    "GROUP_LINK": 10,
+    "UNRESOLVED": 1
+  },
+  "scopes": {
+    "EXCLUSIONS_ONLY": 1,
+    "RUNTIME_CHOICE": 1,
+    "SET_ONLY": 1,
+    "TABLE_ONLY": 1,
+    "UNRESOLVED": 1
+  },
+  "sources": 8,
+  "strict": "BLOCKED",
+  "tests": {
+    "optimized_same": 46,
+    "passed": 46,
+    "regression": 244,
+    "unique_total": 290
+  },
+  "verified_against": "review-005",
+  "workers": [
+    "r5entities",
+    "r5map",
+    "r5time",
+    "r5err",
+    "r5cross",
+    "r5qa"
+  ]
+}

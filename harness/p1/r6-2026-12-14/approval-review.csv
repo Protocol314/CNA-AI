@@ -1,0 +1,153 @@
+﻿id,locator,disposition,판정,범위와이유,source,target,prior,positions,linked,local_approved,strict_approved,applied,prior_sha256
+MAP-D,D 2228/2328,DEFER,보류,적용 대상 검토 필요,errata-1979-09,maps,TARGET_REVIEW,0,,0,0,0,b3ecc8d2c062a450598a6b7a798e6fa73093213e09ae85c731847738dfd9a729
+SEP-001-1,§3.0,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,errata-1979-09,land-rules,SOURCE_COMPARED,0,,0,0,0,2e745a6267cad9778ce297d39ba560a63fd7534e7eb342cf6c1dcfa9ab33e990
+SEP-002-1,§3.36,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,errata-1979-09,land-rules,SOURCE_COMPARED,0,,0,0,0,cfe505376fb87070096e11bfd7214bd1a7f377998c752d0cfb659f69e00d9b0c
+SEP-003-1,§3.4,DEFER,보류,적용 대상 검토 필요,errata-1979-09,land-rules,TARGET_REVIEW,0,,0,0,0,8489aa6849ce713ebebfdecb54fc0fdb9a1225a2da8426099fd575a7afae0220
+SEP-004-1,§4.3,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,errata-1979-09,land-rules,SOURCE_COMPARED,0,,0,0,0,c52a55a7f6878b1dc575d6c9d5e5f2e8a5c45a10908e02e5e0582832c95a3e86
+SEP-005-1,§4.4b,DEFER,보류,영향 범위 검토 필요,errata-1979-09,land-rules,SCOPE_REVIEW,0,,0,0,0,51fee3e8efabc2f7eef53af5b825e0772c2ae29998424092d9a83f32b58ecea9
+SEP-006-1,§4.43a),RETAIN_PROJECTED,기존 연결 유지,기존 D08 세 위치 유지,errata-1979-09,land-rules,PREVIEW_ONLY,3,,0,0,0,1a7be2e0a2f9634820a964d19518ad23b494d8b0d8b7a76562680822715a00f9
+SEP-007-1,§4.44a,DEFER,보류,영향 범위 검토 필요,errata-1979-09,land-rules,SCOPE_REVIEW,0,,0,0,0,7f8e44e1ba6093ac4456e399137121ccd073ff00cd1abe9d5e4731f1d02c5ed9
+SEP-008-1,§4.44b,OUT_OF_SCOPE,이번 독립 변경 대상에서 제외,문맥 또는 무변경,errata-1979-09,land-rules,CONTEXT_ONLY,0,,0,0,0,f0076a154ae2dafb07be5e987d940abf79eaa889d3ed7f6f10e9a014f92f9e6c
+SEP-009-1,§4.44c,DEFER,보류,영향 범위 검토 필요,errata-1979-09,land-rules,SCOPE_REVIEW,0,,0,0,0,b752a31e19cf8f8504ce84c92fb3576c4cb5cf577be1f8ad2ddb06528b0ff08b
+SEP-010-1,§4.46,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,errata-1979-09,land-rules,SOURCE_COMPARED,0,,0,0,0,14177f5de9990aedd28e7430f25caa0a3edb96be5d47907a5a3f745994f231fe
+SEP-011-1,§4.47,DEFER,보류,영향 범위 검토 필요,errata-1979-09,land-rules,SCOPE_REVIEW,0,,0,0,0,578825172f93fe72a752335a5ea815c6c8320d643a25206bc51ba0e010805355
+SEP-012-1,§4.49,DEFER,보류,영향 범위 검토 필요,errata-1979-09,land-rules,SCOPE_REVIEW,0,,0,0,0,48145531ac7bd41ac8bf95958c6bf7232fb27e665e4e848367113612bd3e689f
+SEP-013-1,§8.17,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,errata-1979-09,land-rules,SOURCE_COMPARED,0,,0,0,0,eb123a53cbb891f8c4dd1a1dafef4f843b41599a6e85deaeb80054902cb9f7d9
+SEP-014-1,§8.23,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,errata-1979-09,land-rules,SOURCE_COMPARED,0,,0,0,0,cae145e8e77f6243f3401d0357fdfb56e83a05ade907bd2a3e79db14fa45b478
+SEP-015-1,§8.37,DEFER,보류,적용 대상 검토 필요,errata-1979-09,land-rules,TARGET_REVIEW,0,,0,0,0,8620f3e3cb9ca4d42eaacbf3801e23294d7fd25dca46178f6787b4f147df42bb
+SEP-016-1,§8.71,DEFER,보류,영향 범위 검토 필요,errata-1979-09,land-rules,SCOPE_REVIEW,0,,0,0,0,c3c378b0a84bcef422af118cae4e63ef4f621d674c1965f393730598aedfa2f2
+SEP-017-1,§8.73,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,errata-1979-09,land-rules,SOURCE_COMPARED,0,,0,0,0,8e0eef97411a09bc648de633f75d8013a0bafaad98d525f0e1405a916e6e1895
+SEP-018-1,§8.86,DEFER,보류,적용 대상 검토 필요,errata-1979-09,land-rules,TARGET_REVIEW,0,,0,0,0,9e118ff515e032fe70554b3280061920e8df8b2aa9c73c33bb3d7c007e32e7cc
+SEP-019-1,§8.97,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,errata-1979-09,land-rules,SOURCE_COMPARED,0,,0,0,0,a57d06ec03b3a18d0b93792fa391011347fe07b75bead8395fb677a2e27b63b5
+SEP-020-1,§8.99,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,errata-1979-09,land-rules,SOURCE_COMPARED,0,,0,0,0,3e754d4ab051d5907e118b790f5b54ede6dadc09fd5e2dd890a2970094bfb9c9
+SEP-021-1,§9.16,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,errata-1979-09,land-rules,SOURCE_COMPARED,0,,0,0,0,67700d90504bbe7a1763b09d7418e41cf70672f81f44bad881d90d6fa39e8834
+SEP-022-1,§10.3,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,errata-1979-09,land-rules,SOURCE_COMPARED,0,,0,0,0,8e27fa47f63c0f651fcb3df00ba91d6a6d20d161bb9bf191b8fea6461c249c36
+SEP-023-1,§11.32,DEFER,보류,연산 기호와 인접 규정의 불일치,errata-1979-09,land-rules,NEEDS_RULING,1,SEP-028-1,0,0,0,ececb3f55e53de7b34c3f53d6bcbd5d87c599e6bdb085561bd6fb565f4fdeae2
+SEP-024-1,§12.44,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,errata-1979-09,land-rules,SOURCE_COMPARED,0,,0,0,0,4f225123e152eff5a18ff857e2183d3cdcc96fa4c2acce52290892a51904c742
+SEP-025-1,§14.47,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,errata-1979-09,land-rules,SOURCE_COMPARED,0,,0,0,0,82500c63d3eb653a67a3f4f51839b0c87282b986aa804bb9534e31a8c6674c09
+SEP-026-1,§14.48,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,errata-1979-09,land-rules,SOURCE_COMPARED,0,,0,0,0,c28fc42cfa3143d59a7564607b257b5e3ec09a109ea55f50c02fca2782091bbb
+SEP-027-1,§15.25,OUT_OF_SCOPE,이번 독립 변경 대상에서 제외,문맥 또는 무변경,errata-1979-09,land-rules,CONTEXT_ONLY,0,,0,0,0,2ff0610238701ca2133db1b4109964ec7f21af9c53c3eec10cf9ce8105583067
+SEP-028-1,§15.26,LOCAL_APPROVED,비공개 전사에 한정 승인,넷째 줄의 교차참조만,errata-1979-09,land-rules,NEEDS_RULING,1,SEP-023-1,1,0,0,3cefe388cf3f92f27bd9f11e643c867863307eaa0c302002fbc4fbc09b7ffb2a
+SEP-029-1,§15.27,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,errata-1979-09,land-rules,SOURCE_COMPARED,0,,0,0,0,8b2057acc6adf1a7add5386c9b28c117587d9ba03298443cfd5d83ccdc607c95
+SEP-030-1,§15.4,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,errata-1979-09,land-rules,SOURCE_COMPARED,0,,0,0,0,529adb1975a242c90fd9f2bdf8c301bb3ff4b24fb615b7e89f6d6e939a4ae32f
+SEP-031-1,§15.53,DEFER,보류,적용 대상 검토 필요,errata-1979-09,land-rules,TARGET_REVIEW,0,,0,0,0,8bccbfced44e81b37f1964f513398f1f783f9d4c9b435c83eff90c444df143f7
+SEP-032-1,§15.55,DEFER,보류,해석 판정 필요,errata-1979-09,land-rules,NEEDS_RULING,0,,0,0,0,3001a1e1b40ecdefc5540206eaf94e25c3cd1ef3377a1e11d544b48f19d60d73
+SEP-033-1,§15.56,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,errata-1979-09,land-rules,SOURCE_COMPARED,0,,0,0,0,480183823478963eb3a9ab0f6ef83dbca208ff802bc427afd0fccd2de20329e5
+SEP-034-1,§15.79,DEFER,보류,적용 대상 검토 필요,errata-1979-09,land-rules,TARGET_REVIEW,0,,0,0,0,c39844e807d6997cde5c7a370498f197a8650720bf41fa1c1b6303f5b0d66746
+SEP-035-1,§15.88,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,errata-1979-09,land-rules,SOURCE_COMPARED,0,,0,0,0,c17919bb16ff20d499dc50e5b2777bdf92c4dc640e2343476ca4091798d120cb
+SEP-036-1,§16.11,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,errata-1979-09,land-rules,SOURCE_COMPARED,0,,0,0,0,0094c3a56f93e6d267c49605c257c36bcbaff461d92e1a0fdc073020e348420d
+SEP-037-1,§17.28,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,errata-1979-09,land-rules,SOURCE_COMPARED,0,,0,0,0,0b1cf318cf6ce0ba2f4b331300d4d234954f2ee271ea107f672b7f00b4ec1a76
+SEP-038-1,§17.3,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,errata-1979-09,land-rules,SOURCE_COMPARED,0,,0,0,0,8effb795f7272ba203980ad82525b306c638166355c8dd0c3af5f4046f1313a3
+SEP-039-1,§19.14,OUT_OF_SCOPE,이번 독립 변경 대상에서 제외,문맥 또는 무변경,errata-1979-09,land-rules,CONTEXT_ONLY,0,,0,0,0,0af99c353d5cbbc941de38bd677192d28bdd8697c0bc533708f9d5286fb17d62
+SEP-040-1,§19.5,DEFER,보류,해석 판정 필요,errata-1979-09,land-rules,NEEDS_RULING,0,,0,0,0,913082079f49d29335c3a4824d164267f6b6e3c498409adc71c9d359347306ec
+SEP-041-1,§20.3,DEFER,보류,적용 대상 검토 필요,errata-1979-09,land-rules,TARGET_REVIEW,0,,0,0,0,5177263b34f80572db681191f8aecc7453ddff581c89114b3922a6432dfd9cc9
+SEP-042-1,§20.62,LOCAL_APPROVED,비공개 전사에 한정 승인,마지막 예시만,errata-1979-09,land-rules,SCOPE_REVIEW,1,,1,0,0,b93fca92c6020222d0cde154f7b0fd6a8ed3c48feaa0e091ca6b5c047a6057f2
+SEP-043-1,§20.66,DEFER,보류,적용 대상 검토 필요,errata-1979-09,land-rules,TARGET_REVIEW,0,,0,0,0,791dbc9b045df9cd6eb580b9c517a7b1b9c7c4ab5de842f384ed138c0e270424
+SEP-044-1,§20.72,LOCAL_APPROVED,비공개 전사에 한정 승인,첫 문장의 기간만,errata-1979-09,land-rules,SCOPE_REVIEW,1,,1,0,0,fc7a7fb3ea6f2baf462096a07858db3090b3c4a56b8cae6ab7513444b6ba2692
+SEP-045-1,§20.83,LOCAL_APPROVED,비공개 전사에 한정 승인,지정 괄호 참조만 무시,errata-1979-09,land-rules,PREVIEW_ONLY,1,,1,0,0,b07792db1dd78606146a1e5ea2fbc5b405591061857d0157b159b4538eaa9476
+SEP-046-1,§21.12,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,errata-1979-09,land-rules,SOURCE_COMPARED,0,,0,0,0,26c44e217df7542f14d5c44ff896fd0f80f4f12b766ebd0138010751239fe398
+SEP-047-1,§22.34,DEFER,보류,적용 대상 검토 필요,errata-1979-09,land-rules,TARGET_REVIEW,0,SEP-052-1,0,0,0,efd05c8f03f9605320c043cbab10648dfc400965d4179c64897700d793cc4bbb
+SEP-048-1,§22.8,DEFER,보류,적용 대상 검토 필요,errata-1979-09,land-rules,TARGET_REVIEW,0,,0,0,0,88b2860b0d15bd1250a7679293252d39852fbdef10bc7d9e201e29aada88af57
+SEP-049-1,§23.11,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,errata-1979-09,land-rules,SOURCE_COMPARED,0,,0,0,0,bc4ca1a6a118f0d1cc5f23984d0c5ec1ad85644b89165278f09cec4f55a56224
+SEP-050-1,§24.15,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,errata-1979-09,land-rules,SOURCE_COMPARED,0,,0,0,0,44c8e59b67eac4aadbd70d122c85f9900c4cd97fd8498e8816c9ba6612463361
+SEP-051-1,§24.72,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,errata-1979-09,land-rules,SOURCE_COMPARED,0,,0,0,0,96c2b910b61e42c803fad5335f7323b0159cc58b614fd9998adcaecc55278b57
+SEP-052-1,§25.15,LOCAL_APPROVED,비공개 전사에 한정 승인,해당 괄호 참조만,errata-1979-09,land-rules,SCOPE_REVIEW,1,SEP-047-1,1,0,0,3f820bbf0e7a654df122fe61f1369c9b904adb9ae6726e77e35d6e75f78c4b94
+SEP-053-1,§27.16,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,errata-1979-09,land-rules,SOURCE_COMPARED,0,,0,0,0,393199dbfc75951711b232420955e9aebd9b62a2057e486430cd955b10771d4b
+SEP-054-1,§27.36,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,errata-1979-09,land-rules,SOURCE_COMPARED,0,,0,0,0,6578ffbe42334ab3465df2321ab11772ce7f3719652b1cc127413a5bb7780dab
+SEP-055-1,§27.88,LOCAL_APPROVED,비공개 전사에 한정 승인,빈 참조 번호만,errata-1979-09,land-rules,SCOPE_REVIEW,1,,1,0,0,e54954d0ba32972a4be64719a65b3bb3b0bca91b8d81c38195d9ce590eae7762
+SEP-056-1,§28.17,LOCAL_APPROVED,비공개 전사에 한정 승인,넷째 줄의 숫자만,errata-1979-09,land-rules,SCOPE_REVIEW,1,,1,0,0,6d56723292221485cd0877d21358d5e344585a244b69de2cbdd6d03f04a8b763
+SEP-057-1,§29.1,DEFER,보류,해석 판정 필요,errata-1979-09,land-rules,NEEDS_RULING,0,,0,0,0,c555c8202d81fcb5942e0691b2a3ed2e6f14f9a00fb86d7beb825dcf6d5dc95b
+SEP-058-1,§29.61,DEFER,보류,해석 판정 필요,errata-1979-09,charts-shared,NEEDS_RULING,0,,0,0,0,0ed0615bbd1c394bb4ef9027b85beb80116855d3c8420e4f841be8b41d53a321
+SEP-059-1,§30.5,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,errata-1979-09,land-rules,SOURCE_COMPARED,0,,0,0,0,f87a5c4d1173b695830dcdfd20ee892a1b89a1a4f0410fb2a37e8d9fcb7fcbf9
+SEP-060-1,§30.55,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,errata-1979-09,land-rules,SOURCE_COMPARED,0,,0,0,0,1b7cd7f27f3619bba364e4530e4f5885ca4e8d1610ddc3023a6cea2f1997961a
+SEP-061-1,§30.57,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,errata-1979-09,land-rules,SOURCE_COMPARED,0,SEP-063-1,0,0,0,36691865433e560dc606afbc9ecfea83a6aabe78ba86ff2326546920dfa4838e
+SEP-062-1,§30.58,LOCAL_APPROVED,비공개 전사에 한정 승인,둘째 줄의 교차참조만,errata-1979-09,land-rules,SCOPE_REVIEW,1,,1,0,0,e13f83377725b6f66e01e5499b7ba709e76c01ebcb5f04623556e4427531c5c2
+SEP-063-1,§30.59,LOCAL_APPROVED,비공개 전사에 한정 승인,표 안내의 연결 대상만,errata-1979-09,land-rules,SCOPE_REVIEW,1,SEP-061-1 | SEP-099-1,1,0,0,4ee0bb84ad4ccc92de6f33d53707ad4261c550fe7136c707f43571e7c15cb9f9
+SEP-064-1,§32.0,DEFER,보류,적용 대상 검토 필요,errata-1979-09,land-rules,TARGET_REVIEW,0,,0,0,0,092fac1b9d1d680317e1ecb696072c22e572736ef666824127fd2c493d5f7d68
+SEP-065-1,§34.72,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,errata-1979-09,air-logistics-rules,SOURCE_COMPARED,0,,0,0,0,444a534de1f11f34b9294fdbf6b4db69f45797085b9403a9e6015e59f64361a2
+SEP-066-1,§35.23,DEFER,보류,적용 대상 검토 필요,errata-1979-09,air-logistics-rules,TARGET_REVIEW,0,,0,0,0,68ea536d3499416d5e2b8f31d16f1ff70359b462bda6f8d0fd5b7ec401128f37
+SEP-067-1,§37.31,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,errata-1979-09,air-logistics-rules,SOURCE_COMPARED,0,SEP-068-1,0,0,0,85a2b2a6bb7f567bf436f07ba4c57b48dd297ad570462f9e8081a04a5cb4bed6
+SEP-068-1,§39.11,DEFER,보류,선행 판정 필요,errata-1979-09,air-logistics-rules,DEPENDENCY_REQUIRED,0,SEP-067-1,0,0,0,cfc9af43f4a0d6d892b4bfa83d0a7955e1e80af096db78e326f303a60558f60e
+SEP-069-1,§40.15,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,errata-1979-09,air-logistics-rules,SOURCE_COMPARED,0,,0,0,0,2e83156636ca0c2e9ecdcb60d4a43c2ee80659d4964a7893ce3a5e42632424e8
+SEP-070-1,§40.27,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,errata-1979-09,air-logistics-rules,SOURCE_COMPARED,0,,0,0,0,f1739940ac3fbb660739e351c9ee2dc99749b177d33bf98d8fb065846d0ae829
+SEP-071-1,§40.93,LOCAL_APPROVED,비공개 전사에 한정 승인,지정 오자 한 곳만,errata-1979-09,air-logistics-rules,PREVIEW_ONLY,1,,1,0,0,458d96d1c2677f7df24480ab8914dc8d54d7c27f099cf01d2d21c8c75fa3422b
+SEP-072-1,§40.94,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,errata-1979-09,air-logistics-rules,SOURCE_COMPARED,0,,0,0,0,85cc36a83ba670baec0295c6a3c83ec09a9521ce11b49f2a36de16cf69b9e8ff
+SEP-073-1,§41.31,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,errata-1979-09,air-logistics-rules,SOURCE_COMPARED,0,,0,0,0,6d6be5ea6632701d3833aeec29b8dc0b6d5b314fb8066d828e7a5d1ac5b3155e
+SEP-074-1,§41.35,LOCAL_APPROVED,비공개 전사에 한정 승인,해당 조항의 올림 방향만,errata-1979-09,air-logistics-rules,PREVIEW_ONLY,1,,1,0,0,a913ac6fccbafbf7804858ecc9a496cc9660eefbafa8a14676a47417d024de4d
+SEP-075-1,§41.46,LOCAL_APPROVED,비공개 전사에 한정 승인,두 참조를 함께 처리,errata-1979-09,air-logistics-rules,PREVIEW_ONLY,2,,1,0,0,21ae3b9b421528511f218c5c8f3dcde43dffabb28a19ec802360ddde3a648abe
+SEP-076-1,§41.5,DEFER,보류,적용 대상 검토 필요,errata-1979-09,air-logistics-rules,TARGET_REVIEW,0,,0,0,0,4678b7bbaeab64905bbabf2928b413f3229e53d4fbf941acf7d2d0f50116d2eb
+SEP-077-1,§41.65B,LOCAL_APPROVED,비공개 전사에 한정 승인,한정된 대상의 오자 한 곳만,errata-1979-09,air-logistics-rules,SCOPE_REVIEW,1,,1,0,0,d822299633d59d936eb0706f1048111752ae7d10726654b8895d04a285d5b0c4
+SEP-078-1,§41.65G,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,errata-1979-09,air-logistics-rules,SOURCE_COMPARED,0,,0,0,0,88dc7761e00d532a013456effee2fc6dedb1bdd4b2cdc081be453a6ebac11f8a
+SEP-079-1,§41.67,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,errata-1979-09,air-logistics-rules,SOURCE_COMPARED,0,,0,0,0,314002b0d7862bc39d456c2ab40aab962307e13eedd873698afdfe2190d7806a
+SEP-080-1,§41.92,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,errata-1979-09,air-logistics-rules,SOURCE_COMPARED,0,,0,0,0,9a87573264c66a01af6baeaa3404ca461e6afddd93fc95351e8c3815f3f7d79d
+SEP-081-1,§42.46,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,errata-1979-09,air-logistics-rules,SOURCE_COMPARED,0,,0,0,0,4e81ff23d57d2c2648a1d87b493ea1d174220de85fab140aefccd8aa140d18a4
+SEP-082-1,§42.47,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,errata-1979-09,air-logistics-rules,SOURCE_COMPARED,0,,0,0,0,be95a509a6394033f014e40f67bad881c79759c6c7a42eeaad6c485a59231301
+SEP-083-1,§42.53,NO_EDIT,추가 변경 불필요,위치만 확인,errata-1979-09,air-logistics-rules,INDEX_ONLY,0,,0,0,0,1ed4330a630b6d7c850e1174e91aa47158179dbb68ddbb2388c75f2ddfefb82e
+SEP-084-1,§43.12,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,errata-1979-09,air-logistics-rules,SOURCE_COMPARED,0,,0,0,0,10bb959f2480c8469c0906d220d94d874cf041b90119f32239f5023b700c0b87
+SEP-085-1,§44.2,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,errata-1979-09,air-logistics-rules,SOURCE_COMPARED,0,,0,0,0,f5ab20242fa2eb15564ddeffb2efb425f41ca262fb2f9a58dfc3328350a63d1e
+SEP-086-1,§44.28,OUT_OF_SCOPE,이번 독립 변경 대상에서 제외,문맥 또는 무변경,errata-1979-09,air-logistics-rules,CONTEXT_ONLY,0,,0,0,0,4db792483dbac7bb9c416cdaba3c26596068e510bb39fd73a3a84c9fedb98b4f
+SEP-087-1,§44.5,NO_EDIT,추가 변경 불필요,위치만 확인,errata-1979-09,air-logistics-rules,INDEX_ONLY,0,,0,0,0,64194123302cb0085117eab15b0b3f7d4eb6d5f38be7f099edaf32ae1e58448a
+SEP-088-1,§45.0,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,errata-1979-09,air-logistics-rules,SOURCE_COMPARED,0,,0,0,0,2437ca5335a77af459c5bbb848fc5e29fe605082e871e73707dabcd18ad64d9d
+SEP-089-1,§46.4,DEFER,보류,적용 대상 검토 필요,errata-1979-09,air-logistics-rules,TARGET_REVIEW,0,,0,0,0,30c900c3ffd6f6e105ed6fd6a8cd4a5eecf70cd5b1ffdbb2f307ac545d8eba36
+SEP-090-1,§49.1,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,errata-1979-09,air-logistics-rules,SOURCE_COMPARED,0,,0,0,0,b696a744888275c21868b15b0f5b253479a2beaace9c52e83fa8aec92c9e61aa
+SEP-091-1,§49.13,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,errata-1979-09,air-logistics-rules,SOURCE_COMPARED,0,,0,0,0,7076713e7e36bb1841c2ef06ae36400c749e1e82053a14dce6710736d730b8f7
+SEP-092-1,§49.14,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,errata-1979-09,air-logistics-rules,SOURCE_COMPARED,0,,0,0,0,ba4cc1d5c86070cf5540431d7980d5016f4c7fe8fae77ab690b2b96fb7476782
+SEP-093-1,§49.4,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,errata-1979-09,air-logistics-rules,SOURCE_COMPARED,0,,0,0,0,aff10ca645ca9158fc19b0da7a61938c66f45f9c44ad640ec177b1b2e06bc6bc
+SEP-094-1,§50.12,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,errata-1979-09,air-logistics-rules,SOURCE_COMPARED,0,,0,0,0,54c96ec1a9e0fddde80d32294a534f16877b7d46dc7b51f60de21b2c8025a5aa
+SEP-095-1,§50.2,DEFER,보류,적용 대상 검토 필요,errata-1979-09,air-logistics-rules,TARGET_REVIEW,0,,0,0,0,fd7b4ba303489c2f895b51937ad31e35e41eeff647647d63115800a4764dfa46
+SEP-096-1,§52.13,DEFER,보류,적용 대상 검토 필요,errata-1979-09,air-logistics-rules,TARGET_REVIEW,0,,0,0,0,dd085b0a791c74edf52e4fbed610e763b62455de4f1310ab9f40bbd8dc1926aa
+SEP-097-1,§54.17,DEFER,보류,적용 대상 검토 필요,errata-1979-09,air-logistics-rules,TARGET_REVIEW,0,,0,0,0,84b5abf8de16eb50b5a36c28447415aacbb3b02bd7970e96edd8b33708b36a30
+SEP-098-1,§55.11,DEFER,보류,적용 대상 검토 필요,errata-1979-09,air-logistics-rules,TARGET_REVIEW,0,,0,0,0,bf92101d025006dcb39be32807012f0348e891e69db32bcaeab99e695654a058
+SEP-099-1,§55.3,DEFER,보류,적용 대상 검토 필요,errata-1979-09,air-logistics-rules,TARGET_REVIEW,0,SEP-063-1,0,0,0,7e953c2378be0e65f988af7350ff3c5daba6016eebbc4af0cf27866bca20eb03
+SEP-100-1,§56.25,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,errata-1979-09,air-logistics-rules,SOURCE_COMPARED,0,,0,0,0,51eb0a8ed5673f8764f82d90541ad237be27f8a1b580e9fba0831409996c90c4
+SEP-101-1,§56.29,DEFER,보류,적용 대상 검토 필요,errata-1979-09,air-logistics-rules,TARGET_REVIEW,0,,0,0,0,7fea2d76803df7b77d971bb4bc3f310ec5d3f6989bd47ebfb803f4760d3dd530
+SEP-102-1,§56.31,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,errata-1979-09,air-logistics-rules,SOURCE_COMPARED,0,,0,0,0,0d43eb9db07e247ff4b8b5643acbe433660561bf293637d5eac81b093429d0d6
+SEP-103-1,§59.2,DEFER,보류,해석 판정 필요,errata-1979-09,air-logistics-rules,NEEDS_RULING,0,,0,0,0,0555e5fbf6e2a559777094e4d1e03dfb3a2c13c8ca365407d7dae4e72ff7a343
+SEP-104-1,§59.45,NO_EDIT,추가 변경 불필요,기본판 일치,errata-1979-09,air-logistics-rules,ALREADY_PRESENT,0,,0,0,0,4c2a740a2f76f105af686f8e829812807fb76d78976a13d612e2a6ebd0647a09
+SEP-105-1,§60.31,RETAIN_PROJECTED,기존 연결 유지,기존 D06 한 표기만 유지,errata-1979-09,air-logistics-rules,PREVIEW_ONLY,1,,0,0,0,89b33b8350c1af006627765138022c0eb69144fe81126a4daa4873760747c268
+SEP-106-1,§60.32,DEFER,보류,적용 대상 검토 필요,errata-1979-09,air-logistics-rules,TARGET_REVIEW,0,,0,0,0,f40dc449c26a5b6a7e5165e14a62625664714cd43cae17f39b1fcaf2ab224b92
+SEP-107-1,§60.45,DEFER,보류,해석 판정 필요,errata-1979-09,air-logistics-rules,NEEDS_RULING,0,,0,0,0,38ac0ea6b6325ea67ab2918f3123643c1ca83285e7124f9af83952a168eeaa7b
+SEP-108-1,§61.38,OUT_OF_SCOPE,이번 독립 변경 대상에서 제외,별도 시작 시나리오,errata-1979-09,air-logistics-rules,OTHER_START,0,,0,0,0,92db2b60f0f22ff3ccd5bea2e64a18c8e6f93466a1cd787c76750d4446ceefc6
+SEP-109-1,§61.41,OUT_OF_SCOPE,이번 독립 변경 대상에서 제외,별도 시작 시나리오,errata-1979-09,air-logistics-rules,OTHER_START,0,,0,0,0,1af7ba3fd889d5cf691bfda6bffef293c774947f8aa0992ddee855c68612f5db
+SEP-110-1,§62.31,OUT_OF_SCOPE,이번 독립 변경 대상에서 제외,별도 시작 시나리오,errata-1979-09,air-logistics-rules,OTHER_START,0,,0,0,0,2722804e7ebc7253f6c31861b73c97bcac04909751626b7d9c4b791822e12f97
+SEP-110-2,§63.31,OUT_OF_SCOPE,이번 독립 변경 대상에서 제외,별도 시작 시나리오,errata-1979-09,air-logistics-rules,OTHER_START,0,,0,0,0,c3149ef51c5a03ba3858de4b88f7627b584c9f61f3897f9c4f056af19b4408b4
+SEP-111-1,§62.33,OUT_OF_SCOPE,이번 독립 변경 대상에서 제외,별도 시작 시나리오,errata-1979-09,air-logistics-rules,OTHER_START,0,,0,0,0,767fd714cf49429c42c56bce3201937b0285d7f3705722e65ca8affb44684d05
+SEP-112-1,§62.41,OUT_OF_SCOPE,이번 독립 변경 대상에서 제외,별도 시작 시나리오,errata-1979-09,air-logistics-rules,OTHER_START,0,,0,0,0,6b6f767497af6e7e6e9ffdb34e55c845ff85f8f90e9a0ce7f317c0b558709323
+SEP-112-2,§63.41,OUT_OF_SCOPE,이번 독립 변경 대상에서 제외,별도 시작 시나리오,errata-1979-09,air-logistics-rules,OTHER_START,0,,0,0,0,a71d84e87bb2754c2133048357f04fbf3f2ec878d572fae38b016859b1d59719
+SEP-113-1,§63.3,OUT_OF_SCOPE,이번 독립 변경 대상에서 제외,별도 시작 시나리오,errata-1979-09,air-logistics-rules,OTHER_START,0,,0,0,0,06f9b46fea3a9dca3129598f3fa0405130a7008e3688954ee6f1bb77c7376664
+OA-1,§4.44b(1),DEFER,보류,해석 판정 필요,errata-1979-09,charts-axis,NEEDS_RULING,0,,0,0,0,ff7984dc587053922214d0bf877bc9e4c9ce4522abcf25a05af392146ecb83b1
+OA-2,§4.44b(2),DEFER,보류,해석 판정 필요,errata-1979-09,charts-cw,NEEDS_RULING,0,,0,0,0,6c6350f85c5a889928668ed074b36e8099666be769b21ad20a6981e645f311d7
+OA-3,§4.44b(3),DEFER,보류,해석 판정 필요,errata-1979-09,charts-cw,NEEDS_RULING,0,,0,0,0,17cf6dda04dc7b3b48c19dc07f21b6b22159555f7554aa3e9843e953ea2d63af
+OA-4,§4.44b(4),DEFER,보류,해석 판정 필요,errata-1979-09,charts-cw,NEEDS_RULING,0,,0,0,0,15324f6bd29ad9921788c3c9c6d48d0c297f525ea16025098fab1d65f2e8fecf
+OA-5,§4.44b(5),DEFER,보류,해석 판정 필요,errata-1979-09,charts-axis,NEEDS_RULING,0,,0,0,0,58bbe63efc5eef6701d76879dbd72181297a5578f2d71c3586d3e4919e137ba8
+OA-6,§4.44b(6),NO_EDIT,추가 변경 불필요,기본판 일치,errata-1979-09,charts-axis,ALREADY_PRESENT,0,,0,0,0,50b8edb2118d9b301936742ff138e212cffb04b5934a3946724cae882b988e08
+ADD-01,§3.1,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,land-rules,land-rules,SOURCE_COMPARED,0,,0,0,0,b880145b74b7844ae83605980fe123cd71d3ea5f8224133f08032cfeee6835f9
+ADD-02,§3.4,DEFER,보류,적용 대상 검토 필요,land-rules,land-rules,TARGET_REVIEW,0,,0,0,0,95a7ed289db9c9bec7a95698867fb3bfa7199bfae9596962bad27cae33fa1cb0
+ADD-03,§3.6,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,land-rules,land-rules,SOURCE_COMPARED,0,,0,0,0,522050d013e1b8b706fe705785979df3f9c9b05cc0a25a39b9272b00dbdff08e
+ADD-04,§3.61,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,land-rules,land-rules,SOURCE_COMPARED,0,,0,0,0,99bf94ec2baba313974da83bcaa5c399bee5691c61aa8b468c56caf93780111e
+ADD-05,§3.62,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,land-rules,land-rules,SOURCE_COMPARED,0,,0,0,0,cb968f93aa77d1578504de8d02bc869e366cb3fbfcde554df13e95a7baaaa854
+ADD-06,§12.0,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,land-rules,land-rules,SOURCE_COMPARED,0,,0,0,0,b25890e2f68045ac1d407a40170cd8dc9d9ed9292b67c96351ee9de61d75dfb7
+ADD-07,§12.23,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,land-rules,land-rules,SOURCE_COMPARED,0,,0,0,0,657d989805b9327f10e2f8ccdf9c0be52f2238ee3ee165843ab0646d727bf2c1
+ADD-08,§12.46,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,land-rules,land-rules,SOURCE_COMPARED,0,,0,0,0,3d0ce9e1bb010590a5cd01e580483a7cfb65217abe56bdeb787db41d0d097ca7
+ADD-09,§14.0,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,land-rules,land-rules,SOURCE_COMPARED,0,,0,0,0,f0e71f5f32a18129b7172bc80670e9903198c2957f7df1c6059492261f3c1914
+ADD-10,§14.15,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,land-rules,land-rules,SOURCE_COMPARED,0,,0,0,0,ff9f487b243f890ab6c7891d78135f11d2a03c913194052e5ffc33ad3ec7bb1c
+ADD-11,§14.27,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,land-rules,land-rules,SOURCE_COMPARED,0,,0,0,0,29bfc02498539acb7e1643d8060efd50d46df7f130ef31b6ce3908fb4e484b29
+ADD-12,§16.51,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,land-rules,land-rules,SOURCE_COMPARED,0,,0,0,0,dd2b1633be6e53091a18a6be39a0616cb6ddf127e6a13d922d46bf755cac4531
+ADD-13,§19.62,DEFER,보류,불완전한 원문,land-rules,land-rules,INCOMPLETE_TEXT,0,,0,0,0,e857789c159ce1eb7f8da987fe613e6fe06f9efb22c7622e436791367c13b38f
+ADD-14,§20.63,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,land-rules,land-rules,SOURCE_COMPARED,0,,0,0,0,bd1bfcc8fef0d5a78fcf2b29dc4d9c002692a1e989107a3d62979254c794f2e6
+ADD-15,§21.11,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,land-rules,land-rules,SOURCE_COMPARED,0,,0,0,0,9462c51aeacfc3c000ed15a29bbf4d233525da548e771c7aa713ec6e7f2d8bca
+ADD-16,§21.63,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,land-rules,land-rules,SOURCE_COMPARED,0,,0,0,0,32b60cc09e22a0b0a1948c37509d3e67482bed583a80aae4e32000c23ec7c68e
+ADD-17,§21.67,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,land-rules,land-rules,SOURCE_COMPARED,0,,0,0,0,77740b9787dcec5b5dab0219b3d4ab6be6553cc8f92f92c8336c12f86bd12613
+ADD-18,§23.15,DEFER,보류,적용 대상 검토 필요,land-rules,land-rules,TARGET_REVIEW,0,,0,0,0,20d97f9a49aa6fc223454eacd68b9fd665365a44be19bbb780b00fe0c42b9e8e
+ADD-19,§24.79,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,land-rules,land-rules,SOURCE_COMPARED,0,,0,0,0,17ef192bdf96a0cb2261c786da10ea856fef3f5df392086eb2f238f5f23a4c1e
+ADD-20,§27.52,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,land-rules,land-rules,SOURCE_COMPARED,0,,0,0,0,9c49018642418ac3bcd7a4ec3a8ed9f8aac03baaf5020b32ed4b2d3d6b1b79c4
+ADD-21,§30.36,DEFER,보류,본문 대조 후 변경 전후값 심사 필요,land-rules,land-rules,SOURCE_COMPARED,0,,0,0,0,b75c98b8fac885db4490039d0b031125a3f29f1e4869a8b42aa2da37bd3b3d93
+COUNTER-1,section 1 A-E,DEFER,보류,일부만 판독,land-rules,counters,SECTION_SAMPLE,0,,0,0,0,6922e57a398adf69fdf2bce7456f821f3bdc2466295379ae62a9d889c4270199
+COUNTER-2,section 2 A-D,DEFER,보류,일부만 판독,land-rules,counters,SECTION_SAMPLE,0,,0,0,0,1392404fc59a0f83cd0d14540cc1ad19d26719ae65668263f0b4dd654ec47a20
+COUNTER-3,section 3 A,DEFER,보류,일부만 판독,land-rules,counters,SECTION_SAMPLE,0,,0,0,0,4aa1ef61051f047f5087f262a204947db42eebaf0c43dcb854e32c4319a22403
+COUNTER-4,section 4 A-D,DEFER,보류,일부만 판독,land-rules,counters,SECTION_SAMPLE,0,,0,0,0,db8f2fd47110f74763edb52d5e0521d077ae5ea7dbd87148220a3da02ac08730
+COUNTER-5,section 5 A,DEFER,보류,일부만 판독,land-rules,counters,SECTION_SAMPLE,0,,0,0,0,11a59d2f85d6551217a78d1d95be7198c827a8d72bd9e440455469cb3f9d8541
+COUNTER-6,section 6 none,NO_EDIT,추가 변경 불필요,문맥 또는 무변경,land-rules,counters,CONTEXT_ONLY,0,,0,0,0,79d4f520cda1eff068d933a64975bdf7812a69581c818b313ecd360c4648904a
+COUNTER-7,section 7 A-C,DEFER,보류,일부만 판독,land-rules,counters,SECTION_SAMPLE,0,,0,0,0,8483378fd59593e8981f2494a974652cdac6008dc8bac5091ec01f7aed0d727e
+COUNTER-8,section 8 A-B,DEFER,보류,해석 판정 필요,land-rules,counters,NEEDS_RULING,0,,0,0,0,197083c60083842e1b2dc875c32cbe410e0f0487ed7b1586a2fb19d3d8cc7593
+COUNTER-9,section 9 A,DEFER,보류,해석 판정 필요,land-rules,counters,NEEDS_RULING,0,,0,0,0,e84dedf07f1a253286bd8c72c453fc99fa3695e257ca33afae38c3fffac6800e

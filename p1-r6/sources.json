@@ -1,0 +1,56 @@
+[
+  {
+    "id": "H70",
+    "kind": "HISTORY",
+    "url": "https://www.britishmilitaryhistory.co.uk/wp-content/uploads/sites/124/2020/08/6-70-Infantry-Division-1941-43.pdf#page=5",
+    "locator": "14th Infantry Brigade, note 1",
+    "note": "14여단 소속의 서수 2와 본부의 별도 이력을 지지한다. 게임 복귀일은 제시하지 않는다.",
+    "review_kst": "2026-12-14",
+    "official": false
+  },
+  {
+    "id": "Y14",
+    "kind": "HISTORY",
+    "url": "https://www.generalstaff.org/NAF/Pt_I_1941-1942/941bkab.pdf#page=1",
+    "locator": "Tobruk, 27 November 1941",
+    "note": "14여단 목록의 서수 2를 뒷받침한다. 원작 표식의 정오표가 아니다.",
+    "review_kst": "2026-12-14",
+    "official": false
+  },
+  {
+    "id": "A22",
+    "kind": "HISTORY",
+    "url": "https://www.britishmilitaryhistory.co.uk/wp-content/uploads/sites/124/2020/09/7-Armoured-Division-1941-42.pdf#page=6",
+    "locator": "Note 8",
+    "note": "22여단이 1941년 10월에 도착했다는 기록이다. 개별 본부에 대한 게임의 일정을 정하지 않는다.",
+    "review_kst": "2026-12-14",
+    "official": false
+  },
+  {
+    "id": "N4",
+    "kind": "HISTORY",
+    "url": "https://www.britishmilitaryhistory.co.uk/wp-content/uploads/sites/124/2023/12/2-New-Zealand-Division-1939-1942.pdf#page=11",
+    "locator": "4th NZ Brigade, note 1",
+    "note": "제4여단의 상위 편제와 1942년 6월 사단 복귀를 뒷받침한다. 경기 중 개별 복귀는 보장하지 않는다.",
+    "review_kst": "2026-12-14",
+    "official": false
+  },
+  {
+    "id": "ORG",
+    "kind": "COMMUNITY",
+    "url": "https://basmith.net/cna/rules/70-organisation",
+    "locator": "SPI 4.42, R-100, R-154, E-016",
+    "note": "도착 일정 우선, 본부 단독 표기와 상위 철수의 차이, 기존 참조 무효를 교차검토했다. 커뮤니티 판정을 공식 규정으로 전환하지 않는다.",
+    "review_kst": "2026-12-14",
+    "official": false
+  },
+  {
+    "id": "GEO",
+    "kind": "COMMUNITY",
+    "url": "https://basmith.net/cna/data/",
+    "locator": "Map coordinates and geometry",
+    "note": "동일 행 33열과 다음 시트 01열의 접속 규약을 지지한다. 실물 34열의 모든 외곽과 지형은 검증하지 않는다.",
+    "review_kst": "2026-12-14",
+    "official": false
+  }
+]

@@ -1,0 +1,100 @@
+{
+  "anchor": "50e72fb7067c53d275fe996b8eae8c72097398b2cbd3e687e9ea0f5bc538431f",
+  "applied": 0,
+  "archive": {
+    "bytes": 195730,
+    "files": 12,
+    "largest": 65360,
+    "stages": 4
+  },
+  "borders": {
+    "OBSCURED": 5,
+    "OPEN_SCAN": 4,
+    "OUTLINE_ONLY": 4,
+    "PAIR_ONLY": 7
+  },
+  "checked_positions": {
+    "DEFER": 1,
+    "LOCAL_APPROVED": 14,
+    "RETAIN_PROJECTED": 4
+  },
+  "core_files": 10,
+  "counts": {
+    "borders": 20,
+    "decisions": 152,
+    "identities": 2,
+    "members": 4,
+    "plan": 19,
+    "relations": 2,
+    "reprints": 20,
+    "sources": 6
+  },
+  "date_kst": "2026-12-14",
+  "decisions": {
+    "DEFER": 120,
+    "LOCAL_APPROVED": 13,
+    "NO_EDIT": 5,
+    "OUT_OF_SCOPE": 12,
+    "RETAIN_PROJECTED": 2
+  },
+  "distinct_page_images": 139,
+  "engine_input": false,
+  "game_ready": false,
+  "holds": {
+    "H01": "UNRESOLVED",
+    "H02": "UNRESOLVED",
+    "H03": "UNRESOLVED",
+    "H04": "UNRESOLVED",
+    "H05": "UNRESOLVED",
+    "H06": "UNRESOLVED"
+  },
+  "ids": {
+    "PROJECT_GROUP": 1,
+    "PROJECT_ID": 1
+  },
+  "integrity": "PASS",
+  "local_approved": 13,
+  "low_contrast": 3,
+  "model": "gpt-6.3-astra",
+  "outer": {
+    "?": 12,
+    "C": 4,
+    "O": 4
+  },
+  "page_references": 159,
+  "preview": {
+    "after": "ab7de19dbeaf7e7c8d15f1b685f36de480d34151088e062cf807fbdf20946be9",
+    "batch": "980be601c136cee7c26c23ba615d2b8c3cec9690928f3c07d7f315da0bc59326",
+    "before": "c0897fd07ea0f5ca1af40c3b2324d13bf8069dc3bef030a7baa99527b7cf0c42",
+    "changes": 14,
+    "persisted": false,
+    "profile": "R6-PRIVATE-TRANSCRIPTION"
+  },
+  "previous": "08fb470b8c28654e6f86c5f6c4e44fb3a9dd2baebdaabc0c0c6a139cb5d2b8d5",
+  "profile": "PRIVATE-STAGING",
+  "qa": "P1-QA-008",
+  "references_with_preview": 16,
+  "relations": {
+    "EXPLICIT_REPEAT_GROUP_RETURN": 1,
+    "HQ_RETURN_UNRESOLVED": 1
+  },
+  "release": false,
+  "result": "PARTIAL",
+  "sources_approved": false,
+  "strict": "BLOCKED",
+  "strict_approvals": 0,
+  "tests": {
+    "optimized_same": 48,
+    "passed": 48,
+    "regression": 290,
+    "unique_total": 338
+  },
+  "verified_against": "review-006",
+  "workers": [
+    "r6map",
+    "r6cw",
+    "r6err",
+    "r6scope",
+    "r6qa"
+  ]
+}
