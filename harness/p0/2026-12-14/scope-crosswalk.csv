@@ -1,0 +1,22 @@
+inventory_id,doc17_scope,source_id,pdf_search_window,related_rows,note,acquisition,strict_gate
+INV-01,§1–4,land-rules,4-11,17,§4.6 구성품과 Land 45면 §3.6 추가 조항 확인,COLLECTED,BLOCKED
+INV-02,§5–7,land-rules,11-13,0,§33·48 교차참조 필요,COLLECTED,BLOCKED
+INV-03,§8–31,land-rules,13-43,67,§8.37은 합본 23면 삽입표도 대조. Land 45면 부록 별도,COLLECTED,BLOCKED
+INV-04,§32,land-rules,43-45,1,약식 적용성 분리,COLLECTED,BLOCKED
+INV-05,§33,air-logistics-rules,3,0,통합 순서 대조 필요,COLLECTED,BLOCKED
+INV-06,§34–35,air-logistics-rules,4-6,2,양측 표 대조,COLLECTED,BLOCKED
+INV-07,§36–38,air-logistics-rules,6-8,1,공통표 대조,COLLECTED,BLOCKED
+INV-08,§39–46,air-logistics-rules,8-17,22,표·각주 대조,COLLECTED,BLOCKED
+INV-09,§47,air-logistics-rules,17-18,0,약식 적용성 분리,COLLECTED,BLOCKED
+INV-10,§48,air-logistics-rules,18-20,0,18면은 도입. 인쇄 19면부터 §48,COLLECTED,BLOCKED
+INV-11,§49,air-logistics-rules,20,4,정오표 §49.4 추가 항목,COLLECTED,BLOCKED
+INV-12,§50–51,air-logistics-rules,20-21,2,수치·단위 미검증,COLLECTED,BLOCKED
+INV-13,§52,air-logistics-rules,21-22,1,공통표 대조,COLLECTED,BLOCKED
+INV-14,§53–54,air-logistics-rules,"22,27",1,23~26면 무번호 삽입표로 22면과 27면이 이어짐,COLLECTED,BLOCKED
+INV-15,§55–57,air-logistics-rules,27-29,5,지도와 공통표 대조,COLLECTED,BLOCKED
+INV-16,§58,air-logistics-rules,29,0,약식 적용성 분리,COLLECTED,BLOCKED
+INV-17,§59–63,air-logistics-rules,29-41,13,§59 공통 및 §60 초기 조건과 §61 이후 분리,COLLECTED,BLOCKED
+INV-18,§64,air-logistics-rules,41-42,0,41면 §64.2–4에서 §60 참조. §64.7은 41~42면,COLLECTED,BLOCKED
+INV-19,§65,air-logistics-rules,42-43,0,42면 §65 결론과 별도 해설 제목 구분,COLLECTED,BLOCKED
+INV-20,공식 errata,errata-1979-09,1-4,0,Land 45~46면 책내 부록도 포함,COLLECTED,BLOCKED
+INV-21,지도/표/OOB,maps counters charts-shared charts-axis charts-cw log-sheets,,16,자료별 위치는 아래 S4 계열과 core-files 참조,COLLECTED,BLOCKED

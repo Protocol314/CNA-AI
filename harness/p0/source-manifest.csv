@@ -1,0 +1,14 @@
+source_id,title,doc15_ref,url,locator,observed,next_check,edition,local_path,sha256,page,case_id,table_id,extraction_method,review_status,license_status,distribution,status,reviewer,review_date
+S1,Land Game,S1,https://www.spigames.net/PDFv10/CNA_LandGameRules.pdf,§1–32 후보,색인 표지와 §4.6 구성품 목록,판권면·판본·부록·별지와 인쇄면/스캔면 번호 대조,,,,,,,NONE,METADATA_ONLY,UNRESOLVED,BLOCKED,NOT_COLLECTED,P0-ROOT,2026-12-13
+S2,Air & Logistics,S2,https://spigames.net/PDFv10/CNA_AirGameRules.pdf,§33–58 후보,목록 Air Rules 및 S1 §4.6과 MOVES 49의 합본 설명,Air와 Logistics 각 목차·시작/종료면·누락·시나리오 포함 여부 확인,,,,,,,NONE,METADATA_ONLY,UNRESOLVED,BLOCKED,NOT_COLLECTED,P0-ROOT,2026-12-13
+S3,Scenarios,S3,https://spigames.net/PDFv10/CNA_Scenarios_DupFromAirRules.pdf,§59–65 후보,목록 Scenarios와 Air 중복 표기,S2 중복면 대응표 작성 및 Group Five 시작 자료와 §64.7 하위 항목 대조,,,,,,,NONE,METADATA_ONLY,UNRESOLVED,BLOCKED,NOT_COLLECTED,P0-ROOT,2026-12-13
+S4-ERR,Errata,S4,https://www.spigames.net/db_pages/ERR_CampaignforNorthAfrica.pdf,1979-09 후보,정오표 목록 및 색인 첫 면,발행 주체·적용 판본·후속 정정·수정 전후 case/표 대조,,,,,,,NONE,METADATA_ONLY,UNRESOLVED,BLOCKED,NOT_COLLECTED,P0-ROOT,2026-12-13
+S4-C,공통 차트,S4,https://www.spigames.net/rules_downloads.htm,Charts for Both,배포 목록과 MOVES 49의 분류,공통표 ID·부록·중복·공란·경계·각주 대조,,,,,,,NONE,METADATA_ONLY,UNRESOLVED,BLOCKED,NOT_COLLECTED,P0-ROOT,2026-12-13
+S4-A,Axis 차트,S4,https://www.spigames.net/rules_downloads.htm,Charts Axis,배포 목록과 MOVES 49의 분류,진영 전용표 ID·단위·축·예외·정오표 대조,,,,,,,NONE,METADATA_ONLY,UNRESOLVED,BLOCKED,NOT_COLLECTED,P0-ROOT,2026-12-13
+S4-CW,Commonwealth 차트,S4,https://www.spigames.net/rules_downloads.htm,Charts Commonwealth,배포 목록과 MOVES 49의 분류,진영 전용표 ID·단위·축·예외·정오표 대조,,,,,,,NONE,METADATA_ONLY,UNRESOLVED,BLOCKED,NOT_COLLECTED,P0-ROOT,2026-12-13
+S4-LOG,기록지,S4,https://www.spigames.net/rules_downloads.htm,Log Sheets / 1 per page,배포 목록,두 레이아웃 간 누락·기록 단위·열·초기값 출처 대조,,,,,,,NONE,METADATA_ONLY,UNRESOLVED,BLOCKED,NOT_COLLECTED,P0-ROOT,2026-12-13
+S4-MAP,지도 본판,S4,https://www.spigames.net/rules_downloads.htm,Maps,목록 및 S1 §4.6의 5개 구획,5개 구획의 범례·방향·좌표·경계 연결·지도 위 표 대조,,,,,,,NONE,METADATA_ONLY,UNRESOLVED,BLOCKED,NOT_COLLECTED,P0-ROOT,2026-12-13
+S4-OFF,별도 공간,S4,https://www.spigames.net/rules_downloads.htm,Maps / Charts 후보,docs/02와 S7에서 조사 대상 식별,Malta 및 holding box 수록 위치와 연결 참조 확인,,,,,,,NONE,METADATA_ONLY,UNRESOLVED,BLOCKED,NOT_COLLECTED,P0-ROOT,2026-12-13
+S4-TOK,카운터,S4,https://www.spigames.net/rules_downloads.htm,Counters,목록 및 S1 §4.6의 9장·1800개 후보,시트별 수량·앞뒷면 대응·식별자·정보 표식 분리,,,,,,,NONE,METADATA_ONLY,UNRESOLVED,BLOCKED,NOT_COLLECTED,P0-ROOT,2026-12-13
+S4-OOB,초기 편제와 배치,S3+S4,https://www.spigames.net/rules_downloads.htm,Scenarios / Charts / Counters 후보,docs/02 및 S1 §4.42 색인,양 진영 상하 관계·초기 수량·위치·자원·시작 선택지를 출처별 대조,,,,,,,NONE,METADATA_ONLY,UNRESOLVED,BLOCKED,NOT_COLLECTED,P0-ROOT,2026-12-13
+S4-ARR,도착 및 변동 일정,S4,https://www.spigames.net/rules_downloads.htm,Charts / 별지 후보,S1 §4.42–4.44 색인,양측 일정·도착 편제·특성 참조와 초기 배치 중복 대조,,,,,,,NONE,METADATA_ONLY,UNRESOLVED,BLOCKED,NOT_COLLECTED,P0-ROOT,2026-12-13

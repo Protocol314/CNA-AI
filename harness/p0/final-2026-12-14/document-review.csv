@@ -1,0 +1,18 @@
+source_id,sha256,edition,pdf_pages,printed_page_range,missing_pages,legibility,rights_status,reviewer_a,reviewer_b,status,notes
+land-rules,b362870368b9fb8abe6918195fdcf878d4a8041c557b835b9a1bdde3c8b76e99,SPI 1979 · 214P11,47,cover + 2-47,NOT_ESTABLISHED,RENDERED_PARTIAL_VISUAL,PRIVATE_REVIEW_ONLY,root,qa,PARTIAL,§4.1 좌표 규약과 지도 불일치. 45~46면 부록 포함. 인쇄 차수 미확인
+air-logistics-rules,9e11678e26269525c25fd276a760e827a7cc738b987b39e89fe14295a7164cf4,SPI 1979 · 214P12,48,cover + 2-22 + 4 inserts + 23-44,NOT_ESTABLISHED,RENDERED_PARTIAL_VISUAL,PRIVATE_REVIEW_ONLY,root,qa,PARTIAL,PDF 23~26 무번호 삽입. §60.31 지명 좌표와 §64.73 표 부호 검토 필요
+errata-1979-09,5db539e1fac4aea3ef152370fb732f1938307fe4b2d47ad93eb605db0a09f0fb,1979-09 · p1,4,PDF 1-4,NOT_ESTABLISHED,RENDERED_PARTIAL_VISUAL,PRIVATE_REVIEW_ONLY,root,source_check,PARTIAL,1~3면 텍스트와 4면 보완표 구별. 적용 판본·후속 정정 미확정
+charts-shared,51aa5a5bfdaca3d23794da71a45a830d98b798d060097cde6418126d6bd63bb0,SPI 1979 · 214P51,16,PDF 1-16,NOT_ESTABLISHED,RENDERED_PARTIAL_VISUAL,PRIVATE_REVIEW_ONLY,root,source_check,PARTIAL,색인 49건 위치 대조. 13면 상단에 12면 범례. 전체 셀 미승인
+charts-axis,9bbd997f5a50bc38b2c745d4cd951b14fcd7cf4467c7cf2d599f59695a6085ca,SPI 1979 · 214P63,36,PDF 1-36,NOT_ESTABLISHED,RENDERED_PARTIAL_VISUAL,PRIVATE_REVIEW_ONLY,root,runtime_check,PARTIAL,일정 2~3면과 OA 4~23면 일부 불일치. 별지 4면 추가 참조
+charts-cw,f75d074727071025f3145b273921ec03882b8b57cb4a429485995d4cf5255981,SPI 1979 · 214P64,32,PDF 1-32,NOT_ESTABLISHED,RENDERED_PARTIAL_VISUAL,PRIVATE_REVIEW_ONLY,root,qa,PARTIAL,일정 3~4면과 OA 5~21면 일부 불일치. 25면 회전 판독
+log-sheets,ff72bfafbeb98a31276cdda4383c9b26811b52059a5a1572af5736638554033b,214P62 · PDF 1,2,PDF 1-2,NOT_ESTABLISHED,RENDERED_PARTIAL_VISUAL,PRIVATE_REVIEW_ONLY,root,qa,PARTIAL,목차 13종과 5+8종 대응. Land §4.55·20.47 양식명과의 대응 미확정
+maps,8830ec78df489607a2cc7e2cbc8ddcc9457ecbad3b11df071a60d825dadfd030,sheets A-E,5,PDF 1-5,NOT_ESTABLISHED,RENDERED_PARTIAL_VISUAL,PRIVATE_REVIEW_ONLY,root,source_check,PARTIAL,4개 접합부 표본 및 D 정정 확인. 별도 공간·경계 전수 미검증
+counters,bc3e6c60131e8c813481510a5a0c991d027bdaaa7e0aa83f413737c22d62dae9,sections 1-9,6,PDF 1-6,NOT_ESTABLISHED,RENDERED_PARTIAL_VISUAL,PRIVATE_REVIEW_ONLY,root,runtime_check,PARTIAL,9번 양면. 합본 44~48면과 정정 반영 차이. 개별 전수 미검증
+scenarios,fa12488e59552d7b0ff0d5abefa891d4b81af0492256bec2d25f8d61ef040a66,same scans as 214P12 PDF 29-48,20,25-44,NOT_ESTABLISHED,RENDERED_PARTIAL_VISUAL,PRIVATE_REVIEW_ONLY,root,qa,PARTIAL,동일 스캔 20면. 독립 판본 대조에 사용 금지
+all-in-one,,,,,,,NOT_CONFIRMED,,,NOT_ACQUIRED,검증 승인 범위 밖. 핵심 미확보 수에 포함하지 않음
+log-sheets-single,,,,,,,NOT_CONFIRMED,,,NOT_ACQUIRED,검증 승인 범위 밖. 핵심 미확보 수에 포함하지 않음
+ia-original,,,,,,,NOT_CONFIRMED,,,NOT_ACQUIRED,검증 승인 범위 밖. 핵심 미확보 수에 포함하지 않음
+ia-text,,,,,,,NOT_CONFIRMED,,,NOT_ACQUIRED,검증 승인 범위 밖. 핵심 미확보 수에 포함하지 않음
+design-notes,,,,,,,NOT_CONFIRMED,,,NOT_ACQUIRED,검증 승인 범위 밖. 핵심 미확보 수에 포함하지 않음
+phoenix-review,,,,,,,NOT_CONFIRMED,,,NOT_ACQUIRED,검증 승인 범위 밖. 핵심 미확보 수에 포함하지 않음
+moves49-profile,,,,,,,NOT_CONFIRMED,,,NOT_ACQUIRED,검증 승인 범위 밖. 핵심 미확보 수에 포함하지 않음

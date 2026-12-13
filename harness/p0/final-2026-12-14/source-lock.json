@@ -1,0 +1,109 @@
+{
+  "id": "P0-F-20261214",
+  "scope": "CORE_10_PRIVATE_REVIEW",
+  "status": "LOCAL_BYTES_ONLY",
+  "external_digest_verified": false,
+  "edition_approved": false,
+  "redistribution": "BLOCKED",
+  "strict": "BLOCKED",
+  "sources": [
+    {
+      "source_id": "land-rules",
+      "local_path": "reference_pack/.local/originals/01_rules/CNA_LandGameRules.pdf",
+      "sha256": "b362870368b9fb8abe6918195fdcf878d4a8041c557b835b9a1bdde3c8b76e99",
+      "bytes": 7971139,
+      "pdf_pages": 47,
+      "duplicate_of": null
+    },
+    {
+      "source_id": "air-logistics-rules",
+      "local_path": "reference_pack/.local/originals/01_rules/CNA_AirGameRules.pdf",
+      "sha256": "9e11678e26269525c25fd276a760e827a7cc738b987b39e89fe14295a7164cf4",
+      "bytes": 8576796,
+      "pdf_pages": 48,
+      "duplicate_of": null
+    },
+    {
+      "source_id": "errata-1979-09",
+      "local_path": "reference_pack/.local/originals/02_errata/ERR_CampaignforNorthAfrica.pdf",
+      "sha256": "5db539e1fac4aea3ef152370fb732f1938307fe4b2d47ad93eb605db0a09f0fb",
+      "bytes": 487569,
+      "pdf_pages": 4,
+      "duplicate_of": null
+    },
+    {
+      "source_id": "charts-shared",
+      "local_path": "reference_pack/.local/originals/04_charts/CNA_ChartsBothPlayers.pdf",
+      "sha256": "51aa5a5bfdaca3d23794da71a45a830d98b798d060097cde6418126d6bd63bb0",
+      "bytes": 10208349,
+      "pdf_pages": 16,
+      "duplicate_of": null
+    },
+    {
+      "source_id": "charts-axis",
+      "local_path": "reference_pack/.local/originals/04_charts/CNA_ChartsAxisPlayer.pdf",
+      "sha256": "9bbd997f5a50bc38b2c745d4cd951b14fcd7cf4467c7cf2d599f59695a6085ca",
+      "bytes": 24633364,
+      "pdf_pages": 36,
+      "duplicate_of": null
+    },
+    {
+      "source_id": "charts-cw",
+      "local_path": "reference_pack/.local/originals/04_charts/CNA_ChartsCWPlayer.pdf",
+      "sha256": "f75d074727071025f3145b273921ec03882b8b57cb4a429485995d4cf5255981",
+      "bytes": 18754395,
+      "pdf_pages": 32,
+      "duplicate_of": null
+    },
+    {
+      "source_id": "log-sheets",
+      "local_path": "reference_pack/.local/originals/04_charts/CNA_Charts_LogSheets.pdf",
+      "sha256": "ff72bfafbeb98a31276cdda4383c9b26811b52059a5a1572af5736638554033b",
+      "bytes": 4042588,
+      "pdf_pages": 2,
+      "duplicate_of": null
+    },
+    {
+      "source_id": "maps",
+      "local_path": "reference_pack/.local/originals/03_maps/CNA_Maps.pdf",
+      "sha256": "8830ec78df489607a2cc7e2cbc8ddcc9457ecbad3b11df071a60d825dadfd030",
+      "bytes": 48700355,
+      "pdf_pages": 5,
+      "duplicate_of": null
+    },
+    {
+      "source_id": "counters",
+      "local_path": "reference_pack/.local/originals/05_counters/CNA_Counters.pdf",
+      "sha256": "bc3e6c60131e8c813481510a5a0c991d027bdaaa7e0aa83f413737c22d62dae9",
+      "bytes": 11449794,
+      "pdf_pages": 6,
+      "duplicate_of": null
+    },
+    {
+      "source_id": "scenarios",
+      "local_path": "reference_pack/.local/originals/06_scenarios/CNA_Scenarios_DupFromAirRules.pdf",
+      "sha256": "fa12488e59552d7b0ff0d5abefa891d4b81af0492256bec2d25f8d61ef040a66",
+      "bytes": 2860411,
+      "pdf_pages": 20,
+      "duplicate_of": "air-logistics-rules:29-48"
+    }
+  ],
+  "evidence": {
+    "harness/p0/2026-12-14/common-chart-index.csv": "954fb10ce9a1d87b02163cebc8ad5e2b023716fd79d565bf3734f346e11fa270",
+    "harness/p0/2026-12-14/core-files.csv": "e7d24393751d48f308d9602f433510bb7a1c205fe3e1e796f87abc97c331a41e",
+    "harness/p0/2026-12-14/duplicate-pages.csv": "ffb758ccfc7b63c303f59237395cbecff4d35383037ffb8aad7fbca28ef3c66f",
+    "harness/p0/2026-12-14/errata-links.csv": "a29ac7847de2450084e6cbacb9a2fdd881e06e2ad85968fbfb273bf121d373e1",
+    "harness/p0/2026-12-14/pack-inputs.sha256": "5a5e900abbbec43f37da181a5cd3adc19558a1c582e3e84f47a2a1c07d91f5c9",
+    "harness/p0/2026-12-14/page-index.csv": "f13c63de6a1260a1a48098749fb0bc6fba761724ec19821ed52f1e376dc81a7d",
+    "harness/p0/2026-12-14/scope-crosswalk.csv": "0b3d54496712f1bc89fb6a37c3d3e88ef550bfb4c00be8600aa8b44d772a2ce6",
+    "harness/p0/2026-12-14/source-crosswalk.csv": "7c02fd3bf139700cc0acb497b662125097f3b9a9014839c9517a594fa26cb1d5",
+    "harness/p0/inputs.sha256": "a95f736418e989aac389b5c44fcc197bec6404cd8e6b99b10ecce81ad4148262",
+    "harness/p0/rule-inventory.csv": "04356dc57e7c025e4e45758f36e372bd46548110e593011569b27689c3fc8b6d",
+    "harness/p0/source-manifest.csv": "b3e5634599eda4fe7f4986f403e1dc5d088dafe7111f2f8556c98c45fdb97000",
+    "harness/p0/capabilities.json": "f6608b4699430ef07abd08d4f7258cd444a435b6f2cae9bf04b8c46490d7e6b0",
+    "reference_pack/.local/p0-20261214/audit.json": "60fe3542b85d83a99b2466cffb3ded1b5db236a68d3d68786e9fd7bbe024b835",
+    "reference_pack/.local/p0-20261214/before.json": "9c5c7b08b5e960e582c9bf8bb1f0af4b6793fc534fe6e55801d95b96f14979c8",
+    "reference_pack/.local/p0-20261214/fetch-sandbox.json": "053aece4e3a5d2ca1fec402cb4859d4eb630ced97f4d1a0150fc664fa830bc5f",
+    "reference_pack/.local/p0-20261214/fetch_report.json": "f55666f6d7827d5db52fcfeab83d03826b8731a2617b843ea8f624d41e6e2dc7"
+  }
+}

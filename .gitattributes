@@ -1,0 +1,2 @@
+# Preserve the exact bytes used in the versioned SHA-256 inventories.
+* -text whitespace=cr-at-eol

@@ -1,0 +1,481 @@
+{
+  "version": "P0-D1",
+  "as_of_kst": "2026-12-14",
+  "phase": "P0",
+  "decision": "SCOPE_FIXED",
+  "preparation": {
+    "decision": "ACCEPTED",
+    "stack": {
+      "python": "3.14",
+      "runtime_dependencies": "standard_library",
+      "tests": "unittest",
+      "records": "JSONL",
+      "workspace": "independent_path"
+    },
+    "per_local_validation": {
+      "max_seconds": 1800,
+      "max_workers": 2,
+      "max_processes": 2,
+      "max_memory_bytes": 2147483648,
+      "max_new_bytes": 104857600,
+      "external_api_calls": 0,
+      "additional_payments": 0,
+      "game_runs": 0,
+      "search_nodes": 0,
+      "retries": 0
+    },
+    "model_budget": {
+      "decision": "SEPARATE_APPROVAL_REQUIRED",
+      "calls": null,
+      "tokens": null,
+      "cost": null
+    },
+    "limits_enforcement": "NOT_TESTED"
+  },
+  "current_gate": {
+    "p0": "PARTIAL",
+    "p1_synthetic_design": "READY",
+    "p1_execution": "NOT_AUTHORIZED",
+    "p1_original_data": "BLOCKED",
+    "full_adjudicated": "BLOCKED",
+    "full_strict": "BLOCKED",
+    "competitive": "BLOCKED",
+    "seats": "UNRESTRICTED",
+    "model_budget": "SEPARATE_APPROVAL_REQUIRED",
+    "production_data_reuse": "NOT_APPROVED",
+    "redistribution": "BLOCKED"
+  },
+  "next_scope": {
+    "profile": "DEV-SLICE",
+    "input": "SYNTHETIC_ONLY",
+    "root": "p1-synthetic/",
+    "paths": [
+      "schemas/",
+      "src/cna_core/",
+      "src/cna_data/",
+      "tests/",
+      "evidence/"
+    ],
+    "packages": [
+      {
+        "id": "P1-A",
+        "title": "합성 자료 계약",
+        "inputs": "가상 출처 두 개, 빈 값·중복·미승인·계약 위반 예제",
+        "accept": "검증된 입력만 허용. 누락값을 0으로 대체하지 않고 출처·프로필 위조를 거부.",
+        "validation": [
+          "V01",
+          "V03",
+          "V06"
+        ],
+        "execution": "NOT_RUN"
+      },
+      {
+        "id": "P1-B",
+        "title": "결정론적 코어",
+        "inputs": "합성 명령 한 건, 중복·오래된 버전·금지 요청",
+        "accept": "단일 작성자. 고정 시드와 정확 수치로 승인된 명령만 변경. 거부 시 상태와 난수 소비량 불변.",
+        "validation": [
+          "V03",
+          "V04",
+          "V06",
+          "V07"
+        ],
+        "execution": "NOT_RUN"
+      },
+      {
+        "id": "P1-C",
+        "title": "합성 참조 검증",
+        "inputs": "가상 두 구역, 경계 별칭, 중복 개체와 후발·복귀 예제",
+        "accept": "별칭 중복과 이중 생성을 차단. 인접 대칭·순환 거부·복귀 보존. 원본 판정이나 지도 도입 없음.",
+        "validation": [
+          "V01",
+          "V04"
+        ],
+        "execution": "NOT_RUN"
+      },
+      {
+        "id": "P1-D",
+        "title": "독립 재생",
+        "inputs": "합성 이벤트와 체크포인트, 변조·누락 복사본",
+        "accept": "별도 검증기로 처음부터와 중간부터의 이벤트 순서·최종 해시 일치. 변조·순서 교체·누락 위치 탐지.",
+        "validation": [
+          "V07",
+          "V10"
+        ],
+        "execution": "NOT_RUN"
+      }
+    ],
+    "excluded": [
+      "originals",
+      "real_tables",
+      "production_import",
+      "campaign_logic",
+      "ai_seats",
+      "games",
+      "search",
+      "installation",
+      "external_calls",
+      "publication"
+    ]
+  },
+  "inventory": [
+    {
+      "inventory_id": "INV-01",
+      "case": "§1–4",
+      "coverage": "COLLECTED",
+      "strict": "BLOCKED",
+      "next_scope": "CONTRACT",
+      "limit": "출처·개체 ID와 읽기 권한의 형식",
+      "decision_ids": [
+        "D02",
+        "D05",
+        "D07",
+        "D08",
+        "D11",
+        "D19"
+      ]
+    },
+    {
+      "inventory_id": "INV-02",
+      "case": "§5–7",
+      "coverage": "COLLECTED",
+      "strict": "BLOCKED",
+      "next_scope": "CONTRACT",
+      "limit": "시점·버전만 검증. 실제 단계 순서 제외",
+      "decision_ids": [
+        "D01",
+        "D14",
+        "D15"
+      ]
+    },
+    {
+      "inventory_id": "INV-03",
+      "case": "§8–31",
+      "coverage": "COLLECTED",
+      "strict": "BLOCKED",
+      "next_scope": "LATER",
+      "limit": "육상 판정과 원본 비용·예외",
+      "decision_ids": [
+        "D01",
+        "D05",
+        "D07",
+        "D08",
+        "D09",
+        "D10",
+        "D11",
+        "D13",
+        "D19",
+        "D20"
+      ]
+    },
+    {
+      "inventory_id": "INV-04",
+      "case": "§32",
+      "coverage": "COLLECTED",
+      "strict": "BLOCKED",
+      "next_scope": "EXCLUDED",
+      "limit": "약식 대체 규칙",
+      "decision_ids": [
+        "D14"
+      ]
+    },
+    {
+      "inventory_id": "INV-05",
+      "case": "§33",
+      "coverage": "COLLECTED",
+      "strict": "BLOCKED",
+      "next_scope": "LATER",
+      "limit": "항공 통합 단계",
+      "decision_ids": [
+        "D14"
+      ]
+    },
+    {
+      "inventory_id": "INV-06",
+      "case": "§34–35",
+      "coverage": "COLLECTED",
+      "strict": "BLOCKED",
+      "next_scope": "LATER",
+      "limit": "항공 자료와 진영별 표",
+      "decision_ids": [
+        "D12",
+        "D13"
+      ]
+    },
+    {
+      "inventory_id": "INV-07",
+      "case": "§36–38",
+      "coverage": "COLLECTED",
+      "strict": "BLOCKED",
+      "next_scope": "LATER",
+      "limit": "거리 및 시설. 지도 C 각주는 출처로만 참조",
+      "decision_ids": [
+        "D02",
+        "D04"
+      ]
+    },
+    {
+      "inventory_id": "INV-08",
+      "case": "§39–46",
+      "coverage": "COLLECTED",
+      "strict": "BLOCKED",
+      "next_scope": "LATER",
+      "limit": "항공 표와 예외",
+      "decision_ids": [
+        "D13",
+        "D19"
+      ]
+    },
+    {
+      "inventory_id": "INV-09",
+      "case": "§47",
+      "coverage": "COLLECTED",
+      "strict": "BLOCKED",
+      "next_scope": "EXCLUDED",
+      "limit": "약식 군수",
+      "decision_ids": [
+        "D14"
+      ]
+    },
+    {
+      "inventory_id": "INV-10",
+      "case": "§48",
+      "coverage": "COLLECTED",
+      "strict": "BLOCKED",
+      "next_scope": "LATER",
+      "limit": "군수 통합 단계",
+      "decision_ids": [
+        "D14"
+      ]
+    },
+    {
+      "inventory_id": "INV-11",
+      "case": "§49",
+      "coverage": "COLLECTED",
+      "strict": "BLOCKED",
+      "next_scope": "LATER",
+      "limit": "연료 및 시점",
+      "decision_ids": [
+        "D01"
+      ]
+    },
+    {
+      "inventory_id": "INV-12",
+      "case": "§50–51",
+      "coverage": "COLLECTED",
+      "strict": "BLOCKED",
+      "next_scope": "LATER",
+      "limit": "재고·소비와 단위",
+      "decision_ids": [
+        "D11",
+        "D13"
+      ]
+    },
+    {
+      "inventory_id": "INV-13",
+      "case": "§52",
+      "coverage": "COLLECTED",
+      "strict": "BLOCKED",
+      "next_scope": "LATER",
+      "limit": "급수 표 및 예외",
+      "decision_ids": [
+        "D13"
+      ]
+    },
+    {
+      "inventory_id": "INV-14",
+      "case": "§53–54",
+      "coverage": "COLLECTED",
+      "strict": "BLOCKED",
+      "next_scope": "LATER",
+      "limit": "운송·저장과 표",
+      "decision_ids": [
+        "D13"
+      ]
+    },
+    {
+      "inventory_id": "INV-15",
+      "case": "§55–57",
+      "coverage": "COLLECTED",
+      "strict": "BLOCKED",
+      "next_scope": "LATER",
+      "limit": "항구·선단, 선택 규정 제외",
+      "decision_ids": [
+        "D09",
+        "D13",
+        "D14"
+      ]
+    },
+    {
+      "inventory_id": "INV-16",
+      "case": "§58",
+      "coverage": "COLLECTED",
+      "strict": "BLOCKED",
+      "next_scope": "EXCLUDED",
+      "limit": "약식 항공",
+      "decision_ids": [
+        "D14"
+      ]
+    },
+    {
+      "inventory_id": "INV-17",
+      "case": "§59–63",
+      "coverage": "COLLECTED",
+      "strict": "BLOCKED",
+      "next_scope": "CONTRACT",
+      "limit": "합성 초기 배치·후발 이벤트 충돌만. 실제 시나리오 제외",
+      "decision_ids": [
+        "D04",
+        "D05",
+        "D06",
+        "D07",
+        "D08",
+        "D09",
+        "D12",
+        "D14"
+      ]
+    },
+    {
+      "inventory_id": "INV-18",
+      "case": "§64",
+      "coverage": "COLLECTED",
+      "strict": "BLOCKED",
+      "next_scope": "LATER",
+      "limit": "정상·조기 종료와 점수 판정",
+      "decision_ids": [
+        "D14",
+        "D15",
+        "D16",
+        "D17",
+        "D18"
+      ]
+    },
+    {
+      "inventory_id": "INV-19",
+      "case": "§65",
+      "coverage": "COLLECTED",
+      "strict": "BLOCKED",
+      "next_scope": "REFERENCE",
+      "limit": "해설과 참고 문헌",
+      "decision_ids": [
+        "D14"
+      ]
+    },
+    {
+      "inventory_id": "INV-20",
+      "case": "공식 errata",
+      "coverage": "COLLECTED",
+      "strict": "BLOCKED",
+      "next_scope": "CONTRACT",
+      "limit": "규칙 메타데이터·변경 이력·거부 검사",
+      "decision_ids": [
+        "D01",
+        "D03",
+        "D05",
+        "D06",
+        "D07",
+        "D08",
+        "D09",
+        "D10",
+        "D12",
+        "D13",
+        "D14",
+        "D19",
+        "D20"
+      ]
+    },
+    {
+      "inventory_id": "INV-21",
+      "case": "지도/표/OOB",
+      "coverage": "COLLECTED",
+      "strict": "BLOCKED",
+      "next_scope": "CONTRACT",
+      "limit": "합성 경계·편제·셀 참조 형태 검증",
+      "decision_ids": [
+        "D02",
+        "D03",
+        "D04",
+        "D05",
+        "D06",
+        "D07",
+        "D11",
+        "D12",
+        "D13",
+        "D19"
+      ]
+    }
+  ],
+  "holds": [
+    {
+      "id": "H01",
+      "reviewer_role": "지도 심사",
+      "affects": "B/C 50행 해안 등 실물 지형이 불일치하는 접합부",
+      "release": "위치 일치만으로 통행을 결정하지 않는다. 육지/해상 표식과 양측 반쪽을 재판독해 양방향 확인.",
+      "decision_ids": [
+        "D02",
+        "D03"
+      ],
+      "status": "UNRESOLVED"
+    },
+    {
+      "id": "H02",
+      "reviewer_role": "편제 심사",
+      "affects": "동명이인·상하위 ID·철수 복귀 이력 및 식별 불명 항목",
+      "release": "상위 편제·카운터·시점별 이벤트까지 교차 대조해 한 건으로 식별. 불가 시 그 항목의 배치·등장만 차단.",
+      "decision_ids": [
+        "D05",
+        "D06",
+        "D08",
+        "D12"
+      ],
+      "status": "UNRESOLVED"
+    },
+    {
+      "id": "H03",
+      "reviewer_role": "편제 심사",
+      "affects": "Matruh 변환·해체 시점의 예외 소속 처리",
+      "release": "초기 예외가 종료되는 시점, 잔존 개체 관계와 Land §19.22의 적용 가능성을 별도 확인. 변환 전후 관계를 추측하지 않음.",
+      "decision_ids": [
+        "D07"
+      ],
+      "status": "UNRESOLVED"
+    },
+    {
+      "id": "H04",
+      "reviewer_role": "종료 심사",
+      "affects": "§64.73 두 흔적의 strict 판독과 미기록 점수",
+      "release": "다른 판본 또는 검토자 승인으로 4·7행 확정. 누락 입력은 두 프로필에서 모두 결과 산출 차단.",
+      "decision_ids": [
+        "D16",
+        "D17",
+        "D18"
+      ],
+      "status": "UNRESOLVED"
+    },
+    {
+      "id": "H05",
+      "reviewer_role": "출처 심사",
+      "affects": "전용표·각주·셀·카운터·정오표 미대조분",
+      "release": "107행의 실제 적용성 확인, 45행의 선행값 및 승인 대조. 모든 필수 셀을 출처·해시·독립 검증으로 연결.",
+      "decision_ids": [
+        "D01",
+        "D03",
+        "D10",
+        "D11",
+        "D13",
+        "D19"
+      ],
+      "status": "UNRESOLVED"
+    },
+    {
+      "id": "H06",
+      "reviewer_role": "규칙 심사",
+      "affects": "§15.55의 strict 적용 범위",
+      "release": "D20은 비정식 비교에만 채택한다. 정식 판본의 적용 근거, 표식 예외와 경계 예제에 대한 독립 심사를 확보한다.",
+      "decision_ids": [
+        "D20"
+      ],
+      "status": "UNRESOLVED"
+    }
+  ]
+}

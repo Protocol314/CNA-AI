@@ -1,0 +1,55 @@
+# Local sources, readings, archives and credentials never belong in a public tree.
+.local/
+.env
+.env.*
+.venv/
+__pycache__/
+*.py[cod]
+*.pdf
+*.pem
+*.key
+*.zip
+*.7z
+*.png
+*.jpg
+*.tiff
+*.webp
+*.vmod
+
+# The reference pack contains both bibliographic metadata and private samples.
+/reference_pack/docs/04-errata-review.md
+/reference_pack/templates/errata_register.csv
+
+# Mixed review records. Only source-free summaries and indexes are shared.
+/harness/context/*
+!/harness/context/phase-00.md
+!/harness/context/phase-01.md
+/harness/p0/2026-12-14/errata-links.csv
+/harness/p0/decisions-*/adjudications.json
+/harness/p0/decisions-*/verify.py
+/harness/p0/final-*/audit-fixtures.json
+/harness/p0/final-*/decisions.md
+/harness/p0/final-*/errata-review.csv
+/harness/p0/final-*/verify.py
+/harness/p1/applicability-*/errata-samples.csv
+/harness/p1/applicability-*/holds.json
+/harness/p1/r*/borders.csv
+/harness/p1/r6-*/verify.py
+
+# Some private readings also occur in code, reader instructions and assertions.
+/p1-r2/READERS.md
+/p1-r2/tests/test_integration.py
+/p1-r3/BOUNDARY.md
+/p1-r3/IDENTITY.md
+/p1-r3/markers.py
+/p1-r3/tests/test_evidence.py
+/p1-r4/roster4.py
+/p1-r4/review4.py
+/p1-r4/package4.py
+/p1-r4/tests/
+/p1-r5/entities5.py
+/p1-r5/ledger.py
+/p1-r5/timeline5.py
+/p1-r5/tests/
+/p1-r6/roster6.py
+/p1-r6/tests/

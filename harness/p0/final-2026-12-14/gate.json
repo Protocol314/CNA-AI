@@ -1,0 +1,57 @@
+{
+  "phase": "P0",
+  "date_kst": "2026-12-14",
+  "source": "user_choice_2026-12-14",
+  "supersedes": "harness/p0/capabilities.json (planning approvals only)",
+  "status": "PARTIAL",
+  "preparation": {
+    "decision": "ACCEPTED",
+    "stack": {
+      "python": "3.14",
+      "runtime_dependencies": "standard_library",
+      "tests": "unittest",
+      "records": "JSONL",
+      "workspace": "independent_path"
+    },
+    "per_local_validation": {
+      "max_seconds": 1800,
+      "max_workers": 2,
+      "max_processes": 2,
+      "max_memory_bytes": 2147483648,
+      "max_new_bytes": 104857600,
+      "external_api_calls": 0,
+      "additional_payments": 0,
+      "game_runs": 0,
+      "search_nodes": 0,
+      "retries": 0
+    },
+    "model_budget": {
+      "decision": "SEPARATE_APPROVAL_REQUIRED",
+      "calls": null,
+      "tokens": null,
+      "cost": null
+    },
+    "limits_enforcement": "NOT_TESTED"
+  },
+  "gates": {
+    "source_integrity": "PASS",
+    "private_review": "APPROVED_CORE_10_ONLY",
+    "edition_review": "PARTIAL",
+    "source_reviewed": 0,
+    "detail_approval": "PENDING",
+    "production_data_reuse": "NOT_APPROVED",
+    "redistribution": "BLOCKED",
+    "P1": "HOLD",
+    "P1_execution_authorized": false,
+    "strict": "BLOCKED",
+    "seat_isolation": "UNRESTRICTED",
+    "competitive": "BLOCKED",
+    "bulk": "BLOCKED"
+  },
+  "execution": {
+    "engine": "NOT_RUN",
+    "game": "NOT_RUN",
+    "search": "NOT_RUN",
+    "publication": "NOT_RUN"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "phase": "P0",
+  "date_kst": "2026-12-13",
+  "status": "PARTIAL",
+  "environment": {
+    "os": "Windows NT 10.0.26300.0 x64",
+    "powershell": "7.7.0",
+    "codex_desktop_package": "26.1209.5187.0",
+    "codex_cli": "0.166.0",
+    "git": "2.54.0.windows.1",
+    "git_worktree": false,
+    "commit": null,
+    "python": "3.14.0",
+    "sqlite": "3.50.4",
+    "node": "25.9.0",
+    "python_isolated_lookup": {
+      "openai": false,
+      "openai_codex": false,
+      "pytest": false,
+      "hypothesis": false
+    },
+    "node_local_codex_sdk": "MODULE_NOT_FOUND",
+    "logical_processors": 16,
+    "dotnet_gc_total_available_memory_bytes": 68406099968,
+    "drive_free_bytes_sample": 215073488896
+  },
+  "native": {
+    "model_list_tool": "list_agent_models",
+    "astra_choices": {
+      "gpt-6.3-astra": "low medium(default) high xhigh max ultra persistent",
+      "gpt-6.2-astra": "low medium(default) high xhigh max ultra",
+      "gpt-6-astra": "low medium(default) high xhigh max ultra"
+    },
+    "spawn_model_requested": "gpt-6.3-astra",
+    "spawn_model_override_accepted": true,
+    "backend_build": null,
+    "effort_override": null,
+    "fork_turns": "none",
+    "session_slots_including_root": 4,
+    "observed_running_children": [
+      "source_check",
+      "runtime_check"
+    ],
+    "observed_depth": 1,
+    "maximum_depth": null,
+    "probes": [
+      {
+        "task_id": "P0-SRC",
+        "worker": "source_check",
+        "start_utc": "2026-12-13T14:41:51.1669927Z",
+        "end_utc": "2026-12-13T14:42:06.0150871Z",
+        "shell_calls_reported": 4,
+        "path": "docs/17-rule-coverage-register.md",
+        "sha256_reported": "37084f170e6f08434a74f6c25d4d9094cfda7f306caaeb8332f843df2a986c86",
+        "marker": "Q7tK4wB9",
+        "file_count": 24,
+        "candidate_rows": 21,
+        "result": "BLOCKED"
+      },
+      {
+        "task_id": "P0-ENV",
+        "worker": "runtime_check",
+        "start_utc": "2026-12-13T14:41:59.5301209Z",
+        "end_utc": "2026-12-13T14:42:15.7289436Z",
+        "shell_calls_reported": 4,
+        "path": "GOALS.md",
+        "sha256_reported": "55364b02c3dd1b54ebc7e7e6ab3f3b9e069bc054e0c58c075ed59ed4e09d19fa",
+        "result": "PARTIAL"
+      },
+      {
+        "task_id": "P0-RESUME",
+        "worker": "source_check",
+        "prior_marker": "Q7tK4wB9",
+        "prior_file_count": 24,
+        "result": "PASS"
+      }
+    ],
+    "json_replies_observed": 3,
+    "json_schema_enforcement": "NOT_TESTED",
+    "restart_recovery": "NOT_TESTED",
+    "workspace_read": "OBSERVED",
+    "workspace_write": "NOT_TESTED",
+    "seat_isolation": "UNRESTRICTED",
+    "competitive_blind": "BLOCKED"
+  },
+  "local_process_probes": [
+    {
+      "id": "P0-WAIT",
+      "elapsed_ms": 4000,
+      "yielded": false,
+      "exit": 0
+    },
+    {
+      "id": "P0-WAIT-2",
+      "elapsed_ms": 15000,
+      "yielded": true,
+      "exit": 0
+    }
+  ],
+  "usage": {
+    "account_window_observed_utc": "2026-12-13T14:44:40Z",
+    "window_minutes": 10080,
+    "used_percent_account_wide": 30,
+    "project_model_calls": null,
+    "project_tokens": null,
+    "project_cost": null,
+    "approved_batch_budget": null,
+    "external_responses_api_calls": 0,
+    "game_runs": 0,
+    "search_nodes": 0
+  },
+  "limits": {
+    "strict": "BLOCKED",
+    "competitive": "BLOCKED",
+    "P1": "PENDING_APPROVAL",
+    "bulk": "BLOCKED"
+  }
+}

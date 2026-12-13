@@ -1,0 +1,4 @@
+# Restricted reference originals, OCR, downloads and local audit records
+.local/
+__pycache__/
+*.pyc
