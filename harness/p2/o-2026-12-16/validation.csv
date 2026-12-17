@@ -1,0 +1,13 @@
+id,scope,status,evidence,limit
+V01,Source custody,PARTIAL,Parent seal and source pages with 1979 SEP-056-1,No new official approvals
+V02,Sequence,PARTIAL,Authenticated N interruptions and guard transitions,Calendar and convoy windows are fixtures
+V03,Numeric boundaries,PARTIAL,Signed ties and all minimum-distance residuals and guard loads,Three development interpretations
+V04,Conservation,PARTIAL,Active plus removed plus captured subset and detached guards,Isolated prisoner groups
+V05,Campaign limits,NOT_RUN,No winner evaluated,GT1 fork only
+V06,Authority,PARTIAL,Stale and duplicate orders rejected with atomic updates,Local test host
+V07,Random stream,PARTIAL,Secondary dice at N offset and prior rejections retained,No distribution certification
+V08,Multiple agents,NOT_RUN,No seat experiments,Local synthetic calls
+V09,Isolation,PARTIAL,Captor observes own units only,UNRESTRICTED runtime
+V10,Replay,PARTIAL,Independent branches and guard reconstruction and tamper detection,No official run
+V11,Stress,NOT_RUN,Bounded branch checks only,No full-run stress testing
+V12,Competition,BLOCKED,Development modes segregated,No leaderboard

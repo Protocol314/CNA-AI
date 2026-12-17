@@ -1,0 +1,5 @@
+inventory,indexed,linked,errata_refs,chart_refs,scope,verified_effects,full_strict
+INV-01,51,0,17,0,NUMBER_PAGE,0,BLOCKED
+INV-02,32,11,0,2,NUMBER_PAGE_AND_SCOPE_NOTES,0,BLOCKED
+INV-03,838,65,67,24,NUMBER_PAGE,0,BLOCKED
+INV-04,61,0,1,0,VARIANT_ONLY,0,NOT_APPLICABLE

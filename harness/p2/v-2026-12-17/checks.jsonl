@@ -1,0 +1,6 @@
+{"command":"python -I -B -X utf8 p2-v/cli.py test","exit":0,"expected":0,"id":"test","seconds":9.847,"tests":34}
+{"command":"python -I -B -X utf8 p2-v/cli.py seal --anchor 1888a5862c56b6307d4c4aea6a832410e4ed38bbc8b504d28d90ed886cec4a8e","exit":0,"expected":0,"id":"seal","seconds":192.096,"tests":0}
+{"command":"python -I -B -X utf8 harness/p2/v-2026-12-17/exercise.py","exit":0,"expected":0,"id":"exercise","seconds":9.992,"tests":0}
+{"command":"python -I -B -X utf8 harness/p2/v-2026-12-17/sweep.py --record","exit":0,"expected":0,"id":"record","seconds":10.741,"tests":0}
+{"command":"python -I -B -X utf8 harness/p2/v-2026-12-17/verify.py --traces","exit":0,"expected":0,"id":"independent","seconds":182.316,"tests":0}
+{"command":"python -I -B -X utf8 p2-v/cli.py verify --anchor 1888a5862c56b6307d4c4aea6a832410e4ed38bbc8b504d28d90ed886cec4a8e","exit":0,"expected":0,"id":"verify","seconds":187.94,"tests":0}

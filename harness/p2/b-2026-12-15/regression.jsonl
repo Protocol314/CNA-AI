@@ -1,0 +1,16 @@
+{"id":"b-reg-a","command":"python -I -B -X utf8 p2-a/cli.py test","expected":0,"exit":0,"seconds":2.719,"tests":37}
+{"id":"b-reg-r13","command":"python -I -B -X utf8 p1-r13/cli.py test","expected":0,"exit":0,"seconds":4.975,"tests":32}
+{"id":"b-reg-r12","command":"python -I -B -X utf8 p1-r12/cli.py test","expected":0,"exit":0,"seconds":3.892,"tests":19}
+{"id":"b-reg-r11","command":"python -I -B -X utf8 p1-r11/cli.py test","expected":0,"exit":0,"seconds":2.658,"tests":12}
+{"id":"b-reg-r10","command":"python -I -B -X utf8 p1-r10/cli.py test","expected":0,"exit":0,"seconds":2.673,"tests":12}
+{"id":"b-reg-r9","command":"python -I -B -X utf8 p1-r9/cli.py test","expected":0,"exit":0,"seconds":12.121,"tests":34}
+{"id":"b-reg-r8","command":"python -I -B -X utf8 p1-r8/cli.py test","expected":0,"exit":0,"seconds":6.475,"tests":30}
+{"id":"b-reg-r7","command":"python -I -B -X utf8 p1-r7/cli.py test","expected":0,"exit":0,"seconds":8.932,"tests":24}
+{"id":"b-reg-r6","command":"python -I -B -X utf8 p1-r6/cli.py test","expected":0,"exit":0,"seconds":7.73,"tests":48}
+{"id":"b-reg-r5","command":"python -I -B -X utf8 p1-r5/cli.py test","expected":0,"exit":0,"seconds":3.073,"tests":46}
+{"id":"b-reg-r4","command":"python -I -B -X utf8 p1-r4/cli.py test","expected":0,"exit":0,"seconds":2.491,"tests":40}
+{"id":"b-reg-r3","command":"python -I -B -X utf8 p1-r3/cli.py test","expected":0,"exit":0,"seconds":2.142,"tests":45}
+{"id":"b-reg-r2","command":"python -I -B -X utf8 p1-r2/cli.py test","expected":0,"exit":0,"seconds":1.834,"tests":52}
+{"id":"b-reg-source","command":"python -I -B -X utf8 p1-source/cli.py test","expected":0,"exit":0,"seconds":4.301,"tests":48}
+{"id":"b-reg-synthetic","command":"python -I -B -X utf8 p1-synthetic/src/cna_core/cli.py test","expected":0,"exit":0,"seconds":3.339,"tests":45}
+{"id":"b-reg-ap","command":"python -I -B -X utf8 harness/p1/applicability-2026-12-14/verify.py","expected":0,"exit":0,"seconds":1.975,"tests":14}

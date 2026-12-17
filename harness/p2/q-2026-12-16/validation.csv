@@ -1,0 +1,13 @@
+id,scope,status,evidence,limit
+V01,Provenance,PARTIAL,P2-P sealed episodes and guard pools with pinned source images,No new official approvals
+V02,Sequence,PARTIAL,Paid pursuit with expiry and staged guard movement reaction and withdrawal,Synthetic single phase
+V03,Numeric boundaries,PARTIAL,Actual ZOC crossing and overage plus escort ratio with separate CP,Developer interpretations
+V04,Conservation,PARTIAL,Held and escaped prisoners plus assigned and detached guard points by donor,No global roster posting
+V05,Campaign limits,NOT_RUN,GT1 continuation only,No winner
+V06,Authority,PARTIAL,Typed guard commands and stale retry and fixed external events,Local host
+V07,Random stream,PARTIAL,Replay offsets and per-branch dice with original rejection rollback,No distribution certification
+V08,Multiple agents,NOT_RUN,No tournament or seat experiments,Development fixtures
+V09,Isolation,PARTIAL,Owner checks on camp and guard views,UNRESTRICTED runtime
+V10,Replay,PARTIAL,Independent readers and rehashed mutation checks,No official replay
+V11,Stress,NOT_RUN,Bounded local path sweep,No full-run stress test
+V12,Competition,BLOCKED,No ranking,Separate development modes

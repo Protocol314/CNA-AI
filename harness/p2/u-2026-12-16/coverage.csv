@@ -1,0 +1,12 @@
+group,module,refs,cases,tests,status,strict
+source,source_u.py,4,LAND-5.2 LAND-6.14 LAND-8.22 LAND-28.12,test_pinned_ancestry test_prefix_excludes_temporary_moves,DEV_PARTIAL,BLOCKED
+clock,game_u.py,10,LAND-5.2 LAND-6.14 LAND-6.16 LAND-8.18 LAND-8.22 LAND-8.23 LAND-8.25 LAND-15.81 LAND-28.13 LAND-28.22,test_escort_clock test_handoff_and_rail test_stage_closing_only_once test_transfer_then_convoy,DEV_PARTIAL,BLOCKED
+gain,after_u.py,8,LAND-6.21 LAND-6.22 LAND-6.23 LAND-6.24 LAND-13.28 LAND-15.29 LAND-15.82 LAND-15.87,test_immediate_gain test_twice_then_paid_advance test_only_direct_complete_vacancy test_recovery_caps_and_idle,DEV_PARTIAL,BLOCKED
+advance,after_u.py,9,LAND-8.14 LAND-8.15 LAND-8.17 LAND-8.23 LAND-8.24 LAND-9.35 LAND-10.24 LAND-10.31 LAND-15.81,test_expire_on_movement_end test_vacancy_exception_keeps_duty test_no_stop_with_mandatory_target,DEV_PARTIAL,BLOCKED
+break,after_u.py,13,LAND-8.61 LAND-8.62 LAND-8.63 LAND-8.64 LAND-8.65 LAND-8.66 LAND-8.67 LAND-8.68 LAND-13.21 LAND-13.22 LAND-13.26 LAND-15.74 LAND-15.81,test_locked_price test_old_engagement_survives_second_attack test_last_link_and_partial_release test_opposing_withdrawal_costs,DEV_PARTIAL,BLOCKED
+cohorts,convoy_u.py,10,LAND-8.17 LAND-8.18 LAND-28.12 LAND-28.13 LAND-28.14 LAND-28.17 LAND-28.21 LAND-28.22 LAND-28.23 LAND-28.24,test_escort_three_generations test_convoy_parent_offers test_repeated_group_and_legacy_allowance test_convoy_bound_and_rollback,DEV_PARTIAL,BLOCKED
+posts,convoy_u.py,8,LAND-8.64 LAND-8.65 LAND-8.66 LAND-8.67 LAND-8.68 LAND-28.17 LAND-28.22 LAND-28.23,test_mixed_break_cost_and_surviving_link test_convoy_departure_does_not_clear_stationary_marks test_convoy_contact_relief_and_id_reuse test_relief_limit_and_origin,DEV_PARTIAL,BLOCKED
+charges,check_move_u.py,6,LAND-8.17 LAND-8.64 LAND-8.66 LAND-10.24 LAND-13.22 LAND-13.26,test_vacancy_exception_keeps_duty test_opposing_withdrawal_costs test_last_link_and_partial_release,DEV_PARTIAL,BLOCKED
+handoff,check_convoy_u.py,5,LAND-8.64 LAND-8.68 LAND-28.13 LAND-28.17 LAND-28.22,test_convoy_control_and_markers_do_not_stack test_contact_escort_cost test_convoy_parent_offers,DEV_PARTIAL,BLOCKED
+authority,game_u.py,4,LAND-5.2 LAND-8.23 LAND-15.79 LAND-28.13,test_guard_privacy_and_actor test_atomic_gap test_truncation_and_actor_swap,DEV_PARTIAL,BLOCKED
+ledger,audit_u.py,8,LAND-5.2 LAND-6.24 LAND-8.67 LAND-13.28 LAND-15.81 LAND-15.82 LAND-28.11 LAND-28.13,test_independent_replay test_rehashed_forgeries test_truncation_and_actor_swap,DEV_PARTIAL,BLOCKED

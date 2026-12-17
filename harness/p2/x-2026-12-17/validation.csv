@@ -1,0 +1,13 @@
+id,status,observed,scope
+V01,PARTIAL,Parent W archive and source identity,Prior approvals and gaps unchanged
+V02,PASS_DEV,One locked declaration through intake and handoff,One endpoint and up to two targets
+V03,PASS_DEV,Shared origin and independent defender invoices,Clear terrain and fixed rosters
+V04,PASS_DEV,Surviving details and casualties reconciled,Claims and W intake history
+V05,NOT_RUN,No campaign termination,First side only
+V06,PASS_DEV,Duplicate stale illegal and locked orders rejected,Atomic commit and recovery
+V07,PASS_DEV,Secondary table and RNG replay,No draws on route or intake
+V08,PARTIAL,Concurrent second claim and intake retry,No deployed seats
+V09,PARTIAL,Filtered order and handoff views,Shared process UNRESTRICTED
+V10,PASS_DEV,Independent replay and rehashed negatives,Selected branches
+V11,PARTIAL,Paired claims and route and intake comparison,No campaign scale run
+V12,NOT_RUN,No record submission,Development only

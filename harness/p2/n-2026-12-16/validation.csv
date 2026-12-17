@@ -1,0 +1,13 @@
+id,scope,status,evidence,limit
+V01,Source and errata,PARTIAL,source_n.py + pages + coverage.csv,Inherited incomplete morale and result intervals
+V02,Phase order,PARTIAL,REPEAT to III.C on prior graph and individual transfers,Scripted stage handoff
+V03,Costs and loss boundaries,PARTIAL,Gross debit and credit + per-origin integer quotas + morale exceptions,Refund DP interpretation and fractional shares
+V04,Conservation,PARTIAL,Per-unit live plus lost and independent POW ledger,No pre-existing camp map
+V05,Campaign limits,NOT_RUN,No victory evaluation,GT1 segment only
+V06,Command authority,PARTIAL,Atomic rejected claims and exercise.py,Unrestricted local seats
+V07,Random stream,PARTIAL,Secondary dice and no CRT on surrender,No distribution certification
+V08,Multiple agents,NOT_RUN,Two local command callers only,No Astra match
+V09,Isolation,PARTIAL,Hidden simultaneous choices and private files,UNRESTRICTED
+V10,Replay,PARTIAL,Independent journal + interrupted prefix + sweep + tamper rejection,Development samples only
+V11,Long runs,NOT_RUN,Bounded one-segment trials,No stress certification
+V12,Record eligibility,BLOCKED,Development profile excluded,No competitive entry

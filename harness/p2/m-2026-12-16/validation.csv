@@ -1,0 +1,13 @@
+id,p2_m,observed,full_strict
+V01,PARTIAL,"4 sources and 37 page hashes, 360 additional ordered pairs compared from two private readings",BLOCKED
+V02,PASS,"15 linked scenarios, 21 renewed segments and 468 edges including the joint OS2 confirmation",BLOCKED
+V03,PARTIAL,"12 groups with 63 case IDs, profile-specific constraints on movement and commitments",BLOCKED
+V04,PASS,"Incremental CP overage, initial contact, defensive charges, participant losses, elimination and reciprocal engagement verified",NOT_RUN
+V05,NOT_RUN,no campaign victory analysis,BLOCKED
+V06,PASS,"Authority, joint locks, counter type, version, duplicate and second-target rollback tested",NOT_RUN
+V07,PASS,"Absolute RNG position and shared price hypotheses verified with secondary readings",NOT_RUN
+V08,NOT_RUN,no AI seat evaluation,NOT_RUN
+V09,PARTIAL,"Filtered commands and views in the same process only",BLOCKED
+V10,PASS,"10 rehashed forgeries rejected, 372 complete paths and 8 blocked prefixes reconstructed plus 30 order checks",NOT_RUN
+V11,PARTIAL,"Direct end or a single extra segment at 15 forks, 295 distinct closing states",NOT_RUN
+V12,NOT_RUN,no competitive admission,BLOCKED

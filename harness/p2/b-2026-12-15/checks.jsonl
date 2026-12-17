@@ -1,0 +1,22 @@
+{"id":"red-board","command":"python -I -B -X utf8 -m unittest discover -s p2-b/tests -p test_board.py","expected":1,"exit":1,"seconds":0.874,"tests":1,"phase":"development","reason":"missing board module"}
+{"id":"board","command":"python -I -B -X utf8 -m unittest discover -s p2-b/tests -p test_board.py","expected":0,"exit":0,"seconds":1.359,"tests":10,"phase":"development"}
+{"id":"red-engine","command":"python -I -B -X utf8 -m unittest discover -s p2-b/tests -p test_engine.py","expected":1,"exit":1,"seconds":0.773,"tests":1,"phase":"development","reason":"missing engine module"}
+{"id":"first-engine","command":"python -I -B -X utf8 -m unittest discover -s p2-b/tests -p test_engine.py","expected":0,"exit":0,"seconds":2.573,"tests":8,"phase":"development"}
+{"id":"red-hardening","command":"python -I -B -X utf8 -m unittest discover -s p2-b/tests","expected":1,"exit":1,"seconds":2.657,"tests":67,"phase":"development","reason":"11 failing or missing cases including atomicity and rail"}
+{"id":"hardened","command":"python -I -B -X utf8 -m unittest discover -s p2-b/tests","expected":0,"exit":0,"seconds":3.091,"tests":67,"phase":"development"}
+{"id":"red-attach","command":"python -I -B -X utf8 -m unittest discover -s p2-b/tests","expected":1,"exit":1,"seconds":3.214,"tests":73,"phase":"development","reason":"6 failing or missing checks for detached reaction and audit"}
+{"id":"attach","command":"python -I -B -X utf8 -m unittest discover -s p2-b/tests","expected":0,"exit":0,"seconds":4.192,"tests":75,"phase":"development"}
+{"id":"red-cuts","command":"python -I -B -X utf8 -m unittest discover -s p2-b/tests","expected":1,"exit":1,"seconds":4.941,"tests":80,"phase":"development","reason":"rail cut and formation cycle not blocked"}
+{"id":"cuts","command":"python -I -B -X utf8 -m unittest discover -s p2-b/tests","expected":0,"exit":0,"seconds":4.355,"tests":80,"phase":"development"}
+{"id":"red-review","command":"python -I -B -X utf8 -m unittest discover -s p2-b/tests -p test_review.py","expected":1,"exit":1,"seconds":2.637,"tests":5,"phase":"development","reason":"local intake missing, earlier module found on fallback search path"}
+{"id":"integration","command":"python -I -B -X utf8 p2-b/cli.py test","expected":0,"exit":0,"seconds":6.525,"tests":85,"phase":"development"}
+{"id":"audited","command":"python -I -B -X utf8 p2-b/cli.py test","expected":0,"exit":0,"seconds":7.648,"tests":85,"phase":"development"}
+{"id":"test","command":"python -I -B -X utf8 p2-b/cli.py test","expected":0,"exit":0,"seconds":7.695,"tests":85,"phase":"acceptance"}
+{"id":"audit","command":"python -I -B -X utf8 p2-b/cli.py audit","expected":0,"exit":0,"seconds":3.35,"tests":0,"phase":"acceptance"}
+{"id":"pages","command":"python -I -B -X utf8 p2-b/cli.py pages","expected":0,"exit":0,"seconds":4.556,"tests":0,"phase":"acceptance"}
+{"id":"wrong-anchor","command":"python -I -B -X utf8 p2-b/cli.py seal --anchor 0000000000000000000000000000000000000000000000000000000000000000","expected":5,"exit":5,"seconds":2.961,"tests":0,"phase":"acceptance","reason":"BLOCKED EVIDENCE_OR_ARCHIVE"}
+{"id":"seal","command":"python -I -B -X utf8 p2-b/cli.py seal --anchor 193359a84fc7a0fe862b68fe02c2b004632c69c1e21b8704a8d59721c59b2fd2","expected":0,"exit":0,"seconds":3.29,"tests":0,"phase":"acceptance"}
+{"id":"verify","command":"python -I -B -X utf8 p2-b/cli.py verify --anchor 193359a84fc7a0fe862b68fe02c2b004632c69c1e21b8704a8d59721c59b2fd2","expected":0,"exit":0,"seconds":4.112,"tests":0,"phase":"acceptance"}
+{"id":"reseal","command":"python -I -B -X utf8 p2-b/cli.py seal --anchor 193359a84fc7a0fe862b68fe02c2b004632c69c1e21b8704a8d59721c59b2fd2","expected":5,"exit":5,"seconds":3.456,"tests":0,"phase":"acceptance","reason":"BLOCKED DESTINATION_EXISTS"}
+{"id":"open","command":"python -I -B -X utf8 -c \"import sys;sys.path[:0]=['p2-b','p2-a','p1-r10'];import intake;s=intake.open_session('193359a84fc7a0fe862b68fe02c2b004632c69c1e21b8704a8d59721c59b2fd2','opening');ev=s.auto_advance();print(len(ev),s.state.cursor.node,s.state.index,s.tip)\"","expected":0,"exit":0,"seconds":5.282,"tests":0,"phase":"acceptance"}
+{"id":"demo","command":"python -I -B -X utf8 p2-b/cli.py demo attached --anchor 193359a84fc7a0fe862b68fe02c2b004632c69c1e21b8704a8d59721c59b2fd2","expected":0,"exit":0,"seconds":3.117,"tests":0,"phase":"acceptance"}

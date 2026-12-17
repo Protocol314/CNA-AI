@@ -1,0 +1,10 @@
+{"command":"python -I -B -X utf8 p2-z/cli.py test","exit":0,"expected":0,"id":"test","seconds":59.303,"tests":45}
+{"command":"python -I -B -X utf8 harness/p2/y-2026-12-17/verify.py","exit":0,"expected":0,"id":"parent","seconds":501.33,"tests":0}
+{"command":"python -I -B -X utf8 p2-z/cli.py audit","exit":0,"expected":0,"id":"audit","seconds":76.716,"tests":0}
+{"command":"python -I -B -X utf8 p2-z/cli.py seal --anchor b3f971f48740e2684728fba8b7fbee4ed1f903b7e95e8150deed28ac79d74869","exit":0,"expected":0,"id":"seal","seconds":16.729,"tests":0}
+{"command":"python -I -B -X utf8 harness/p2/z-2026-12-17/exercise.py --archive","exit":0,"expected":0,"id":"exercise","seconds":5.873,"tests":0}
+{"command":"python -I -B -X utf8 harness/p2/z-2026-12-17/exercise.py --matrix","exit":0,"expected":0,"id":"matrix","seconds":49.414,"tests":0}
+{"command":"python -I -B -X utf8 harness/p2/z-2026-12-17/sweep.py --record","exit":0,"expected":0,"id":"record","seconds":10.258,"tests":0}
+{"command":"python -I -B -X utf8 harness/p2/z-2026-12-17/verify.py --current","exit":0,"expected":0,"id":"independent","seconds":15.635,"tests":0}
+{"command":"python -I -B -X utf8 harness/p2/z-2026-12-17/verify.py --archive","exit":0,"expected":0,"id":"verify","seconds":1.491,"tests":0}
+{"command":"python -I -B -X utf8 p2-z/cli.py demo merge --anchor b3f971f48740e2684728fba8b7fbee4ed1f903b7e95e8150deed28ac79d74869","exit":0,"expected":0,"id":"demo","seconds":28.463,"tests":0}

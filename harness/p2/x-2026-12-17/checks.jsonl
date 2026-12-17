@@ -1,0 +1,8 @@
+{"command":"python -I -B -X utf8 p2-x/cli.py test","exit":0,"expected":0,"id":"test","seconds":20.341,"tests":37}
+{"command":"python -I -B -X utf8 p2-x/cli.py seal --anchor f9973ae2fe3337284400df136652afa2624587bde1bbe9c92811ec80066ba41f","exit":0,"expected":0,"id":"seal","seconds":323.188,"tests":0}
+{"command":"python -I -B -X utf8 harness/p2/x-2026-12-17/exercise.py","exit":0,"expected":0,"id":"exercise","seconds":21.935,"tests":0}
+{"command":"python -I -B -X utf8 harness/p2/x-2026-12-17/sweep.py --record","exit":0,"expected":0,"id":"record","seconds":15.018,"tests":0}
+{"command":"python -I -B -X utf8 harness/p2/x-2026-12-17/verify.py --current","exit":0,"expected":0,"id":"independent","seconds":11.734,"tests":0}
+{"command":"python -I -B -X utf8 harness/p2/x-2026-12-17/sweep.py","exit":0,"expected":0,"id":"verify","seconds":12.004,"tests":0}
+{"command":"python -I -B -X utf8 harness/p2/x-2026-12-17/verify.py --traces","exit":0,"expected":0,"id":"ancestors","seconds":320.845,"tests":0}
+{"command":"python -I -B -X utf8 harness/p2/x-2026-12-17/verify.py --current","exit":0,"expected":0,"id":"current","seconds":8.116,"tests":0}

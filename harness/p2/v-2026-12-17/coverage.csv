@@ -1,0 +1,12 @@
+group,module,refs,cases,tests,status,strict
+prefix,source_v.py,4,LAND-5.2 LAND-6.14 LAND-8.22 LAND-8.23,test_prefix test_source,DEV_PARTIAL,BLOCKED
+walk,move_v.py,9,LAND-8.14 LAND-8.15 LAND-8.17 LAND-8.18 LAND-8.23 LAND-8.24 LAND-8.25 LAND-9.35 LAND-10.24,test_regular_walk test_both_sides test_paid_walk test_cover test_bounds test_vacancy,DEV_PARTIAL,BLOCKED
+disengage,move_v.py,9,LAND-8.61 LAND-8.62 LAND-8.63 LAND-8.64 LAND-8.65 LAND-8.66 LAND-8.67 LAND-8.68 LAND-15.81,test_break_and_continue test_monotonic test_invalid_history,DEV_PARTIAL,BLOCKED
+duty,game_v.py,6,LAND-8.22 LAND-8.23 LAND-10.31 LAND-10.32 LAND-10.33 LAND-10.36,test_two_sides_repeat test_duty_cannot_pass test_projection_lost test_guards test_shared,DEV_PARTIAL,BLOCKED
+clock,game_v.py,6,LAND-5.2 LAND-6.14 LAND-6.16 LAND-8.22 LAND-15.81 LAND-28.13,test_clock test_cross_side_cost test_overage,DEV_PARTIAL,BLOCKED
+assault,battle_v.py,7,LAND-6.14 LAND-6.16 LAND-6.27 LAND-15.53 LAND-15.79 LAND-15.82 LAND-15.87,test_origins test_overage test_cross_side_cost test_atomic_gap,DEV_PARTIAL,BLOCKED
+surrender,battle_v.py,8,LAND-6.24 LAND-17.21 LAND-17.22 LAND-17.23 LAND-17.24 LAND-17.25 LAND-17.52 LAND-28.11,test_morale_surrender test_overage_surrender test_attacker_surrender test_double_surrender,DEV_PARTIAL,BLOCKED
+recovery,battle_v.py,7,LAND-6.21 LAND-6.22 LAND-6.23 LAND-6.24 LAND-10.24 LAND-15.82 LAND-17.25,test_earn_then_advance test_surrender_sensitivity test_cap_idle,DEV_PARTIAL,BLOCKED
+authority,game_v.py,4,LAND-5.2 LAND-10.31 LAND-15.79 LAND-17.25,test_single_writer test_private_claims test_atomic_gap,DEV_PARTIAL,BLOCKED
+recount,check_move_v.py,6,LAND-8.17 LAND-8.23 LAND-8.64 LAND-8.66 LAND-10.24 LAND-10.31,test_collapse_and_capacity test_paid_walk test_guards test_cover test_invalid_history,DEV_PARTIAL,BLOCKED
+ledger,audit_v.py,7,LAND-5.2 LAND-6.24 LAND-8.22 LAND-10.31 LAND-15.81 LAND-17.25 LAND-28.11,test_independent_replay test_forged test_truncation,DEV_PARTIAL,BLOCKED

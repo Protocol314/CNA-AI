@@ -1,0 +1,23 @@
+{"id":"parent","command":"python -I -B -X utf8 harness/p1/r13-2026-12-15/verify.py","expected":0,"exit":0,"seconds":1.637,"tests":0,"phase":"development"}
+{"id":"red","command":"python -I -B -X utf8 -c \"import sys,unittest;sys.path[:0]=['p2-a','p1-r10'];unittest.main(module=None,argv=['test','discover','-s','p2-a/tests','-p','test_review.py'])\"","expected":1,"exit":1,"seconds":0.899,"tests":1,"phase":"development","reason":"missing phase module"}
+{"id":"test1","command":"python -I -B -X utf8 p2-a/cli.py test","expected":0,"exit":0,"seconds":2.144,"tests":19,"phase":"development"}
+{"id":"red2","command":"python -I -B -X utf8 p2-a/cli.py test","expected":1,"exit":1,"seconds":2.159,"tests":27,"phase":"development","reason":"partial automatic chain, preset after tie, control manifest absent"}
+{"id":"test3","command":"python -I -B -X utf8 p2-a/cli.py test","expected":0,"exit":0,"seconds":2.706,"tests":33,"phase":"development"}
+{"id":"red-view","command":"python -I -B -X utf8 p2-a/cli.py test","expected":1,"exit":1,"seconds":2.253,"tests":34,"phase":"development","reason":"local HTML not yet added"}
+{"id":"view","command":"python -I -B -X utf8 p2-a/cli.py test","expected":0,"exit":0,"seconds":2.37,"tests":34,"phase":"development"}
+{"id":"red-open","command":"python -I -B -X utf8 p2-a/cli.py test","expected":1,"exit":1,"seconds":2.219,"tests":37,"phase":"development","reason":"open_session not yet added"}
+{"id":"smoke-test","command":"python -I -B -X utf8 p2-a/cli.py test","expected":0,"exit":0,"seconds":2.18,"tests":37,"phase":"development"}
+{"id":"red-retreat","command":"python -I -B -X utf8 -m unittest discover -s p2-a/tests -p test_independent.py","expected":1,"exit":1,"seconds":0.764,"tests":10,"phase":"development","reason":"unchecked response or target"}
+{"id":"retreat","command":"python -I -B -X utf8 -m unittest discover -s p2-a/tests -p test_independent.py","expected":0,"exit":0,"seconds":0.828,"tests":10,"phase":"development"}
+{"id":"test","command":"python -I -B -X utf8 p2-a/cli.py test","expected":0,"exit":0,"seconds":2.379,"tests":37,"phase":"acceptance"}
+{"id":"audit","command":"python -I -B -X utf8 p2-a/cli.py audit","expected":0,"exit":0,"seconds":2.011,"tests":0,"phase":"acceptance"}
+{"id":"pages","command":"python -I -B -X utf8 p2-a/cli.py pages","expected":0,"exit":0,"seconds":2.992,"tests":0,"phase":"acceptance"}
+{"id":"wrong-anchor","command":"python -I -B -X utf8 p2-a/cli.py seal --anchor 0000000000000000000000000000000000000000000000000000000000000000","expected":5,"exit":5,"seconds":2.234,"tests":0,"phase":"acceptance","reason":"BLOCKED EVIDENCE_OR_ARCHIVE"}
+{"id":"seal","command":"python -I -B -X utf8 p2-a/cli.py seal --anchor 646e95b17524c604d98bee8a10b91e0533619247896f297349a9be4116d7bba6","expected":0,"exit":0,"seconds":2.892,"tests":0,"phase":"acceptance"}
+{"id":"verify","command":"python -I -B -X utf8 p2-a/cli.py verify --anchor 646e95b17524c604d98bee8a10b91e0533619247896f297349a9be4116d7bba6","expected":0,"exit":0,"seconds":2.881,"tests":0,"phase":"acceptance"}
+{"id":"reseal","command":"python -I -B -X utf8 p2-a/cli.py seal --anchor 646e95b17524c604d98bee8a10b91e0533619247896f297349a9be4116d7bba6","expected":5,"exit":5,"seconds":2.344,"tests":0,"phase":"acceptance","reason":"BLOCKED DESTINATION_EXISTS"}
+{"id":"open","command":"python -I -B -X utf8 -c \"import sys;sys.path[:0]=['p2-a','p1-r10'];import intake;s=intake.open_session('646e95b17524c604d98bee8a10b91e0533619247896f297349a9be4116d7bba6');s.submit('open',0,('FIXTURE',),'AX');s.auto_advance();print(s.state.node,s.state.version,s.tip)\"","expected":0,"exit":0,"seconds":2.545,"tests":0,"phase":"acceptance"}
+{"id":"rule","command":"python -I -B -X utf8 p2-a/cli.py rule 5.2","expected":0,"exit":0,"seconds":2.916,"tests":0,"phase":"acceptance"}
+{"id":"node","command":"python -I -B -X utf8 p2-a/cli.py node III.G.1","expected":0,"exit":0,"seconds":3.114,"tests":0,"phase":"acceptance"}
+{"id":"unknown","command":"python -I -B -X utf8 p2-a/cli.py node INVALID","expected":5,"exit":5,"seconds":2.306,"tests":0,"phase":"acceptance","reason":"BLOCKED EVIDENCE_OR_KEY"}
+{"id":"missing","command":"python -I -B -X utf8 p2-a/cli.py rule 15.56","expected":5,"exit":5,"seconds":2.375,"tests":0,"phase":"acceptance","reason":"BLOCKED EVIDENCE_OR_KEY"}

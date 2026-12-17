@@ -1,0 +1,13 @@
+id,p2_k,observed,full_strict
+V01,PARTIAL,"4 sources and 36 pages referenced, six inherited holds and ADD-13 preserved",BLOCKED
+V02,PASS,"9 scripted chains across OS1 and OS2, 3 explicit stops, all intervening structural edges logged",BLOCKED
+V03,PARTIAL,"14 groups and 50 rule identifiers, mixed integral shortfalls only",BLOCKED
+V04,PASS,"Per-counter increments, casualty conservation, live paths on both boards, stock and account checks",NOT_RUN
+V05,NOT_RUN,no campaign victory analysis,BLOCKED
+V06,PASS,"Atomic commands across the joint lock and reorganization, stale and unauthorized submissions rejected",NOT_RUN
+V07,PASS,"Secondary reading and independent draw reconstruction for played and halted samples",NOT_RUN
+V08,NOT_RUN,no evaluated AI seats,NOT_RUN
+V09,PARTIAL,"Actor-filtered views and commands in one process, scripted intermediate choices",BLOCKED
+V10,PASS,"10 rehashed records tested against both readers, 36 order permutations, 267 outcomes",NOT_RUN
+V11,PARTIAL,"Fixed depth menus and quiet script only, no population inference",NOT_RUN
+V12,NOT_RUN,no competitive admission,BLOCKED

@@ -1,0 +1,13 @@
+id,status,observed,scope
+V01,PARTIAL,AB archive plus 53 rule IDs and two readings of 288 repair inputs,No new strict ruling
+V02,PASS_DEV,Active side tow and repair windows in order before both handoffs,OS2 only
+V03,PASS_DEV,Cumulative voluntary cap and per-site prepayment and rounding,Undamaged sites
+V04,PASS_DEV,Retained and towed balances plus unassigned repaired truck points,Medium only
+V05,NOT_RUN,No victory assessment,Land slice
+V06,PASS_DEV,Versioned actor and command integrity checks,One writer
+V07,PASS_DEV,Independent wear barrage combat and repair stream consumption,No weather adjustment
+V08,PARTIAL,Concurrent submissions and stale retry,No player deployment
+V09,PARTIAL,Private foot and stock and residual marker observations,Shared process UNRESTRICTED
+V10,PASS_DEV,Secondary replay and altered records rejected,66 fixtures and 88 replay paths
+V11,PARTIAL,Reversed paired submissions plus bounded service menus,No campaign search
+V12,NOT_RUN,No competitive submission,Development only

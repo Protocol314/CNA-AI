@@ -1,0 +1,13 @@
+id,p2_b,observed,full_strict
+V01,PARTIAL,hashes_two_readers_selected_table_cells_and_7_examples,BLOCKED
+V02,PASS,5_single_turn_traces_projected_to_land_graph,BLOCKED
+V03,PARTIAL,exact_fractional_charges_and_fail_closed_rounding,BLOCKED
+V04,PASS,immutable_balances_and_independent_journal,NOT_RUN
+V05,PARTIAL,initial_initiative_and_last_turn_boundary_no_scoring,BLOCKED
+V06,PASS,versions_ownership_dedup_and_atomic_rejection,NOT_RUN
+V07,PASS,initiative_byte_stream_ties_rejection_and_preset,NOT_RUN
+V08,NOT_RUN,no_seats,NOT_RUN
+V09,NOT_RUN,no_player_isolation,NOT_RUN
+V10,PASS,same_engine_replay_and_independent_checks,NOT_RUN
+V11,PARTIAL,budget_and_atomic_advance_without_long_run,NOT_RUN
+V12,NOT_RUN,no_official_game,BLOCKED

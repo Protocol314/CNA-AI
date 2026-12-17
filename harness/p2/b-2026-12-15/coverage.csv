@@ -1,0 +1,12 @@
+group,module,refs,scope,strict
+balance,points,10,DEV_PARTIAL,BLOCKED
+cohesion,points,6,DEV_PARTIAL,BLOCKED
+initiative,initiative,9,DEV_PARTIAL,BLOCKED
+move,board,12,DEV_PARTIAL,BLOCKED
+terrain,terrain,13,DEV_PARTIAL,BLOCKED
+response,board,8,DEV_PARTIAL,BLOCKED
+contact,board,8,DEV_PARTIAL,BLOCKED
+rail,board,8,DEV_PARTIAL,BLOCKED
+stack,board,7,DEV_PARTIAL,BLOCKED
+control,board,11,DEV_PARTIAL,BLOCKED
+stage,engine,7,DEV_PARTIAL,BLOCKED

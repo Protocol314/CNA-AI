@@ -1,0 +1,10 @@
+{"command":"python -I -B -X utf8 p2-d/cli.py test","exit":0,"expected":0,"id":"test","seconds":10.862,"tests":50}
+{"command":"python -I -B -X utf8 p2-d/cli.py audit","exit":0,"expected":0,"id":"audit","seconds":9.254,"tests":0}
+{"command":"python -I -B -X utf8 p2-d/cli.py pages","exit":0,"expected":0,"id":"pages","seconds":10.635,"tests":0}
+{"command":"python -I -B -X utf8 harness/p2/d-2026-12-16/sweep.py","exit":0,"expected":0,"id":"sweep","seconds":9.57,"tests":0,"verified":60}
+{"command":"python -I -B -X utf8 p2-d/cli.py seal --anchor a1d67809363b11dc9db4c239d1522d704211ed2a81126fd36dcf4b416f82ded6","exit":0,"expected":0,"id":"seal","seconds":9.729,"tests":0}
+{"command":"python -I -B -X utf8 p2-d/cli.py verify --anchor a1d67809363b11dc9db4c239d1522d704211ed2a81126fd36dcf4b416f82ded6","exit":0,"expected":0,"id":"verify","seconds":10.026,"tests":0}
+{"command":"python -I -B -X utf8 p2-d/cli.py demo separate --anchor a1d67809363b11dc9db4c239d1522d704211ed2a81126fd36dcf4b416f82ded6","exit":0,"expected":0,"id":"demo","seconds":10.178,"tests":0}
+{"command":"python -I -B -X utf8 -c \"import sys;sys.path[:0]=['p2-d','p2-c','p2-b','p2-a','p1-r10'];import intake;s=intake.open_session('a1d67809363b11dc9db4c239d1522d704211ed2a81126fd36dcf4b416f82ded6','support');s.auto_advance();a=s.seat('AX');b=s.seat('CW');a.submit('a',s.version,'POSITION',a.candidates()[0]['args']);assert not a.candidates();b.submit('b',s.version,'POSITION',[]);assert s.state.cursor.node=='III.G.3.b' and len(a.candidates())==3;print('PASS',s.version,s.state.cursor.node)\"","exit":0,"expected":0,"id":"open","seconds":10.263,"tests":0}
+{"command":"python -I -B -X utf8 p2-d/cli.py verify --anchor 0000000000000000000000000000000000000000000000000000000000000000","exit":5,"expected":5,"id":"wrong-anchor","seconds":9.758,"tests":0}
+{"command":"python -I -B -X utf8 p2-d/cli.py seal --anchor a1d67809363b11dc9db4c239d1522d704211ed2a81126fd36dcf4b416f82ded6","exit":5,"expected":5,"id":"reseal","seconds":11.114,"tests":0}

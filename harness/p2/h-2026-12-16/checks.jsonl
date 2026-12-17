@@ -1,0 +1,14 @@
+{"command":"python -I -B -X utf8 p2-h/cli.py test","exit":0,"expected":0,"id":"test","seconds":34.934,"tests":57}
+{"command":"python -I -B -X utf8 p2-h/cli.py audit","exit":0,"expected":0,"id":"audit","seconds":20.5,"tests":0}
+{"command":"python -I -B -X utf8 p2-h/cli.py pages","exit":0,"expected":0,"id":"pages","seconds":21.538,"tests":0}
+{"command":"python -I -B -X utf8 p2-h/cli.py seal --anchor 18c869d61f12c22639452451e391609d857a9830ac8516feffd4485576c32808","exit":0,"expected":0,"id":"seal","seconds":22.535,"tests":0}
+{"command":"python -I -B -X utf8 p2-h/cli.py verify --anchor 18c869d61f12c22639452451e391609d857a9830ac8516feffd4485576c32808","exit":0,"expected":0,"id":"verify","seconds":18.932,"tests":0}
+{"command":"python -I -B -X utf8 p2-h/cli.py verify --anchor 0000000000000000000000000000000000000000000000000000000000000000","exit":5,"expected":5,"id":"wrong-anchor","seconds":17.845,"tests":0}
+{"command":"python -I -B -X utf8 p2-h/cli.py seal --anchor 18c869d61f12c22639452451e391609d857a9830ac8516feffd4485576c32808","exit":5,"expected":5,"id":"reseal","seconds":19.18,"tests":0}
+{"command":"python -I -B -X utf8 p2-h/cli.py demo missing --anchor 18c869d61f12c22639452451e391609d857a9830ac8516feffd4485576c32808","exit":5,"expected":5,"id":"gap","seconds":20.054,"tests":0}
+{"command":"python -I -B -X utf8 p2-h/cli.py demo pin_y --anchor 18c869d61f12c22639452451e391609d857a9830ac8516feffd4485576c32808","exit":5,"expected":5,"id":"pin","seconds":32.918,"tests":0}
+{"command":"python -I -B -X utf8 p2-h/cli.py demo bottleneck --anchor 18c869d61f12c22639452451e391609d857a9830ac8516feffd4485576c32808","exit":0,"expected":0,"id":"demo","seconds":27.987,"tests":0}
+{"command":"python -I -B -X utf8 -c \"import sys;sys.path[:0]=['p2-h','p2-g','p2-f','p2-e','p2-d','p2-c','p2-b','p2-a','p1-r10'];import intake;s=intake.open_session('18c869d61f12c22639452451e391609d857a9830ac8516feffd4485576c32808','bottleneck');steps=['AX','CW','AX','CW','AX'];[s.seat(k).submit('seat'+str(i),s.version,**s.seat(k).candidates()[-1]) for i,k in enumerate(steps)];r=s.result();print(r['closing']['cursor']['node'],len(r['commands']),r['results'][1]['blocked'])\"","exit":0,"expected":0,"id":"open","seconds":29.835,"tests":0}
+{"command":"python -I -B -X utf8 harness/p2/h-2026-12-16/sweep.py","exit":0,"expected":0,"id":"sweep","seconds":94.39,"tests":0}
+{"command":"python -I -B -X utf8 harness/p2/h-2026-12-16/sweep.py --record","exit":0,"expected":0,"id":"record","seconds":62.394,"tests":0}
+{"command":"python -I -B -X utf8 harness/p2/h-2026-12-16/sweep.py","exit":0,"expected":0,"id":"resweep","seconds":86.109,"tests":0}

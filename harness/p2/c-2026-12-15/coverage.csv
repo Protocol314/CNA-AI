@@ -1,0 +1,8 @@
+﻿group,module,refs,cases,tests,status,strict
+order,crossing.py,10,LAND-5.2 LAND-8.51 LAND-8.53 LAND-8.54 LAND-21.22 LAND-21.23 LAND-21.24 LAND-21.25 LAND-21.26 LAND-21.27,test_stops_across_cycles_sides_and_stage test_control_changes_stop_order_before_reaction,DEV_PARTIAL,BLOCKED
+wear,wear.py,14,LAND-21.11 LAND-21.12 LAND-21.13 LAND-21.14 LAND-21.21 LAND-21.28 LAND-21.29 LAND-21.31 LAND-21.32 LAND-21.33 LAND-21.34 LAND-21.35 LAND-21.37 LAND-21.38,test_every_ordered_pair test_source_examples test_shifts_combine_before_clamping,DEV_PARTIAL,BLOCKED
+placement,crossing.py,8,LAND-9.26 LAND-9.28 LAND-21.36 LAND-21.41 LAND-21.42 LAND-21.44 LAND-21.52 LAND-21.53,test_placement_boundary test_exhausted_cannot_be_reused test_ambiguous_shell_rolls_back_full_batch,DEV_PARTIAL,BLOCKED
+duty,duty.py,13,LAND-8.53 LAND-10.11 LAND-10.14 LAND-10.15 LAND-10.21 LAND-10.26 LAND-10.31 LAND-10.32 LAND-11.0 LAND-12.44 LAND-15.23 LAND-15.24 LAND-15.25,test_group_by_enemy_hex_and_preserve_origins test_waiver_and_prior_commitment test_postcheck_versus_prior_announcement,DEV_PARTIAL,BLOCKED
+fallback,alternatives.py,8,LAND-10.33 LAND-10.34 LAND-10.35 LAND-11.32 LAND-11.34 LAND-12.0 LAND-12.21 LAND-12.22,test_hold_off_uses_trusted_strength test_mandatory_does_not_vanish,DEV_PARTIAL,BLOCKED
+withdraw,alternatives.py,7,LAND-6.21 LAND-6.22 LAND-8.61 LAND-8.62 LAND-8.64 LAND-10.36 LAND-15.82,test_proven_inability_only test_no_exit_blocks_before_order,DEV_PARTIAL,BLOCKED
+replay,referee.py,5,LAND-3.1 LAND-5.2 LAND-21.31 LAND-21.34 LAND-10.31,test_draw_order_rejections_and_stream test_replay_prefix_and_terminal test_independent_prefixes_and_rehashed_errors,DEV_PARTIAL,BLOCKED

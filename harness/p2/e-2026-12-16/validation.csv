@@ -1,0 +1,13 @@
+id,p2_e,observed,full_strict
+V01,PARTIAL,"3 sources 23 pages, 5 pinned local readings, example conflicts remain",BLOCKED
+V02,PASS,"8 P2-D handoffs, 6 separate synthetic fixtures, 51 events and 15 graph transitions",BLOCKED
+V03,PARTIAL,"1224 anti comparisons, 23220 two-sided close comparisons and 108 blocked gaps",BLOCKED
+V04,PASS,"role balances, capture subset, snapshots and 2 stops without settlement",NOT_RUN
+V05,NOT_RUN,no campaign or victory in this stage,BLOCKED
+V06,PASS,"bound actors, stale version and duplicate rejection, detached arguments",NOT_RUN
+V07,PASS,"separate stream, byte rejection and index replay",NOT_RUN
+V08,NOT_RUN,no automated players or topology comparison,NOT_RUN
+V09,PARTIAL,"first owner allocation hidden from opposing seat, unrestricted process",BLOCKED
+V10,PASS,"14 two-way replays, 17 rehashed changes rejected, 53 canonical command paths",NOT_RUN
+V11,PARTIAL,fixed local fixture population only,NOT_RUN
+V12,NOT_RUN,development profile excluded from leaderboard,BLOCKED

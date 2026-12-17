@@ -1,0 +1,13 @@
+id,p2_i,observed,full_strict
+V01,PARTIAL,"3 sources and 29 pages, existing gaps and SEP-033-1 status checked",BLOCKED
+V02,PASS,"12 bounded scripts through III.H and 2 mandatory stops retained",BLOCKED
+V03,PARTIAL,"14 groups with 58 linked rules, exact origin quotas only, unresolved rounding preserved",BLOCKED
+V04,PASS,"Single target cost, per-hex and counter balances, prisoner subset, transit capacity",NOT_RUN
+V05,NOT_RUN,no campaign victory analysis,BLOCKED
+V06,PASS,"Private owner claims with version checks, one writer, atomic rejection and terminal closure",NOT_RUN
+V07,PASS,"Independent reconstruction of draws, capture flags and retained rolls in both stopped cases",NOT_RUN
+V08,NOT_RUN,no evaluated AI seats,NOT_RUN
+V09,PARTIAL,"Constrained views and candidates in one process without security isolation",BLOCKED
+V10,PASS,"32 rehashed rejection cases, 48 lock and submission checks, 1718 bounded outcomes",NOT_RUN
+V11,PARTIAL,"Repeatability of the specified fixed scenario set only",NOT_RUN
+V12,NOT_RUN,no competitive admission,BLOCKED

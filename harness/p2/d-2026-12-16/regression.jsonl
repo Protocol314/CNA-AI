@@ -1,0 +1,18 @@
+{"command":"python -I -B -X utf8 p2-c/cli.py test","exit":0,"expected":0,"id":"reg-c","seconds":12.393,"tests":56}
+{"command":"python -I -B -X utf8 p2-b/cli.py test","exit":0,"expected":0,"id":"reg-b","seconds":4.57,"tests":85}
+{"command":"python -I -B -X utf8 p2-a/cli.py test","exit":0,"expected":0,"id":"reg-a","seconds":2.033,"tests":37}
+{"command":"python -I -B -X utf8 p1-r13/cli.py test","exit":0,"expected":0,"id":"reg-r13","seconds":3.242,"tests":32}
+{"command":"python -I -B -X utf8 p1-r12/cli.py test","exit":0,"expected":0,"id":"reg-r12","seconds":2.403,"tests":19}
+{"command":"python -I -B -X utf8 p1-r11/cli.py test","exit":0,"expected":0,"id":"reg-r11","seconds":1.585,"tests":12}
+{"command":"python -I -B -X utf8 p1-r10/cli.py test","exit":0,"expected":0,"id":"reg-r10","seconds":1.448,"tests":12}
+{"command":"python -I -B -X utf8 p1-r9/cli.py test","exit":0,"expected":0,"id":"reg-r9","seconds":5.078,"tests":34}
+{"command":"python -I -B -X utf8 p1-r8/cli.py test","exit":0,"expected":0,"id":"reg-r8","seconds":3.92,"tests":30}
+{"command":"python -I -B -X utf8 p1-r7/cli.py test","exit":0,"expected":0,"id":"reg-r7","seconds":5.223,"tests":24}
+{"command":"python -I -B -X utf8 p1-r6/cli.py test","exit":0,"expected":0,"id":"reg-r6","seconds":4.866,"tests":48}
+{"command":"python -I -B -X utf8 p1-r5/cli.py test","exit":0,"expected":0,"id":"reg-r5","seconds":2.395,"tests":46}
+{"command":"python -I -B -X utf8 p1-r4/cli.py test","exit":0,"expected":0,"id":"reg-r4","seconds":2.239,"tests":40}
+{"command":"python -I -B -X utf8 p1-r3/cli.py test","exit":0,"expected":0,"id":"reg-r3","seconds":1.954,"tests":45}
+{"command":"python -I -B -X utf8 p1-r2/cli.py test","exit":0,"expected":0,"id":"reg-r2","seconds":1.672,"tests":52}
+{"command":"python -I -B -X utf8 p1-source/cli.py test","exit":0,"expected":0,"id":"reg-source","seconds":3.252,"tests":48}
+{"command":"python -I -B -X utf8 p1-synthetic/src/cna_core/cli.py test","exit":0,"expected":0,"id":"reg-synthetic","seconds":2.249,"tests":45}
+{"command":"python -I -B -X utf8 harness/p1/applicability-2026-12-14/verify.py","exit":0,"expected":0,"id":"reg-ap","seconds":1.213,"tests":14}

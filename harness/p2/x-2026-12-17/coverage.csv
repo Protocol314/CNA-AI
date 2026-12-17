@@ -1,0 +1,11 @@
+group,module,refs,cases,tests,status,strict
+inputs,source_x.py,3,LAND-5.2 LAND-8.22 LAND-28.11,test_source test_both_owners,DEV_PARTIAL,BLOCKED
+assignment,game_x.py,8,LAND-10.31 LAND-15.16 LAND-15.21 LAND-15.22 LAND-15.23 LAND-15.24 LAND-15.25 LAND-15.26,test_full_declaration test_order_locked test_optional,DEV_PARTIAL,BLOCKED
+cost,game_x.py,3,LAND-11.24 LAND-11.25 LAND-28.22,test_shared_origin test_overage,DEV_PARTIAL,BLOCKED
+guards,game_x.py,9,LAND-15.74 LAND-15.76 LAND-15.82 LAND-15.83 LAND-15.85 LAND-15.86 LAND-15.87 LAND-28.22 LAND-28.23,test_guard_defense test_fallen test_refusal test_partial test_live_stream test_loss_before_travel,DEV_PARTIAL,BLOCKED
+paths,routes_x.py,6,LAND-9.25 LAND-9.35 LAND-10.23 LAND-10.26 LAND-15.82 LAND-15.83,test_split test_product_includes_stand_partial_split_and_shared_prefix test_nearest_sink_and_locked_transit test_enemy_and_zone_need_preexisting_cover test_joint_capacity_applies_in_transit_and_after_loss,DEV_PARTIAL,BLOCKED
+arrival,check_routes_x.py,5,LAND-9.35 LAND-10.23 LAND-10.26 LAND-15.82 LAND-28.22,test_shared_step_charges_only_new_overage_and_releases_links test_stationary_guard_keeps_assignment_and_engagement test_loss_removes_mover_without_resurrection test_invalid_scope_and_counter_list test_surviving_collapse_blocks_entire_posting,DEV_PARTIAL,BLOCKED
+vacancy,game_x.py,4,LAND-6.22 LAND-6.23 LAND-6.24 LAND-10.24,test_vacancy test_partial,DEV_PARTIAL,BLOCKED
+custody,game_x.py,8,LAND-28.11 LAND-28.12 LAND-28.13 LAND-28.17 LAND-28.22 LAND-28.23 LAND-28.24 LAND-28.25,test_balance test_claim_barrier test_transfer_barrier test_escort test_share test_formation test_escape_tie,DEV_PARTIAL,BLOCKED
+authority,game_x.py,3,LAND-5.2 LAND-8.22 LAND-28.11,test_single_writer test_observation test_mutable_orders,DEV_PARTIAL,BLOCKED
+journal,audit_x.py,5,LAND-5.2 LAND-15.21 LAND-15.82 LAND-28.11 LAND-28.22,test_forged test_truncation test_replay,DEV_PARTIAL,BLOCKED

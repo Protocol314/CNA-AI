@@ -1,0 +1,13 @@
+id,p2_f,observed,full_strict
+V01,PARTIAL,"3 sources and 29 pages with 2 new private readings, 6 prior holds",BLOCKED
+V02,PASS,"34 prefixes, 21 distinct starts, 17 admitted through III.H and 4 deferred",BLOCKED
+V03,PARTIAL,"11 rule groups, 359 matching morale pairs and 1 blocked gap",BLOCKED
+V04,PASS,"reconciled losses and stocks, 6 paid advances and 10 repeat settlements",NOT_RUN
+V05,NOT_RUN,no victory or campaign evaluation,BLOCKED
+V06,PASS,"actor and version checks, malformed orders and duplicate submission",NOT_RUN
+V07,PASS,"wear band and draw index carry, separate settlement replay",NOT_RUN
+V08,NOT_RUN,no agents or topology comparison,NOT_RUN
+V09,PARTIAL,"seat adapters tested in unrestricted local process",BLOCKED
+V10,PASS,"17 audited traces, 24 rehashed changes rejected, 83 decision checks and 10 alternate settlements",NOT_RUN
+V11,PARTIAL,fixed development sample only,NOT_RUN
+V12,NOT_RUN,excluded from formal leaderboard,BLOCKED

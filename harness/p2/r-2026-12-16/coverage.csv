@@ -1,0 +1,11 @@
+group,module,refs,cases,tests,status,strict
+source,source_r.py,5,LAND-5.2 LAND-17.23 LAND-17.24 LAND-17.4 LAND-28.22,test_parent_authentication_and_copy test_positive_morale_boundaries test_profile_is_private,DEV_PARTIAL,BLOCKED
+duty,roster_r.py,8,LAND-8.53 LAND-10.11 LAND-10.15 LAND-10.31 LAND-13.1 LAND-13.21 LAND-13.28 LAND-15.12,test_reaction_is_not_barrage_pin test_prior_commitment_is_individual test_remaining_pressure_recomputed_after_departure test_retreat_arrival_excluded,DEV_PARTIAL,BLOCKED
+defense,battle_r.py,9,LAND-6.27 LAND-11.21 LAND-11.27 LAND-15.53 LAND-15.61 LAND-15.64 LAND-17.23 LAND-17.24 LAND-28.22,test_guard_defense_invoice test_net_line_strength_and_guard_choice test_guard_surrender_and_cost_exhaustion test_typed_battle_and_geometry test_tie_and_stream_coordinates,DEV_PARTIAL,BLOCKED
+damage,battle_r.py,9,LAND-15.71 LAND-15.73 LAND-15.74 LAND-15.77 LAND-15.82 LAND-15.83 LAND-15.85 LAND-15.86 LAND-15.89,test_refusal_and_captures test_route_without_reroll test_guard_only_source_and_shared_reserve,DEV_PARTIAL,BLOCKED
+retreat,roster_r.py,6,LAND-9.25 LAND-9.28 LAND-9.35 LAND-15.82 LAND-28.13 LAND-28.23,test_forced_retreat_reprices_without_new_roll test_pre_and_post_capacity test_route_owner_and_illegal_paths,DEV_PARTIAL,BLOCKED
+coverage,roster_r.py,8,LAND-28.11 LAND-28.13 LAND-28.14 LAND-28.17 LAND-28.21 LAND-28.22 LAND-28.23 LAND-28.24,test_loss_owner_decides_last_sentry test_guard_only_source_and_shared_reserve test_post_return_and_reoccupation,DEV_PARTIAL,BLOCKED
+redeploy,game_r.py,6,LAND-8.17 LAND-8.65 LAND-8.68 LAND-10.24 LAND-15.81 LAND-28.22,test_contact_and_voluntary_ledger test_no_double_redeployment test_engagement_blocks_reassignment,DEV_PARTIAL,BLOCKED
+command,game_r.py,3,LAND-5.2 LAND-15.83 LAND-28.22,test_authority_and_stale_input test_hidden_claim_and_reverse test_gap_rejection_keeps_both_clocks,DEV_PARTIAL,BLOCKED
+second,check_battle_r.py,6,LAND-15.73 LAND-15.82 LAND-15.83 LAND-17.23 LAND-17.4 LAND-28.22,test_positive_morale_boundaries test_gap_rejection_keeps_both_clocks test_independent_replay,DEV_PARTIAL,BLOCKED
+journal,audit_r.py,6,LAND-8.53 LAND-10.31 LAND-13.28 LAND-15.82 LAND-28.22 LAND-28.23,test_independent_replay test_rehashed_records test_hidden_claim_and_reverse,DEV_PARTIAL,BLOCKED

@@ -1,0 +1,13 @@
+id,p2_a,observed,full_strict
+V01,PARTIAL,source_numbers_and_page_hashes_only,BLOCKED
+V02,PASS,land_structure_only_6_traces_67_edges,BLOCKED
+V03,NOT_RUN,no_resource_or_combat_values,NOT_RUN
+V04,PARTIAL,immutable_cursor_only,NOT_RUN
+V05,PARTIAL,turn_boundary_no_victory_test,BLOCKED
+V06,PASS,fixture_version_roles_duplicates_and_atomic_batches,NOT_RUN
+V07,NOT_RUN,no_random_outcomes_generated,NOT_RUN
+V08,NOT_RUN,no_seats,NOT_RUN
+V09,PARTIAL,local_view_without_remote_resources_no_seat_isolation,NOT_RUN
+V10,PASS,hash_replay_and_independent_order_windows,NOT_RUN
+V11,PARTIAL,budget_interrupt_only,NOT_RUN
+V12,NOT_RUN,no_official_run,BLOCKED

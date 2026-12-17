@@ -1,0 +1,13 @@
+id,scope,status,evidence,limit
+V01,Provenance,PARTIAL,P2-Q sealed parent and independent readings of positive morale,No new strict approvals
+V02,Sequence,PARTIAL,Withdrawal then duty and target then route claims and deployment,Local host
+V03,Numeric boundaries,PARTIAL,Guard invoices and contact payment plus retreat shortfall and morale caps,No split routes
+V04,Conservation,PARTIAL,Donor and prisoner ledgers after losses and escapes,New captures pending handoff
+V05,Campaign limits,NOT_RUN,No full turn execution,No winner
+V06,Authority,PARTIAL,Simultaneous claims and rejected stale versions,Local host
+V07,Random stream,PARTIAL,Reused rolls on route choice and no consumption on missing cells,No distribution certification
+V08,Multiple agents,NOT_RUN,No seat experiments,Development fixtures
+V09,Isolation,PARTIAL,Own claim menus and views,UNRESTRICTED runtime
+V10,Replay,PARTIAL,Independent check of accepted journals and atomic holds,No official replay
+V11,Stress,NOT_RUN,Local scenario comparison,No campaign stress run
+V12,Competition,BLOCKED,No ranking,Development profile only

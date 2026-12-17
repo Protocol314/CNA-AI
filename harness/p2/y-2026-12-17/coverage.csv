@@ -1,0 +1,10 @@
+group,module,refs,cases,tests,status,strict
+inputs,source_y.py,3,LAND-5.2 LAND-8.22 LAND-28.11,test_source test_stage_closure,DEV_PARTIAL,BLOCKED
+repeat,game_y.py,14,LAND-8.17 LAND-8.22 LAND-8.23 LAND-8.25 LAND-8.64 LAND-8.68 LAND-10.24 LAND-10.31 LAND-15.16 LAND-15.21 LAND-15.22 LAND-15.23 LAND-15.24 LAND-15.26,test_both_fronts test_live_duty test_optional test_repeat_limit test_swap_persists test_any_assault,DEV_PARTIAL,BLOCKED
+advance,game_y.py,6,LAND-6.22 LAND-6.23 LAND-6.24 LAND-8.17 LAND-8.23 LAND-10.24,test_advance test_cycle_cost,DEV_PARTIAL,BLOCKED
+arrival,battle_y.py,9,LAND-9.35 LAND-10.23 LAND-10.26 LAND-13.28 LAND-15.14 LAND-15.74 LAND-15.82 LAND-15.83 LAND-28.22,test_guard_arrival test_three_lines test_dead_arrival test_arrival_links test_fresh_commitment test_route_bounds,DEV_PARTIAL,BLOCKED
+charges,check_battle_y.py,8,LAND-11.24 LAND-11.25 LAND-11.27 LAND-15.14 LAND-15.83 LAND-15.85 LAND-15.86 LAND-15.87,test_defense_cap test_guard_arrival test_three_lines test_cycle_cost,DEV_PARTIAL,BLOCKED
+entry,arrival_y.py,8,LAND-28.11 LAND-28.12 LAND-28.13 LAND-28.17 LAND-28.22 LAND-28.23 LAND-28.24 LAND-28.25,test_entry_simultaneous test_entry_tick_order test_entry_mixed_occupancy test_entry_casualty_and_standing test_entry_wait_and_new_exit test_entry_transit test_entry_friendly_hold test_entry_capacity test_entry_cost test_entry_reissue test_entry_requires_movement,DEV_PARTIAL,BLOCKED
+intake,game_y.py,8,LAND-15.83 LAND-28.11 LAND-28.12 LAND-28.13 LAND-28.22 LAND-28.23 LAND-28.24 LAND-28.25,test_retreat_entry test_entry_barrier test_casualty_cannot_enter test_overlapping_intakes test_combined test_escort test_no_double_count,DEV_PARTIAL,BLOCKED
+authority,game_y.py,3,LAND-5.2 LAND-8.22 LAND-28.11,test_observation test_single_writer test_entry_barrier,DEV_PARTIAL,BLOCKED
+journal,audit_y.py,6,LAND-5.2 LAND-15.21 LAND-15.82 LAND-28.11 LAND-28.22 LAND-28.25,test_live_stream test_replay test_forged test_truncation test_stage_closure,DEV_PARTIAL,BLOCKED

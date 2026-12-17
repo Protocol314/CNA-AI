@@ -1,0 +1,12 @@
+{"command":"python -I -B -X utf8 p2-x/cli.py test","exit":0,"expected":0,"id":"reg-x","tests":37}
+{"command":"python -I -B -X utf8 p2-w/cli.py test","exit":0,"expected":0,"id":"reg-w","tests":35}
+{"command":"python -I -B -X utf8 p2-v/cli.py test","exit":0,"expected":0,"id":"reg-v","tests":34}
+{"command":"python -I -B -X utf8 p2-u/cli.py test","exit":0,"expected":0,"id":"reg-u","tests":32}
+{"command":"python -I -B -X utf8 p2-t/cli.py test","exit":0,"expected":0,"id":"reg-t","tests":30}
+{"command":"python -I -B -X utf8 p2-s/cli.py test","exit":0,"expected":0,"id":"reg-s","tests":29}
+{"command":"python -I -B -X utf8 p2-r/cli.py test","exit":0,"expected":0,"id":"reg-r","tests":28}
+{"command":"python -I -B -X utf8 p2-q/cli.py test","exit":0,"expected":0,"id":"reg-q","tests":35}
+{"command":"python -I -B -X utf8 p2-d/cli.py test","exit":0,"expected":0,"id":"reg-d","seconds":23.342,"tests":50}
+{"command":"python -I -B -X utf8 p2-c/cli.py test","exit":0,"expected":0,"id":"reg-c","seconds":48.242,"tests":56}
+{"command":"python -I -B -X utf8 p2-b/cli.py test","exit":0,"expected":0,"id":"reg-b","seconds":13.955,"tests":85}
+{"command":"python -I -B -X utf8 p2-a/cli.py test","exit":0,"expected":0,"id":"reg-a","seconds":3.229,"tests":37}

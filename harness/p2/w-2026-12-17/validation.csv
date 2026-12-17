@@ -1,0 +1,13 @@
+id,status,observed,scope
+V01,PARTIAL,Parent V seal and inherited sources rechecked,Prior approvals and holds unchanged
+V02,PASS_DEV,Transfer before repeat plus interrupt and resume of movement and III.H,Only authenticated V inputs
+V03,PASS_DEV,CP and capture balances with inherited expenditure,Clear terrain and same-stage events
+V04,PASS_DEV,Detached line guards and each generation reconciled,Only surviving roster and local lots
+V05,NOT_RUN,No victory or campaign terminal,Single stage
+V06,PASS_DEV,Stale duplicate wrong actor and malformed orders rejected,Two pending intakes on one hex
+V07,PASS_DEV,Independent V-based dice and command reconstruction,No new rolls for custody or recapture
+V08,PARTIAL,Concurrent transfer commands and retries,One writer and no deployed seats
+V09,PARTIAL,Scoped intake and group views,Shared Python process UNRESTRICTED
+V10,PASS_DEV,Second reader and rehashed negative cases,Bounded branches only
+V11,PARTIAL,Fixed sweep and transfer matrix,No campaign longevity or load test
+V12,NOT_RUN,No game or record submitted,Development only

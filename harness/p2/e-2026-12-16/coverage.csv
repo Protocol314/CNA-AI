@@ -1,0 +1,11 @@
+group,module,refs,cases,tests,status,strict
+handoff,gateway.py,5,LAND-5.2 LAND-11.0 LAND-13.28 LAND-14.0 LAND-15.0,test_only_unfinished_battles_can_start,DEV_PARTIAL,BLOCKED
+fire,armored.py,12,LAND-14.11 LAND-14.12 LAND-14.21 LAND-14.22 LAND-14.23 LAND-14.24 LAND-14.25 LAND-14.26 LAND-14.35 LAND-14.41 LAND-14.42 LAND-14.43,test_every_ordered_pair_shift_and_saturation test_source_example_and_conflicts test_explicit_declines_no_roll_and_no_invented_transfer,DEV_PARTIAL,BLOCKED
+exchange,armored.py,4,LAND-14.44 LAND-14.45 LAND-14.46 LAND-14.6,test_exchange_is_simultaneous test_asymmetric_pool_and_losses_split_between_roles,DEV_PARTIAL,BLOCKED
+differential,clash.py,22,LAND-11.32 LAND-11.33 LAND-11.34 LAND-11.35 LAND-15.16 LAND-15.21 LAND-15.22 LAND-15.23 LAND-15.24 LAND-15.25 LAND-15.26 LAND-15.27 LAND-15.28 LAND-15.51 LAND-15.52 LAND-15.53 LAND-15.54 LAND-15.55 LAND-15.61 LAND-15.62 LAND-15.63 LAND-15.64,test_morale_size_and_cp_snapshot test_no_guessing_above_table_or_missing_size,DEV_PARTIAL,BLOCKED
+result,clash.py,9,LAND-15.71 LAND-15.72 LAND-15.73 LAND-15.74 LAND-15.75 LAND-15.76 LAND-15.77 LAND-15.78 LAND-15.79,test_joint_readings_and_gap_counts test_engagement_reciprocal_and_overrun_rounds_up,DEV_PARTIAL,BLOCKED
+loss,damage.py,9,LAND-15.81 LAND-15.82 LAND-15.83 LAND-15.84 LAND-15.85 LAND-15.86 LAND-15.87 LAND-15.88 LAND-15.89,test_captured_not_removed_twice test_refusal_cost_and_owner_allocation,DEV_PARTIAL,BLOCKED
+withdraw,damage.py,9,LAND-15.29 LAND-17.21 LAND-17.22 LAND-17.23 LAND-17.24 LAND-17.25 LAND-17.26 LAND-17.27 LAND-17.4,test_mandatory_withdrawal_has_no_virtual_dead test_refusal_cost_and_owner_allocation,DEV_PARTIAL,BLOCKED
+accounts,damage.py,14,LAND-6.14 LAND-6.21 LAND-6.22 LAND-6.24 LAND-6.27 LAND-9.26 LAND-9.28 LAND-11.21 LAND-11.22 LAND-11.23 LAND-11.24 LAND-11.25 LAND-11.26 LAND-11.27,test_morale_size_and_cp_snapshot test_pending_cost_and_gap_never_commit,DEV_PARTIAL,BLOCKED
+commands,outcome.py,4,LAND-3.1 LAND-5.2 LAND-14.23 LAND-15.81,test_choice_surface_and_no_early_loss_leak test_rejection_atomicity_and_duplicate test_stream_rejection_and_index,DEV_PARTIAL,BLOCKED
+audit,audit_e.py,4,LAND-3.1 LAND-14.43 LAND-15.79 LAND-15.86,test_reverse_and_alternate_choices test_rehashed_journal_tampering test_every_sample_replays,DEV_PARTIAL,BLOCKED

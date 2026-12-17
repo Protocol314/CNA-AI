@@ -1,0 +1,13 @@
+id,p2_d,observed,full_strict
+V01,PARTIAL,"3 sources 19 pages, 144 ordered cells, 9 costs and 2 examples",BLOCKED
+V02,PASS,"5 verified parent handoffs, 150 events projected to 105 edges",BLOCKED
+V03,PARTIAL,"bounded tables and exact cost quotes, final modifiers deferred",BLOCKED
+V04,PASS,"100 partitions, occupancy and prior balances, unsettled obligations preserved",NOT_RUN
+V05,NOT_RUN,no campaign or victory in this stage,BLOCKED
+V06,PASS,"seat binding, version races, duplicate ids, atomic rejection",NOT_RUN
+V07,PASS,"separate stream, ordered pairs, rejection vector and raw audit",NOT_RUN
+V08,NOT_RUN,no autonomous seats or topology trial,NOT_RUN
+V09,PARTIAL,"command response and candidate checks, unrestricted host",BLOCKED
+V10,PASS,"15 dual replays, 15 rehashed changes rejected, 60 extra deterministic variants",NOT_RUN
+V11,PARTIAL,bounded local samples only,NOT_RUN
+V12,NOT_RUN,development excluded from leaderboard,BLOCKED

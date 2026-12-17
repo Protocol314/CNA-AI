@@ -1,0 +1,13 @@
+{"command":"python -I -B -X utf8 p2-ac/cli.py test","exit":0,"expected":0,"id":"test","seconds":72.976,"tests":50}
+{"command":"python -I -B -X utf8 harness/p2/ab-2026-12-17/verify.py --current","exit":0,"expected":0,"id":"parent","seconds":19.336,"tests":0}
+{"command":"python -I -B -X utf8 harness/p2/ab-2026-12-17/verify.py --reports","exit":0,"expected":0,"id":"parent-reports","seconds":1.236,"tests":0}
+{"command":"python -I -B -X utf8 p2-ac/cli.py audit","exit":0,"expected":0,"id":"audit","seconds":76.457,"tests":0}
+{"command":"python -I -B -X utf8 p2-ac/cli.py seal --anchor 2ed96d9b73c16be05e676f41e386187413e1f128dbde8bb5d3a45ca988a502a6","exit":0,"expected":0,"id":"seal","seconds":71.192,"tests":0}
+{"command":"python -I -B -X utf8 harness/p2/ac-2026-12-17/exercise.py --archive","exit":0,"expected":0,"id":"exercise","seconds":4.682,"tests":0}
+{"command":"python -I -B -X utf8 harness/p2/ac-2026-12-17/exercise.py --matrix","exit":0,"expected":0,"id":"matrix","seconds":19.035,"tests":0}
+{"command":"python -I -B -X utf8 harness/p2/ac-2026-12-17/sweep.py --record","exit":0,"expected":0,"id":"record","seconds":65.735,"tests":0}
+{"command":"python -I -B -X utf8 harness/p2/ac-2026-12-17/verify.py --current","exit":0,"expected":0,"id":"independent","seconds":24.808,"tests":0}
+{"command":"python -I -B -X utf8 harness/p2/ac-2026-12-17/verify.py --archive","exit":0,"expected":0,"id":"verify","seconds":3.686,"tests":0}
+{"command":"python -I -B -X utf8 p2-ac/cli.py verify --anchor 2ed96d9b73c16be05e676f41e386187413e1f128dbde8bb5d3a45ca988a502a6","exit":0,"expected":0,"id":"cli-verify","seconds":28.524,"tests":0}
+{"command":"python -I -B -X utf8 p2-ac/cli.py demo partial --anchor 2ed96d9b73c16be05e676f41e386187413e1f128dbde8bb5d3a45ca988a502a6","exit":0,"expected":0,"id":"demo","seconds":60.527,"tests":0}
+{"command":"python -I -B -X utf8 harness/p2/ac-2026-12-17/sweep.py","exit":0,"expected":0,"id":"sweep","seconds":26.976,"tests":0}

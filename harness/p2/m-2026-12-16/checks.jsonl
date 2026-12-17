@@ -1,0 +1,15 @@
+{"command":"python -I -B -X utf8 p2-m/cli.py test","exit":0,"expected":0,"id":"test","seconds":59.709,"tests":56}
+{"command":"python -I -B -X utf8 p2-m/cli.py audit","exit":0,"expected":0,"id":"audit","seconds":61.061,"tests":0}
+{"command":"python -I -B -X utf8 p2-m/cli.py pages","exit":0,"expected":0,"id":"pages","seconds":64.037,"tests":0}
+{"command":"python -I -B -X utf8 p2-m/cli.py seal --anchor f0b51d77fb9b01904b46f1a0fa1787c7c386e9f437a3232f55f21798d1bcc7c1","exit":0,"expected":0,"id":"seal","seconds":59.881,"tests":0}
+{"command":"python -I -B -X utf8 p2-m/cli.py verify --anchor f0b51d77fb9b01904b46f1a0fa1787c7c386e9f437a3232f55f21798d1bcc7c1","exit":0,"expected":0,"id":"verify","seconds":56.464,"tests":0}
+{"command":"python -I -B -X utf8 p2-m/cli.py verify --anchor 0000000000000000000000000000000000000000000000000000000000000000","exit":5,"expected":5,"id":"wrong-anchor","seconds":62.185,"tests":0}
+{"command":"python -I -B -X utf8 p2-m/cli.py seal --anchor f0b51d77fb9b01904b46f1a0fa1787c7c386e9f437a3232f55f21798d1bcc7c1","exit":5,"expected":5,"id":"reseal","seconds":60.611,"tests":0}
+{"command":"python -I -B -X utf8 p2-m/cli.py demo missing --anchor f0b51d77fb9b01904b46f1a0fa1787c7c386e9f437a3232f55f21798d1bcc7c1","exit":5,"expected":5,"id":"gap","seconds":61.728,"tests":0}
+{"command":"python -I -B -X utf8 p2-m/cli.py demo morale --anchor f0b51d77fb9b01904b46f1a0fa1787c7c386e9f437a3232f55f21798d1bcc7c1","exit":5,"expected":5,"id":"morale","seconds":55.391,"tests":0}
+{"command":"python -I -B -X utf8 p2-m/cli.py demo price --anchor f0b51d77fb9b01904b46f1a0fa1787c7c386e9f437a3232f55f21798d1bcc7c1","exit":5,"expected":5,"id":"price","seconds":60.536,"tests":0}
+{"command":"python -I -B -X utf8 p2-m/cli.py demo surrender --anchor f0b51d77fb9b01904b46f1a0fa1787c7c386e9f437a3232f55f21798d1bcc7c1","exit":5,"expected":5,"id":"surrender","seconds":57.475,"tests":0}
+{"command":"python -I -B -X utf8 p2-m/cli.py demo double --anchor f0b51d77fb9b01904b46f1a0fa1787c7c386e9f437a3232f55f21798d1bcc7c1","exit":0,"expected":0,"id":"demo","seconds":58.944,"tests":0}
+{"command":"python -I -B -X utf8 -c \"import sys;sys.path[:0]=['p2-m','p2-l','p2-k','p2-j','p2-i','p2-h','p2-g','p2-f','p2-e','p2-d','p2-c','p2-b','p2-a','p1-r10'];import intake,game_m;s=intake.open_session('f0b51d77fb9b01904b46f1a0fa1787c7c386e9f437a3232f55f21798d1bcc7c1','double');r=game_m.play(s,game_m.CASES['double'][2]);print(r['closing']['cursor']['node'],len(r['commands']),s.version,r['hash'])\"","exit":0,"expected":0,"id":"open","seconds":65.777,"tests":0}
+{"command":"python -I -B -X utf8 harness/p2/m-2026-12-16/sweep.py --record","exit":0,"expected":0,"id":"record","seconds":63.068,"tests":0}
+{"command":"python -I -B -X utf8 harness/p2/m-2026-12-16/sweep.py","exit":0,"expected":0,"id":"resweep","seconds":64.671,"tests":0}

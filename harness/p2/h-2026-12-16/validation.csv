@@ -1,0 +1,13 @@
+id,p2_h,observed,full_strict
+V01,PARTIAL,"29 pages from 3 private sources, 6 inherited holds and two table gaps",BLOCKED
+V02,PASS,"10 new shared-origin scripts through III.H and 2 explicit pinned stops",BLOCKED
+V03,PARTIAL,"13 groups, 61 linked rules, 132 trials held on ambiguous cohesion rounding",BLOCKED
+V04,PASS,"Per-target balance and occupancy, cumulative CP, 128 reserve combinations",NOT_RUN
+V05,NOT_RUN,no campaign victory analysis,BLOCKED
+V06,PASS,"Actor and version checks, one writer under concurrent submissions, repeated ID rejection",NOT_RUN
+V07,PASS,"Stable per-target substreams and independently recomputed roll bytes",NOT_RUN
+V08,NOT_RUN,no evaluated AI seats,NOT_RUN
+V09,PARTIAL,"Private commitments and views in one process without security isolation",BLOCKED
+V10,PASS,"25 rehashed rejection cases, 160 policy trials and 2002 split trials with stops retained",NOT_RUN
+V11,PARTIAL,finite synthetic domain with fixed scripts and seed only,NOT_RUN
+V12,NOT_RUN,no competitive admission,BLOCKED

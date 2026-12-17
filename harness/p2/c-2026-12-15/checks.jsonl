@@ -1,0 +1,9 @@
+{"command":"python -I -B -X utf8 p2-c/cli.py test","exit":0,"expected":0,"id":"test","seconds":38.667,"tests":56}
+{"command":"python -I -B -X utf8 p2-c/cli.py audit","exit":0,"expected":0,"id":"audit","seconds":8.314,"tests":0}
+{"command":"python -I -B -X utf8 p2-c/cli.py pages","exit":0,"expected":0,"id":"pages","seconds":20.25,"tests":0}
+{"command":"python -I -B -X utf8 p2-c/cli.py seal --anchor 861f6f31c00ee5e3dbf27abf5ad9f804d09be994a8f5efbfcda73845c12388b0","exit":0,"expected":0,"id":"seal","seconds":11.097,"tests":0}
+{"command":"python -I -B -X utf8 p2-c/cli.py verify --anchor 861f6f31c00ee5e3dbf27abf5ad9f804d09be994a8f5efbfcda73845c12388b0","exit":0,"expected":0,"id":"verify","seconds":22.029,"tests":0}
+{"command":"python -I -B -X utf8 p2-c/cli.py demo split --anchor 861f6f31c00ee5e3dbf27abf5ad9f804d09be994a8f5efbfcda73845c12388b0","exit":0,"expected":0,"id":"demo","seconds":9.323,"tests":0}
+{"command":"python -I -B -X utf8 -c \"import sys;sys.path[:0]=['p2-c','p2-b','p2-a','p1-r10'];import intake,fixtures;s=intake.open_session('861f6f31c00ee5e3dbf27abf5ad9f804d09be994a8f5efbfcda73845c12388b0','contact');fixtures.until_move(s);s.submit('m',s.version,'AX','MOVE',{'unit':'a','to':'h1'});s.submit('d',s.version,'AX','DONE');s.auto_advance();s.submit('a',s.version,'JOINT','ACK');assert s.window()==('AX',('DECLARE',));print('PASS',s.state.cursor.node,s.window())\"","exit":0,"expected":0,"id":"open","seconds":16.377,"tests":0}
+{"command":"python -I -B -X utf8 p2-c/cli.py verify --anchor 0000000000000000000000000000000000000000000000000000000000000000","exit":5,"expected":5,"id":"wrong-anchor","seconds":9.135,"tests":0}
+{"command":"python -I -B -X utf8 p2-c/cli.py seal --anchor 861f6f31c00ee5e3dbf27abf5ad9f804d09be994a8f5efbfcda73845c12388b0","exit":5,"expected":5,"id":"reseal","seconds":8.917,"tests":0}

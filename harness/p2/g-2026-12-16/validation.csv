@@ -1,0 +1,13 @@
+id,p2_g,observed,full_strict
+V01,PARTIAL,"3 sources 29 pages, 6 prior holds and 2 gaps retained",BLOCKED
+V02,PASS,"21 inherited cases with 3 resumed, 7 expanded cycles through III.H",BLOCKED
+V03,PARTIAL,"11 groups, comparison of reserve ceilings, probe thresholds and two reading gaps",BLOCKED
+V04,PASS,"prior costs and losses preserved, separate counters per target, 250 reserve schedules",NOT_RUN
+V05,NOT_RUN,no campaign victory analysis,BLOCKED
+V06,PASS,"seat actor and version validation, single writer and duplicate rejection",NOT_RUN
+V07,PASS,"sealed prior rolls preserved and new target streams replayed",NOT_RUN
+V08,NOT_RUN,no evaluated AI seats,NOT_RUN
+V09,PARTIAL,"probe disclosure after resolution, no enforced process isolation",BLOCKED
+V10,PASS,"27 explicit rehashed rejection cases plus 34 alternative checks and 8 policy scripts",NOT_RUN
+V11,PARTIAL,finite local development fixtures only,NOT_RUN
+V12,NOT_RUN,no competitive admission,BLOCKED

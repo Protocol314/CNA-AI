@@ -1,0 +1,5 @@
+{"command":"python -I -B -X utf8 p2-r/cli.py test","exit":0,"expected":0,"id":"test","seconds":94.125,"tests":28}
+{"command":"python -I -B -X utf8 p2-r/cli.py seal --anchor 9d1a834f57b390ce41bf002468785476410cd7e5163d485b4a91592b875ecdeb","exit":0,"expected":0,"id":"seal","seconds":97.275,"tests":0}
+{"command":"python -I -B -X utf8 p2-r/cli.py verify --anchor 9d1a834f57b390ce41bf002468785476410cd7e5163d485b4a91592b875ecdeb","exit":0,"expected":0,"id":"verify","seconds":138.724,"tests":0}
+{"command":"python -I -B -X utf8 harness/p2/r-2026-12-16/exercise.py","exit":0,"expected":0,"id":"exercise","seconds":161.114,"tests":0}
+{"command":"python -I -B -X utf8 harness/p2/r-2026-12-16/sweep.py","exit":0,"expected":0,"id":"record","seconds":137.678,"tests":0}

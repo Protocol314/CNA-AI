@@ -1,0 +1,13 @@
+﻿id,p2_c,observed,full_strict
+V01,PARTIAL,"22 pages, two readings, 324 outcomes, 3 examples",BLOCKED
+V02,PASS,"8 turns and 8 exact prefixes, 58 bilateral windows",BLOCKED
+V03,PARTIAL,"exact rational BP, raw versus adjusted bands, guarded rounding",BLOCKED
+V04,PASS,"ready plus marked plus waiting, independent check",NOT_RUN
+V05,NOT_RUN,no scenario or victory validation,BLOCKED
+V06,PASS,"actor, version, duplicate, ordering, atomic rollback",NOT_RUN
+V07,PASS,"domain separation, rejection bytes, counter and input vectors",NOT_RUN
+V08,NOT_RUN,no seats,NOT_RUN
+V09,NOT_RUN,private unrestricted development,NOT_RUN
+V10,PASS,"engine command replay and separate journal, prefix and readiness checks",NOT_RUN
+V11,PARTIAL,bounded fixtures only,NOT_RUN
+V12,PASS,excluded profile,BLOCKED

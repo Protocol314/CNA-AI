@@ -1,0 +1,13 @@
+id,p2_l,observed,full_strict
+V01,PARTIAL,"4 sources and 37 page hashes checked, 6 inherited holds and ADD-13 preserved",BLOCKED
+V02,PASS,"5 linked records, 15 assaults, 290 structural edges through both cycles and first OS2 confirmation",BLOCKED
+V03,PARTIAL,"12 groups with 52 rule identifiers, stationary single-target profile",BLOCKED
+V04,PASS,"Current commitment, account carry, losses including captures, effective size, links and removal checked",NOT_RUN
+V05,NOT_RUN,no campaign victory analysis,BLOCKED
+V06,PASS,"Owner locks, stale version, duplicates, exact types and atomic rollback checked",NOT_RUN
+V07,PASS,"Absolute byte stream including rejection and captures checked with secondary readings",NOT_RUN
+V08,NOT_RUN,no evaluated AI seats,NOT_RUN
+V09,PARTIAL,"Actor-filtered menus and snapshots in one process, no isolation claim",BLOCKED
+V10,PASS,"10 rehashed records rejected by both readers, 120 path receipts and 40 order checks reproduced",NOT_RUN
+V11,PARTIAL,"Fixed stationary profile covers 61 closing states, no campaign population inference",NOT_RUN
+V12,NOT_RUN,no competitive admission,BLOCKED

@@ -1,0 +1,12 @@
+{"command":"python -I -B -X utf8 p2-g/cli.py test","exit":0,"expected":0,"id":"test","seconds":27.609,"tests":51}
+{"command":"python -I -B -X utf8 p2-g/cli.py audit","exit":0,"expected":0,"id":"audit","seconds":20.663,"tests":0}
+{"command":"python -I -B -X utf8 p2-g/cli.py pages","exit":0,"expected":0,"id":"pages","seconds":21.542,"tests":0}
+{"command":"python -I -B -X utf8 p2-g/cli.py seal --anchor 4c6546967cfa482741a17c270a5b65929fe1b1cd5d29eedec71758d49269447e","exit":0,"expected":0,"id":"seal","seconds":17.907,"tests":0}
+{"command":"python -I -B -X utf8 p2-g/cli.py verify --anchor 4c6546967cfa482741a17c270a5b65929fe1b1cd5d29eedec71758d49269447e","exit":0,"expected":0,"id":"verify","seconds":18.987,"tests":0}
+{"command":"python -I -B -X utf8 p2-g/cli.py verify --anchor 0000000000000000000000000000000000000000000000000000000000000000","exit":5,"expected":5,"id":"wrong-anchor","seconds":19.023,"tests":0}
+{"command":"python -I -B -X utf8 p2-g/cli.py seal --anchor 4c6546967cfa482741a17c270a5b65929fe1b1cd5d29eedec71758d49269447e","exit":5,"expected":5,"id":"reseal","seconds":19.538,"tests":0}
+{"command":"python -I -B -X utf8 p2-g/cli.py demo missing --anchor 4c6546967cfa482741a17c270a5b65929fe1b1cd5d29eedec71758d49269447e","exit":5,"expected":5,"id":"gap","seconds":19.942,"tests":0}
+{"command":"python -I -B -X utf8 p2-g/cli.py demo series --anchor 4c6546967cfa482741a17c270a5b65929fe1b1cd5d29eedec71758d49269447e","exit":0,"expected":0,"id":"demo","seconds":18.64,"tests":0}
+{"command":"python -I -B -X utf8 -c \"import sys;sys.path[:0]=['p2-g','p2-f','p2-e','p2-d','p2-c','p2-b','p2-a','p1-r10'];import intake;s=intake.open_session('4c6546967cfa482741a17c270a5b65929fe1b1cd5d29eedec71758d49269447e','series');a=s.seat('AX');a.submit('g1',0,'AGAIN',[]);a.submit('g2',1,'END',[]);assert s.result()['closing']['cursor']['node']=='III.H';print('PASS')\"","exit":0,"expected":0,"id":"open","seconds":18.786,"tests":0}
+{"command":"python -I -B -X utf8 harness/p2/g-2026-12-16/sweep.py","exit":0,"expected":0,"id":"sweep","seconds":22.622,"tests":0}
+{"command":"python -I -B -X utf8 harness/p2/g-2026-12-16/sweep.py","exit":0,"expected":0,"id":"resweep","seconds":20.097,"tests":0}

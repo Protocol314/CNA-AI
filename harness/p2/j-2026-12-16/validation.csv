@@ -1,0 +1,13 @@
+id,p2_j,observed,full_strict
+V01,PARTIAL,"4 sources and 36 pages, ADD-13 remains on hold, 12 prior claims reconstructed",BLOCKED
+V02,PASS,"11 synthetic battles through III.H and independent III.C.1 snapshots only",BLOCKED
+V03,PARTIAL,"14 groups and 68 traceable rule identifiers, no new strict rulings",BLOCKED
+V04,PASS,"Live and eliminated counters, losses and capture, current capacity, stock and contact costs",NOT_RUN
+V05,NOT_RUN,no campaign victory analysis,BLOCKED
+V06,PASS,"Atomic posting with stale and duplicate checks, actor and window validation",NOT_RUN
+V07,PASS,"Secondary reading reconstruction of draws and prisoner amounts",NOT_RUN
+V08,NOT_RUN,no evaluated AI seats,NOT_RUN
+V09,PARTIAL,"Filtered views and separate commands in a shared process",BLOCKED
+V10,PASS,"6 rehashed traces challenged in both readers, 44 order checks, 598 bounded choices",NOT_RUN
+V11,PARTIAL,"Reproduction limited to fixed scenarios and travel intentions",NOT_RUN
+V12,NOT_RUN,no competitive admission,BLOCKED

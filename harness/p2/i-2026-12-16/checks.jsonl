@@ -1,0 +1,15 @@
+{"command":"python -I -B -X utf8 p2-i/cli.py test","exit":0,"expected":0,"id":"test","seconds":21.283,"tests":54}
+{"command":"python -I -B -X utf8 p2-i/cli.py audit","exit":0,"expected":0,"id":"audit","seconds":18.58,"tests":0}
+{"command":"python -I -B -X utf8 p2-i/cli.py pages","exit":0,"expected":0,"id":"pages","seconds":19.655,"tests":0}
+{"command":"python -I -B -X utf8 p2-i/cli.py seal --anchor 4a5b69d7a19c5a5c0ef1eaa839596fd080230587acba9801e3084bfc1b5bd68d","exit":0,"expected":0,"id":"seal","seconds":29.006,"tests":0}
+{"command":"python -I -B -X utf8 p2-i/cli.py verify --anchor 4a5b69d7a19c5a5c0ef1eaa839596fd080230587acba9801e3084bfc1b5bd68d","exit":0,"expected":0,"id":"verify","seconds":41.801,"tests":0}
+{"command":"python -I -B -X utf8 p2-i/cli.py verify --anchor 0000000000000000000000000000000000000000000000000000000000000000","exit":5,"expected":5,"id":"wrong-anchor","seconds":44.194,"tests":0}
+{"command":"python -I -B -X utf8 p2-i/cli.py seal --anchor 4a5b69d7a19c5a5c0ef1eaa839596fd080230587acba9801e3084bfc1b5bd68d","exit":5,"expected":5,"id":"reseal","seconds":20.145,"tests":0}
+{"command":"python -I -B -X utf8 p2-i/cli.py demo blank --anchor 4a5b69d7a19c5a5c0ef1eaa839596fd080230587acba9801e3084bfc1b5bd68d","exit":5,"expected":5,"id":"gap","seconds":19.026,"tests":0}
+{"command":"python -I -B -X utf8 p2-i/cli.py demo pinned --anchor 4a5b69d7a19c5a5c0ef1eaa839596fd080230587acba9801e3084bfc1b5bd68d","exit":5,"expected":5,"id":"pin","seconds":19.446,"tests":0}
+{"command":"python -I -B -X utf8 p2-i/cli.py demo fraction --anchor 4a5b69d7a19c5a5c0ef1eaa839596fd080230587acba9801e3084bfc1b5bd68d","exit":5,"expected":5,"id":"fraction","seconds":19.424,"tests":0}
+{"command":"python -I -B -X utf8 p2-i/cli.py demo half --anchor 4a5b69d7a19c5a5c0ef1eaa839596fd080230587acba9801e3084bfc1b5bd68d","exit":5,"expected":5,"id":"half","seconds":19.595,"tests":0}
+{"command":"python -I -B -X utf8 p2-i/cli.py demo stand --anchor 4a5b69d7a19c5a5c0ef1eaa839596fd080230587acba9801e3084bfc1b5bd68d","exit":0,"expected":0,"id":"demo","seconds":18.843,"tests":0}
+{"command":"python -I -B -X utf8 -c \"import sys;sys.path[:0]=['p2-i','p2-h','p2-g','p2-f','p2-e','p2-d','p2-c','p2-b','p2-a','p1-r10'];import intake;s=intake.open_session('4a5b69d7a19c5a5c0ef1eaa839596fd080230587acba9801e3084bfc1b5bd68d','stand');[s.seat(k).submit('i'+str(i),s.version,**s.seat(k).candidates()[-1 if i==0 else 0]) for i,k in enumerate(('CW','AX','CW'))];r=s.result();print(r['closing']['cursor']['node'],len(r['commands']),r['closing']['vacated'],r['hash'])\"","exit":0,"expected":0,"id":"open","seconds":18.359,"tests":0}
+{"command":"python -I -B -X utf8 harness/p2/i-2026-12-16/sweep.py --record","exit":0,"expected":0,"id":"record","seconds":51.168,"tests":0}
+{"command":"python -I -B -X utf8 harness/p2/i-2026-12-16/sweep.py","exit":0,"expected":0,"id":"resweep","seconds":42.812,"tests":0}

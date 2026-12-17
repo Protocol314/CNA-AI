@@ -1,0 +1,13 @@
+id,status,observed,scope
+V01,PARTIAL,AA archive and private dual readings linked to 65 rules,No new strict rulings
+V02,PASS_DEV,Barrage after wear then withdrawal and III.K.1 before handoff,OS2 only
+V03,PASS_DEV,Dismount CP with run history and simultaneous transport damage,Clear tariff only
+V04,PASS_DEV,Conserved destroyed and separated stock through capture and tow,No repair
+V05,NOT_RUN,No victory assessment,Land slice
+V06,PASS_DEV,Actor version window and submitted identifiers checked,One writer
+V07,PASS_DEV,Separate wear and barrage and assault streams independently replayed,No chart extrapolation
+V08,PARTIAL,Two simultaneous fire orders with one stale version,No player deployment
+V09,PARTIAL,First submission hidden and private mobility filtered,Shared process UNRESTRICTED
+V10,PASS_DEV,Secondary reader and replay reject rehashed edits,48 development fixtures
+V11,PARTIAL,Paired claim order and fire order plus bounded input matrix,No campaign search
+V12,NOT_RUN,No competitive submission,Development only

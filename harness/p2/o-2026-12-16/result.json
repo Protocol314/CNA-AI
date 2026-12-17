@@ -1,0 +1,150 @@
+{
+  "date_kst": "2026-12-16",
+  "status": "PARTIAL",
+  "p2_o": "PASS_DEVELOPMENT_FIXTURES",
+  "p2": "IN_PROGRESS",
+  "addendum": "HOLD",
+  "anchor": "4ad5cff2d727bdcebf51f5abc28c0c5ba252115061b96d50110973b3c8a7314a",
+  "battles": 26,
+  "blocked_samples": 1,
+  "captives": 75,
+  "combat_excess": 74,
+  "completed": 20,
+  "composition_holds": 12,
+  "content": "600ccd6a88669f25bb820dc5fcaa68b71762acecc970c45af02192d178d0e5a3",
+  "converged": 8,
+  "decisions": 164,
+  "engine_input": false,
+  "escape_lots": 6,
+  "escorts": 9,
+  "extension": [
+    218,
+    142
+  ],
+  "fates": 7,
+  "full": "BLOCKED",
+  "gaps": {
+    "missing": 3,
+    "morale": 1
+  },
+  "graph_hash": "67bbc0d17e74c23fd6bc2a07678835983720a23dded468f4f79951decfe32d6a",
+  "groups": 13,
+  "guard_commands": 32,
+  "guard_effects": 20,
+  "holds_unresolved": 6,
+  "interruptions": 329,
+  "land_rules": "PARTIAL",
+  "ledger": "PASS",
+  "limitations": 31,
+  "losses": 139,
+  "multi": 12,
+  "new_applied": 0,
+  "new_approvals": 0,
+  "origins": 5,
+  "parent": "af26f0c4f818bfa66e3204adc94425d561c4b38a58023db8938afbc0e0320623",
+  "phase_edges": 364,
+  "population": 21,
+  "profile": "DEV-LAND-CUSTODY",
+  "raw_draws": 188,
+  "references": 38,
+  "refunds": 24,
+  "repeats": 14,
+  "replay": "PASS",
+  "rule_ids": 34,
+  "samples": 14,
+  "shared": 12,
+  "split": 12,
+  "stage": "P2-O",
+  "steps": 16,
+  "strict": "BLOCKED",
+  "surrender": 5,
+  "victory": "NOT_RUN",
+  "pages": {
+    "index": "a93e4fc83d503b39ecdec8b4e2c44c47bd6ef5a26cb6205b103dc1bee7300880",
+    "pages": 38,
+    "renderer": "1.27.2.3",
+    "sources": 4
+  },
+  "rules_verified": 0,
+  "strict_approvals": 0,
+  "competitive": "BLOCKED",
+  "production_import": "BLOCKED",
+  "full_campaign": "NOT_RUN",
+  "distribution": "EXCLUDED",
+  "seat_isolation": "UNRESTRICTED",
+  "environment": "Windows / Python 3.14.0 / Codex CLI 0.166.0",
+  "base_commit": "2a1f0bf1a9a5485fc6279bbfb43c8f1e41975d6f",
+  "tests": 32,
+  "prior_tests": 1228,
+  "total_tests": 1260,
+  "sweep": {
+    "changed": 40,
+    "choices_digest": "38e9011236828ed3354ea22442b24da1907f736da92f4ff109dbbfb2648903a7",
+    "modes": {
+      "HIGH": 414,
+      "LOW": 392
+    },
+    "outcomes": 192,
+    "paths": 806,
+    "reasons": {
+      "UNRESOLVED_COHESION_ROUNDING": 128,
+      "UNRESOLVED_ORIGIN_ROUNDING": 117,
+      "UNRESOLVED_SPLIT_SURRENDER": 84
+    },
+    "rejections_digest": "a95da33711249939fc9379c540e67ea2a614306c64afc9218fd4781ed2ad41fd",
+    "resumed": 329
+  },
+  "rehash_cases": 20,
+  "review": "review-002",
+  "previous_anchor": "26a924124089f0fa32c6d16a19ecb6a43ef590b1298ed921a3ea51713d691980",
+  "regression_repairs": [
+    "escape snapshot isolation",
+    "invalid attrition history"
+  ],
+  "exercise": {
+    "anchor": "4ad5cff2d727bdcebf51f5abc28c0c5ba252115061b96d50110973b3c8a7314a",
+    "pages": {
+      "index": "a93e4fc83d503b39ecdec8b4e2c44c47bd6ef5a26cb6205b103dc1bee7300880",
+      "pages": 38,
+      "renderer": "1.27.2.3",
+      "sources": 4
+    },
+    "reseal": "BLOCKED",
+    "simultaneous": 24,
+    "stale_rejections": 24,
+    "status": "PASS",
+    "successful_retries": 24,
+    "sweep": {
+      "changed": 40,
+      "choices_digest": "38e9011236828ed3354ea22442b24da1907f736da92f4ff109dbbfb2648903a7",
+      "modes": {
+        "HIGH": 414,
+        "LOW": 392
+      },
+      "outcomes": 192,
+      "paths": 806,
+      "reasons": {
+        "UNRESOLVED_COHESION_ROUNDING": 128,
+        "UNRESOLVED_ORIGIN_ROUNDING": 117,
+        "UNRESOLVED_SPLIT_SURRENDER": 84
+      },
+      "rejections_digest": "a95da33711249939fc9379c540e67ea2a614306c64afc9218fd4781ed2ad41fd",
+      "resumed": 329
+    },
+    "wrong_anchor": "BLOCKED"
+  },
+  "interrupted_reviews": [
+    {
+      "id": "P2-O-SECOND",
+      "reason": "Local test slot ended before full parent validation. No partial output counted.",
+      "status": "RECHECKED_IN_INTEGRATION"
+    }
+  ],
+  "guard_hash": "bb9af2f6915c2d1d51e3e04aee3169f13c1383f20f01ac2c12e0046d9e758102",
+  "escape_hash": "766c2657569b5fc3864230ba2904939a5e338bfa776eb3268e6195057cfb5503",
+  "window_hash": "5e47b59aa369fa90e1ad2f0aaf2e9f64d3b17e18c11df0e816a95bddf0a2a697",
+  "closing_hash": "484b8623c3d61b22a43274138cb7e7c1843e745a4d96abbebe66bf3266694a3c",
+  "trace_hash": "2caaee0a1506c793562766a105f23e55c86c5d06cdaaf7e93026bc9b74722ccb",
+  "fixture_hash": "15227f1abfb02b17d959d31391b05741b6d7a7a64f7fb91e2c9ba189bb7a002b",
+  "ruleset_hash": "bafd410e375f3a2ee57c925560c937d513cd2ee126b14adeb2846c3145db32e8"
+}

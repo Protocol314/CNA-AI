@@ -1,0 +1,13 @@
+group,module,refs,cases,tests,status,strict
+inputs,source_w.py,3,LAND-5.2 LAND-8.22 LAND-28.11,test_source test_two_claims,DEV_PARTIAL,BLOCKED
+clock,game_w.py,10,LAND-5.2 LAND-6.14 LAND-8.22 LAND-8.23 LAND-15.81 LAND-17.21 LAND-17.25 LAND-28.11 LAND-28.12 LAND-28.13,test_transfer_clock test_origin_and_owner test_two_claims,DEV_PARTIAL,BLOCKED
+formation,posts_w.py,6,LAND-8.64 LAND-8.68 LAND-28.11 LAND-28.12 LAND-28.21 LAND-28.22,test_multi_origin test_free_placement test_contact_formation test_orphan_and_intake,DEV_PARTIAL,BLOCKED
+donor,posts_w.py,6,LAND-8.17 LAND-8.18 LAND-28.17 LAND-28.21 LAND-28.22 LAND-28.23,test_orphan_survives test_orphan_reassignment test_legacy_return test_return_after_relief test_vacated_post,DEV_PARTIAL,BLOCKED
+entry,posts_w.py,4,LAND-28.12 LAND-28.23 LAND-28.24 LAND-28.25,test_wait_is_off_map test_entry_only test_recapture_both_sides test_two_simultaneous_lots,DEV_PARTIAL,BLOCKED
+balance,posts_w.py,6,LAND-17.25 LAND-28.11 LAND-28.22 LAND-28.23 LAND-28.24 LAND-28.25,test_no_double_credit test_duplicate_receipt test_exit_cost_carried,DEV_PARTIAL,BLOCKED
+escort,convoy_w.py,13,LAND-8.17 LAND-8.18 LAND-8.64 LAND-8.65 LAND-8.66 LAND-8.67 LAND-8.68 LAND-28.13 LAND-28.14 LAND-28.17 LAND-28.21 LAND-28.22 LAND-28.23,test_orphan_escort test_escort_debit test_multiple_guard_links test_shared_cover_departure test_escort_capacity,DEV_PARTIAL,BLOCKED
+relief,convoy_w.py,4,LAND-8.68 LAND-28.17 LAND-28.22 LAND-28.23,test_orphan_relief test_relief_identity test_return_after_relief test_escort_rollback,DEV_PARTIAL,BLOCKED
+intake_check,check_transfer_w.py,4,LAND-28.11 LAND-28.12 LAND-28.22 LAND-28.25,test_orphan_reassignment test_recapture_both_sides test_free_placement,DEV_PARTIAL,BLOCKED
+escort_check,check_convoy_w.py,6,LAND-8.64 LAND-8.68 LAND-28.13 LAND-28.17 LAND-28.22 LAND-28.23,test_recaptured_allowance test_escort_rollback test_escort_capacity test_escort_debit,DEV_PARTIAL,BLOCKED
+authority,game_w.py,4,LAND-5.2 LAND-28.11 LAND-28.13 LAND-28.25,test_observation test_single_writer test_mutable_orders,DEV_PARTIAL,BLOCKED
+journal,audit_w.py,8,LAND-5.2 LAND-8.22 LAND-28.11 LAND-28.13 LAND-28.22 LAND-28.23 LAND-28.24 LAND-28.25,test_forged test_truncation test_replay,DEV_PARTIAL,BLOCKED
