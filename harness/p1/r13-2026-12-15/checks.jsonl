@@ -1,0 +1,14 @@
+{"id":"g-chain","command":"python -I -B -X utf8 harness/p1/r12-2026-12-15/verify.py","expected":0,"exit":0,"seconds":5.205,"tests":0}
+{"id":"g-parent","command":"python -I -B -X utf8 p1-r12/cli.py verify --anchor d0fb7907b74a6abcf42ba4b2c354273850534382a351fe3e1a820254688a025e","expected":0,"exit":0,"seconds":14.008,"tests":0}
+{"id":"g-fixture","command":"python -I -B -X utf8 p1-synthetic/src/cna_core/cli.py verify p1-ad-001 --anchor fbd4bc2e462d264b1e98369575642ae3c25fdc71730013ffba44f6bb548ecd66","expected":0,"exit":0,"seconds":4.881,"tests":0}
+{"id":"g-source","command":"python -I -B -X utf8 p1-source/cli.py verify review-001 --anchor d3d9bee40aaac68e27382145f4a54548966e0293a8e760a24d7f3f1ef52dd822","expected":0,"exit":0,"seconds":8.6,"tests":0}
+{"id":"red","command":"python -I -B -X utf8 -m unittest discover -s p1-r13/tests -p test_review.py","expected":1,"exit":1,"seconds":10.229,"tests":1}
+{"id":"init","command":"python -I -B -X utf8 p1-r13/cli.py test","expected":0,"exit":0,"seconds":3.476,"tests":29}
+{"id":"origPages","command":"python -I -B -X utf8 p1-r13/cli.py pages","expected":0,"exit":0,"seconds":13.279,"tests":0}
+{"id":"origAudit","command":"python -I -B -X utf8 p1-r13/cli.py audit","expected":0,"exit":0,"seconds":2.627,"tests":0}
+{"id":"red2","command":"python -I -B -X utf8 -m unittest discover -s p1-r13/tests -p test_source_replay.py","expected":1,"exit":1,"seconds":1.169,"tests":9}
+{"id":"test","command":"python -I -B -X utf8 p1-r13/cli.py test","expected":0,"exit":0,"seconds":3.276,"tests":32}
+{"id":"pages","command":"python -I -B -X utf8 p1-r13/cli.py pages","expected":0,"exit":0,"seconds":12.813,"tests":0}
+{"id":"audit","command":"python -I -B -X utf8 p1-r13/cli.py audit","expected":0,"exit":0,"seconds":2.377,"tests":0}
+{"id":"seal","command":"python -I -B -X utf8 p1-r13/cli.py seal --anchor 731851d9cbe811ef309fc1098ea23060c1f0b6c9d6c5a6ebef1f09295f9d5f5a","expected":0,"exit":0,"seconds":2.419,"tests":0}
+{"id":"verify","command":"python -I -B -X utf8 p1-r13/cli.py verify --anchor 731851d9cbe811ef309fc1098ea23060c1f0b6c9d6c5a6ebef1f09295f9d5f5a","expected":0,"exit":0,"seconds":2.488,"tests":0}

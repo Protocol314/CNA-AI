@@ -1,0 +1,85 @@
+{
+  "after": "ab7de19dbeaf7e7c8d15f1b685f36de480d34151088e062cf807fbdf20946be9",
+  "anchor": "932b13a912a670ea0edf83184d4204443a3233eb9e876da7eb751ddb0dd28af4",
+  "applied_private": 13,
+  "before": "c0897fd07ea0f5ca1af40c3b2324d13bf8069dc3bef030a7baa99527b7cf0c42",
+  "candidates": 12,
+  "changed": 14,
+  "distribution": "EXCLUDED",
+  "engine_input": false,
+  "game_ready": false,
+  "holds": {
+    "H01": "UNRESOLVED",
+    "H02": "UNRESOLVED",
+    "H03": "UNRESOLVED",
+    "H04": "UNRESOLVED",
+    "H05": "UNRESOLVED",
+    "H06": "UNRESOLVED"
+  },
+  "new_approvals": 0,
+  "operation": "verify",
+  "positions": 19,
+  "preserved": 5,
+  "previous": "50e72fb7067c53d275fe996b8eae8c72097398b2cbd3e687e9ea0f5bc538431f",
+  "priority": {
+    "1": 37,
+    "2": 68,
+    "3": 15
+  },
+  "profile": "R7-PRIVATE-TRANSCRIPTION",
+  "readers": {
+    "A": 34,
+    "L": 51,
+    "R": 35
+  },
+  "references": 152,
+  "reviewed": 120,
+  "rules_applied": 0,
+  "strict": "BLOCKED",
+  "strict_approvals": 0,
+  "verdict": {
+    "CHECK_CELLS": 18,
+    "CONFIRM_TARGET": 9,
+    "HOLD_CONFLICT": 15,
+    "HOLD_DEPENDENCY": 6,
+    "KEEP_INDEX": 1,
+    "NO_INDEPENDENT_EDIT": 1,
+    "PREPARE_EDIT": 15,
+    "PROFILE_LIMIT": 2,
+    "SPECIFY": 53
+  },
+  "id": "P1-R7",
+  "date_kst": "2026-12-14",
+  "integrity": "PASS",
+  "status": "PARTIAL",
+  "counts": {
+    "fresh_source_pages": 116,
+    "page_references": 351,
+    "secondary_reviews": 34,
+    "reconciled": 4,
+    "prior_approval_pages": 15
+  },
+  "archive": {
+    "bytes": 270848,
+    "files": 11,
+    "largest": 65015
+  },
+  "view_sha256": "8fa83fdf555e5c7f1e747987d4ed41ffd3ca6a67624e8d569d17db26e9e01169",
+  "tests": {
+    "passed": 24,
+    "optimized_same": 24,
+    "regression": 338,
+    "unique_total": 362
+  },
+  "independent_review": "P1-QA-009",
+  "workers": [
+    "r7land",
+    "r7air",
+    "r7qa"
+  ],
+  "model_requested": "gpt-6.3-astra",
+  "model_metering": null,
+  "engine_runs": 0,
+  "games": 0,
+  "external_api_calls": 0
+}

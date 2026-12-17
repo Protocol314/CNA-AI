@@ -1,0 +1,8 @@
+{"id":"prev","command":"python -I -B -X utf8 harness/p1/r9-2026-12-15/verify.py","expected":0,"exit":0,"seconds":4.556,"tests":0}
+{"id":"red","command":"python -I -B -X utf8 -m unittest discover -s p1-r10/tests","expected":1,"exit":1,"seconds":6.448,"tests":1}
+{"id":"first","command":"python -I -B -X utf8 p1-r10/cli.py test","expected":0,"exit":1,"seconds":4.82,"tests":12}
+{"id":"test","command":"python -I -B -X utf8 p1-r10/cli.py test","expected":0,"exit":0,"seconds":6.571,"tests":12}
+{"id":"pages","command":"python -I -B -X utf8 p1-r10/cli.py pages","expected":0,"exit":0,"seconds":15.109,"tests":0}
+{"id":"audit","command":"python -I -B -X utf8 p1-r10/cli.py audit","expected":0,"exit":0,"seconds":4.617,"tests":0}
+{"id":"seal","command":"python -I -B -X utf8 p1-r10/cli.py seal --anchor 47acda7a037875918259bad595636d2e4b0fd0952786eebafb6c12c2c19039ee","expected":0,"exit":0,"seconds":3.832,"tests":0}
+{"id":"verify","command":"python -I -B -X utf8 p1-r10/cli.py verify --anchor 47acda7a037875918259bad595636d2e4b0fd0952786eebafb6c12c2c19039ee","expected":0,"exit":0,"seconds":5.856,"tests":0}

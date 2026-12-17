@@ -1,0 +1,42 @@
+{
+  "anchor": "107ded60bbea4d91410f2ffefb233c961333ce2834a5f27151f27adf12e8658e",
+  "candidate_fields": 4,
+  "content": "4d2b4e41f51075bce67c343fd527dbf7320754af0cb3cb5235b843bcdc6ab663",
+  "cross_references": 24,
+  "engine_input": false,
+  "first_review": 15,
+  "new_applied": 0,
+  "new_approvals": 0,
+  "operation": "verify",
+  "outcomes": {
+    "NO_EDIT": 2,
+    "PROFILE_ONLY": 2,
+    "SPLIT": 2,
+    "SUPPORTED": 9
+  },
+  "parent": "47acda7a037875918259bad595636d2e4b0fd0952786eebafb6c12c2c19039ee",
+  "reassessed": 21,
+  "references": 152,
+  "retained_outcomes": {
+    "HOLD": 3,
+    "SPLIT": 10,
+    "SUPPORTED": 8
+  },
+  "reviewed": 36,
+  "revised": 0,
+  "stage": 11,
+  "strict": "BLOCKED",
+  "unapproved": 111,
+  "unreviewed": 0,
+  "tests": 12,
+  "date_kst": "2026-12-15",
+  "status": "PARTIAL",
+  "integrity": "PASS",
+  "pages": {
+    "pages": 77,
+    "sources": 8,
+    "index": "2cfcb536366a369737c366b5f8a5f096081a5fd3c68d8a848ef0ee490dc5f5a3",
+    "renderer": "1.27.2.3"
+  },
+  "strict_approvals": 0
+}

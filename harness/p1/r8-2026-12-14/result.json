@@ -1,0 +1,83 @@
+{
+  "agreed": 12,
+  "anchor": "040901de535f1b2c786c003dbf53861d7f786420761356defbd4d389770391ba",
+  "approved_fields": 12,
+  "approved_links": 9,
+  "distribution": "EXCLUDED",
+  "engine_input": false,
+  "exact": 11,
+  "existing_fields": 14,
+  "existing_links": 13,
+  "game_ready": false,
+  "holds": {
+    "H01": "UNRESOLVED",
+    "H02": "UNRESOLVED",
+    "H03": "UNRESOLVED",
+    "H04": "UNRESOLVED",
+    "H05": "UNRESOLVED",
+    "H06": "UNRESOLVED"
+  },
+  "new_applied": 0,
+  "operation": "verify",
+  "other_deferred": 90,
+  "previous": "932b13a912a670ea0edf83184d4204443a3233eb9e876da7eb751ddb0dd28af4",
+  "profile": "PRIVATE_REVIEW_ONLY",
+  "references": 152,
+  "reheard": 21,
+  "rules_applied": 0,
+  "rulings": {
+    "HOLD": 3,
+    "SPLIT": 10,
+    "SUPPORTED": 8
+  },
+  "strict": "BLOCKED",
+  "strict_approvals": 0,
+  "untouched": 122,
+  "values_hash": "ab7de19dbeaf7e7c8d15f1b685f36de480d34151088e062cf807fbdf20946be9",
+  "id": "P1-R8",
+  "date_kst": "2026-12-14",
+  "integrity": "PASS",
+  "status": "PARTIAL",
+  "reheard_previous": {
+    "HOLD_CONFLICT": 15,
+    "HOLD_DEPENDENCY": 6
+  },
+  "approval_priority": {
+    "1": 5,
+    "2": 4
+  },
+  "remaining_unapproved_of_120": 111,
+  "previously_deferred_unchanged": 90,
+  "other_deferred_by_priority": {
+    "1": 11,
+    "2": 64,
+    "3": 15
+  },
+  "pages": {
+    "renderer": "1.27.2.3",
+    "sources": 10,
+    "pages": 75,
+    "cited_sources": 8,
+    "status": "PASS"
+  },
+  "archive": {
+    "bytes": 117782,
+    "files": 6,
+    "largest": 38342
+  },
+  "tests": {
+    "passed": 30,
+    "optimized_same": 30,
+    "regression": 362,
+    "unique_total": 392
+  },
+  "independent_review": "P1-QA-010",
+  "workers": [
+    "r8first",
+    "r8second",
+    "r8qa"
+  ],
+  "baseline": "2a1f0bf1a9a5485fc6279bbfb43c8f1e41975d6f",
+  "review_content": "ad3b4e86fd740d532f33dece2f3f94ec607ae4a366ae562b173d5b06cc319d32",
+  "batch": "c192832c8477b4e2ab54ff959aa2ecd762d73f1b7d4eb17df9e5a5aa0eabae3c"
+}

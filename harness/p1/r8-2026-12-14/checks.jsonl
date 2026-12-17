@@ -1,0 +1,23 @@
+{"id":"parent","command":"python -I -B -X utf8 harness/p1/r7-2026-12-14/verify.py","exit":0,"expected":0,"seconds":1.6363254,"ran":0}
+{"id":"red","command":"python -I -B -X utf8 -m unittest discover -s p1-r8/tests; exit $LASTEXITCODE","exit":1,"expected":1,"seconds":4.9022141,"ran":1}
+{"id":"reg-p1-synthetic","command":"python -I -B -X utf8 p1-synthetic/src/cna_core/cli.py test","exit":0,"expected":0,"seconds":7.412346,"ran":45}
+{"id":"reg-p1-source","command":"python -I -B -X utf8 p1-source/cli.py test","exit":0,"expected":0,"seconds":9.2354173,"ran":48}
+{"id":"reg-p1-r2","command":"python -I -B -X utf8 p1-r2/cli.py test","exit":0,"expected":0,"seconds":5.1949309,"ran":52}
+{"id":"reg-p1-r3","command":"python -I -B -X utf8 p1-r3/cli.py test","exit":0,"expected":0,"seconds":11.476398,"ran":45}
+{"id":"reg-p1-r4","command":"python -I -B -X utf8 p1-r4/cli.py test","exit":0,"expected":0,"seconds":6.9250226,"ran":40}
+{"id":"reg-p1-r5","command":"python -I -B -X utf8 p1-r5/cli.py test","exit":0,"expected":0,"seconds":10.212888,"ran":46}
+{"id":"reg-p1-r6","command":"python -I -B -X utf8 p1-r6/cli.py test","exit":0,"expected":0,"seconds":13.0650855,"ran":48}
+{"id":"reg-p1-r7","command":"python -I -B -X utf8 p1-r7/cli.py test","exit":0,"expected":0,"seconds":19.3166664,"ran":24}
+{"id":"reg-ap","command":"python -I -B -X utf8 harness/p1/applicability-2026-12-14/verify.py","exit":0,"expected":0,"seconds":4.5676251,"ran":14}
+{"id":"r8-test","command":"python -I -B -X utf8 p1-r8/cli.py test; exit $LASTEXITCODE","exit":0,"expected":0,"seconds":17.0038851,"ran":27}
+{"id":"pdf-pages","command":"python -I -B -X utf8 harness/p1/r8-2026-12-14/check_pages.py; exit $LASTEXITCODE","exit":0,"expected":0,"seconds":12.6610682,"ran":0}
+{"id":"pdf-pages-final","command":"python -I -B -X utf8 harness/p1/r8-2026-12-14/check_pages.py; exit $LASTEXITCODE","exit":0,"expected":0,"seconds":11.4031832,"ran":0}
+{"id":"test","command":"python -I -B -X utf8 p1-r8/cli.py test; exit $LASTEXITCODE","exit":0,"expected":0,"seconds":18.6242679,"ran":30}
+{"id":"optimized","command":"python -I -O -B -X utf8 p1-r8/cli.py test; exit $LASTEXITCODE","exit":0,"expected":0,"seconds":22.1970354,"ran":30}
+{"id":"audit","command":"python -I -B -X utf8 p1-r8/cli.py audit; exit $LASTEXITCODE","exit":0,"expected":0,"seconds":12.5816551,"ran":0}
+{"id":"no-apply","command":"python -I -B -X utf8 p1-r8/cli.py apply; exit $LASTEXITCODE","exit":2,"expected":2,"seconds":1.9103102,"ran":0}
+{"id":"pdf-pages-pinned","command":"python -I -B -X utf8 harness/p1/r8-2026-12-14/check_pages.py; exit $LASTEXITCODE","exit":0,"expected":0,"seconds":8.9541747,"ran":0}
+{"id":"stale","command":"python -I -B -X utf8 p1-r8/cli.py verify --anchor 932b13a912a670ea0edf83184d4204443a3233eb9e876da7eb751ddb0dd28af4; exit $LASTEXITCODE","exit":5,"expected":5,"seconds":14.6650112,"ran":0}
+{"id":"seal","command":"python -I -B -X utf8 p1-r8/cli.py seal --anchor 040901de535f1b2c786c003dbf53861d7f786420761356defbd4d389770391ba; exit $LASTEXITCODE","exit":0,"expected":0,"seconds":14.0725967,"ran":0}
+{"id":"verify","command":"python -I -B -X utf8 p1-r8/cli.py verify --anchor 040901de535f1b2c786c003dbf53861d7f786420761356defbd4d389770391ba; exit $LASTEXITCODE","exit":0,"expected":0,"seconds":19.8624796,"ran":0}
+{"id":"repeat","command":"python -I -B -X utf8 p1-r8/cli.py seal --anchor 040901de535f1b2c786c003dbf53861d7f786420761356defbd4d389770391ba; exit $LASTEXITCODE","exit":5,"expected":5,"seconds":11.8803185,"ran":0}

@@ -1,0 +1,7 @@
+id,domain,strict,decisions,accepted_scope,release_gap,negative_or_boundary_test,criteria_hash
+H01,지도,UNRESOLVED,D02 D03,접합부 240행과 내부 무방향 정정 키 1개,취약 경계의 외곽선과 양방향 지형 및 통행·배치 근거,test_seam_cannot_grant_access test_undirected,48fd1c1f0f2951be7d6a82e344fe7855bcd968d43f66ffbef02d6676582a2ab4
+H02,개체와 사건,UNRESOLVED,D05 D06 D08 D12,시작 키 397개와 복귀 21건의 선행 관계,실물 대응 4건과 대상 미지정 14건 및 본부 복귀와 집단 지시·제외의 실제 효력,test_controls_for_actual_withdrawal,1ae7f9d66237bcb544a1eb509589d49ba6100b64f09de4ffea19eefbead88795
+H03,소속과 배속,UNRESOLVED,D07,표식 전환 전후 6시점과 예외 2건의 미적용,전환기 한도와 해체 뒤 소속의 종료 및 잔존 관계,test_no_inferred_end test_transition_window,1b8385306087752627fca5eafca3424a04650073440c6b5bea80043e10d637b3
+H04,종료 판정 자료,UNRESOLVED,D16 D17 D18,중복 스캔 20쌍 식별 및 정수 예시와 결측 구분,승리표의 독립 판독 또는 판독 승인과 셀 이중 검토 및 점수 경계 검증,test_same_scan_counts_once test_missing_score_is_not_zero,4416a3e2e7bc4c915d4f2674adc500ff33b60fe913a313c75149b55bada9506e
+H05,판본과 정정,UNRESOLVED,D01 D03 D10 D11 D13 D19,참조 152건 분류와 비공개 전사 22건 26곳,필수 셀·각주·양식 전수 근거와 판본별 적용성 및 정식 승인,test_ruling_populations test_no_candidate_promotion test_review_cannot_satisfy_dependency,24eebd2772efc795ff1856f8fe01ceb11975c3d22eb05ef522033a26b0ab32a2
+H06,판정 자격,UNRESOLVED,D20,한정 사례와 일반화의 분리,현재 배속의 유무·미확인과 예외·감편을 교차한 사례의 독립 승인,test_unverified_exception,59e4d884c2708d12dc0a5dd335f46bade48117f21ebc10bbace1e8cc8e9ca5fa

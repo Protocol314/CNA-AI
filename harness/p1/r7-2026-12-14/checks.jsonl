@@ -1,0 +1,19 @@
+{"id":"red","command":"python -I -B -X utf8 -m unittest discover -s p1-r7/tests","expected":1,"exit":1,"seconds":1.3856071,"detail":"ModuleNotFoundError: source7","ran":1}
+{"id":"red-isolated","command":"python -I -B -X utf8 -m unittest discover -s p1-r7/tests","expected":1,"exit":1,"seconds":1.3958325999999999,"detail":"ModuleNotFoundError: source7","ran":1}
+{"id":"first","command":"python -I -B -X utf8 p1-r7/cli.py test","expected":0,"exit":1,"seconds":4.458802,"detail":"AttributeError: module 'package6' has no attribute 'R4_DIGEST'","ran":0,"followup":"second"}
+{"id":"second","command":"python -I -B -X utf8 p1-r7/cli.py test","expected":0,"exit":0,"seconds":9.237289,"detail":"Ran 24 tests in 6.773s / OK","ran":24}
+{"id":"reg-p1-synthetic","command":"python -I -B -X utf8 p1-synthetic/src/cna_core/cli.py test","expected":0,"exit":0,"seconds":3.2938062,"detail":"Ran 45 tests in 1.849s / OK","ran":45}
+{"id":"reg-p1-source","command":"python -I -B -X utf8 p1-source/cli.py test","expected":0,"exit":0,"seconds":4.8307988,"detail":"Ran 48 tests in 3.571s / OK","ran":48}
+{"id":"reg-p1-r2","command":"python -I -B -X utf8 p1-r2/cli.py test","expected":0,"exit":0,"seconds":2.3169328,"detail":"Ran 52 tests in 1.049s / OK","ran":52}
+{"id":"reg-p1-r3","command":"python -I -B -X utf8 p1-r3/cli.py test","expected":0,"exit":0,"seconds":2.5110845,"detail":"Ran 45 tests in 1.171s / OK","ran":45}
+{"id":"reg-p1-r4","command":"python -I -B -X utf8 p1-r4/cli.py test","expected":0,"exit":0,"seconds":3.0990749,"detail":"Ran 40 tests in 1.445s / OK","ran":40}
+{"id":"reg-p1-r5","command":"python -I -B -X utf8 p1-r5/cli.py test","expected":0,"exit":0,"seconds":3.3821536,"detail":"Ran 46 tests in 1.996s / OK","ran":46}
+{"id":"reg-p1-r6","command":"python -I -B -X utf8 p1-r6/cli.py test","expected":0,"exit":0,"seconds":6.9153152,"detail":"Ran 48 tests in 5.214s / OK","ran":48}
+{"id":"optimized","command":"python -I -O -B -X utf8 p1-r7/cli.py test","expected":0,"exit":0,"seconds":9.2983605,"detail":"Ran 24 tests in 5.886s / OK","ran":24}
+{"id":"audit","command":"python -I -B -X utf8 p1-r7/cli.py audit","expected":0,"exit":0,"seconds":5.2142405,"detail":"932b13a912a670ea0edf83184d4204443a3233eb9e876da7eb751ddb0dd28af4"}
+{"id":"apply","command":"python -I -B -X utf8 p1-r7/cli.py apply --anchor 932b13a912a670ea0edf83184d4204443a3233eb9e876da7eb751ddb0dd28af4","expected":0,"exit":0,"seconds":5.4759961,"detail":"932b13a912a670ea0edf83184d4204443a3233eb9e876da7eb751ddb0dd28af4"}
+{"id":"verify","command":"python -I -B -X utf8 p1-r7/cli.py verify --anchor 932b13a912a670ea0edf83184d4204443a3233eb9e876da7eb751ddb0dd28af4","expected":0,"exit":0,"seconds":5.4652113,"detail":"932b13a912a670ea0edf83184d4204443a3233eb9e876da7eb751ddb0dd28af4"}
+{"id":"stale-parent","command":"python -I -B -X utf8 p1-r7/cli.py verify --anchor 50e72fb7067c53d275fe996b8eae8c72097398b2cbd3e687e9ea0f5bc538431f","expected":5,"exit":1,"seconds":5.1592719,"detail":"EVIDENCE_OR_ARCHIVE","followup":"stale-parent-explicit"}
+{"id":"stale-parent-explicit","command":"python -I -B -X utf8 p1-r7/cli.py verify --anchor 50e72fb7067c53d275fe996b8eae8c72097398b2cbd3e687e9ea0f5bc538431f; exit $LASTEXITCODE","expected":5,"exit":5,"seconds":4.8275631,"detail":"EVIDENCE_OR_ARCHIVE"}
+{"id":"parent-recheck","command":"python -I -B -X utf8 harness/p1/r6-2026-12-14/verify.py; exit $LASTEXITCODE","expected":0,"exit":0,"seconds":1.1348404,"detail":"PASS R5+R6, 20 reprints, CW 2+2, 20 rows, 152 rulings, 14 private positions, 48 tests"}
+{"id":"reg-ap","command":"python -I -B -X utf8 harness/p1/applicability-2026-12-14/verify.py","expected":0,"exit":0,"seconds":1.4448306,"detail":"Ran 14 tests in 0.214s / OK","ran":14}

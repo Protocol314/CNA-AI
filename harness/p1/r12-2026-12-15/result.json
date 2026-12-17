@@ -1,0 +1,60 @@
+{
+  "ambiguous_mentions": 14,
+  "anchor": "d0fb7907b74a6abcf42ba4b2c354273850534382a351fe3e1a820254688a025e",
+  "approved_passages": 0,
+  "content": "99e5d50138ca000bf9a12d76f269711b68eee21eac4fc26bfceaaf8ae6f469e4",
+  "engine_input": false,
+  "entry_sides": {
+    "AX": 578,
+    "CW": 433
+  },
+  "events": 525,
+  "generated_events": 0,
+  "indexed_entries": 1011,
+  "internal_edges": 1,
+  "kinds": {
+    "arrive": 367,
+    "attach": 15,
+    "initial": 82,
+    "replace": 2,
+    "return": 21,
+    "withdraw": 38
+  },
+  "latest_border_reviews": 20,
+  "mentions": 576,
+  "new_applied": 0,
+  "new_approvals": 0,
+  "oa_roles": {
+    "ALIAS": 16,
+    "NO_SUBJECT": 6,
+    "PRIMARY": 1011
+  },
+  "oa_rows": 1033,
+  "operation": "verify",
+  "parent": "107ded60bbea4d91410f2ffefb233c961333ce2834a5f27151f27adf12e8658e",
+  "positions": 1014,
+  "possible_faces": 4,
+  "prior_events_replaced": 1,
+  "proposal_fields": 44,
+  "rebounds": 2,
+  "references": 152,
+  "schedule_rows": 315,
+  "seam_rows": 240,
+  "stage": 12,
+  "strict": "BLOCKED",
+  "subjects": 1105,
+  "unapproved": 111,
+  "unreviewed": 0,
+  "without_row": 6,
+  "tests": 19,
+  "date_kst": "2026-12-15",
+  "status": "PARTIAL",
+  "integrity": "PASS",
+  "pages": {
+    "pages": 159,
+    "sources": 9,
+    "index": "e7c265eb2c6e124672583f1b2523cae121b533ba39b7474097ec222dd1b5b348",
+    "renderer": "1.27.2.3"
+  },
+  "strict_approvals": 0
+}

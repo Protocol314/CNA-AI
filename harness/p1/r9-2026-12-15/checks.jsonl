@@ -1,0 +1,22 @@
+{"id":"parent","command":"python -I -B -X utf8 harness/p1/r8-2026-12-14/verify.py","exit":0,"expected":0,"seconds":1.3190348,"ran":0}
+{"id":"red","command":"python -I -B -X utf8 -m unittest discover -s p1-r9/tests; exit $LASTEXITCODE","exit":1,"expected":1,"seconds":3.103961,"ran":1}
+{"id":"reg-p1-synthetic","command":"python -I -B -X utf8 p1-synthetic/src/cna_core/cli.py test; exit $LASTEXITCODE","exit":0,"expected":0,"seconds":15.1615077,"ran":45}
+{"id":"reg-p1-source","command":"python -I -B -X utf8 p1-source/cli.py test; exit $LASTEXITCODE","exit":0,"expected":0,"seconds":21.5794165,"ran":48}
+{"id":"reg-p1-r2","command":"python -I -B -X utf8 p1-r2/cli.py test; exit $LASTEXITCODE","exit":0,"expected":0,"seconds":10.3543168,"ran":52}
+{"id":"reg-p1-r3","command":"python -I -B -X utf8 p1-r3/cli.py test; exit $LASTEXITCODE","exit":0,"expected":0,"seconds":6.3474453,"ran":45}
+{"id":"reg-p1-r4","command":"python -I -B -X utf8 p1-r4/cli.py test; exit $LASTEXITCODE","exit":0,"expected":0,"seconds":4.541854,"ran":40}
+{"id":"reg-p1-r5","command":"python -I -B -X utf8 p1-r5/cli.py test; exit $LASTEXITCODE","exit":0,"expected":0,"seconds":5.9124859,"ran":46}
+{"id":"reg-p1-r6","command":"python -I -B -X utf8 p1-r6/cli.py test; exit $LASTEXITCODE","exit":0,"expected":0,"seconds":19.3515457,"ran":48}
+{"id":"reg-p1-r7","command":"python -I -B -X utf8 p1-r7/cli.py test; exit $LASTEXITCODE","exit":0,"expected":0,"seconds":11.0753979,"ran":24}
+{"id":"reg-p1-r8","command":"python -I -B -X utf8 p1-r8/cli.py test; exit $LASTEXITCODE","exit":0,"expected":0,"seconds":8.1053257,"ran":30}
+{"id":"reg-ap","command":"python -I -B -X utf8 harness/p1/applicability-2026-12-14/verify.py; exit $LASTEXITCODE","exit":0,"expected":0,"seconds":1.8599806,"ran":14}
+{"id":"first","command":"python -I -B -X utf8 p1-r9/cli.py test; exit $LASTEXITCODE","exit":1,"expected":0,"seconds":21.5405468,"ran":31}
+{"id":"pages","command":"python -I -B -X utf8 harness/p1/r9-2026-12-15/check_pages.py; exit $LASTEXITCODE","exit":0,"expected":0,"seconds":5.5266947,"ran":0}
+{"id":"fixed","command":"python -I -B -X utf8 p1-r9/cli.py test; exit $LASTEXITCODE","exit":0,"expected":0,"seconds":15.0663244,"ran":32}
+{"id":"test","command":"python -I -B -X utf8 p1-r9/cli.py test; exit $LASTEXITCODE","exit":0,"expected":0,"seconds":23.4117561,"ran":34}
+{"id":"optimized","command":"python -I -O -B -X utf8 p1-r9/cli.py test; exit $LASTEXITCODE","exit":0,"expected":0,"seconds":23.6281536,"ran":34}
+{"id":"audit","command":"python -I -B -X utf8 p1-r9/cli.py audit; exit $LASTEXITCODE","exit":0,"expected":0,"seconds":13.9036781,"ran":0}
+{"id":"stale","command":"python -I -B -X utf8 p1-r9/cli.py verify --anchor 040901de535f1b2c786c003dbf53861d7f786420761356defbd4d389770391ba; exit $LASTEXITCODE","exit":5,"expected":5,"seconds":16.7496055,"ran":0}
+{"id":"apply","command":"python -I -B -X utf8 p1-r9/cli.py apply --anchor 2f04cf3ab8bf49bd18a8af4c3a4effc854ebcb87c64ab7c77f17ab52146406aa; exit $LASTEXITCODE","exit":0,"expected":0,"seconds":11.3715666,"ran":0}
+{"id":"verify","command":"python -I -B -X utf8 p1-r9/cli.py verify --anchor 2f04cf3ab8bf49bd18a8af4c3a4effc854ebcb87c64ab7c77f17ab52146406aa; exit $LASTEXITCODE","exit":0,"expected":0,"seconds":14.1474305,"ran":0}
+{"id":"repeat","command":"python -I -B -X utf8 p1-r9/cli.py apply --anchor 2f04cf3ab8bf49bd18a8af4c3a4effc854ebcb87c64ab7c77f17ab52146406aa; exit $LASTEXITCODE","exit":5,"expected":5,"seconds":13.9629478,"ran":0}

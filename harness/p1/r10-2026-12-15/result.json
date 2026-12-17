@@ -1,0 +1,32 @@
+{
+  "anchor": "47acda7a037875918259bad595636d2e4b0fd0952786eebafb6c12c2c19039ee",
+  "candidate_fields": 39,
+  "candidate_links": 25,
+  "content": "af4485a2afea4ae9d16eb98239cab08f2b83ee61449ad909e1d4e1edca0bb3da",
+  "engine_input": false,
+  "new_applied": 0,
+  "new_approvals": 0,
+  "operation": "verify",
+  "outcomes": {
+    "SPLIT": 23,
+    "SUPPORTED": 41
+  },
+  "parent": "2f04cf3ab8bf49bd18a8af4c3a4effc854ebcb87c64ab7c77f17ab52146406aa",
+  "references": 152,
+  "reviewed": 64,
+  "stage": 10,
+  "strict": "BLOCKED",
+  "unapproved": 111,
+  "unreviewed": 15,
+  "tests": 12,
+  "date_kst": "2026-12-15",
+  "status": "PARTIAL",
+  "integrity": "PASS",
+  "pages": {
+    "pages": 73,
+    "sources": 8,
+    "index": "3655ee779e7017891d607cad5cd8eb9748271735ea1ab92bb58f939239d6ce12",
+    "renderer": "1.27.2.3"
+  },
+  "strict_approvals": 0
+}

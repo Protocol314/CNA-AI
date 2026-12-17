@@ -1,0 +1,88 @@
+{
+  "added_fields": 12,
+  "added_links": 9,
+  "anchor": "2f04cf3ab8bf49bd18a8af4c3a4effc854ebcb87c64ab7c77f17ab52146406aa",
+  "applied_fields": 26,
+  "applied_links": 22,
+  "delta": "c0cbc077fbf952913bbef97d8d250ce258b2f34c3b86cdb884ba752c717683d0",
+  "distribution": "EXCLUDED",
+  "engine_input": false,
+  "game_ready": false,
+  "holds": {
+    "H01": "UNRESOLVED",
+    "H02": "UNRESOLVED",
+    "H03": "UNRESOLVED",
+    "H04": "UNRESOLVED",
+    "H05": "UNRESOLVED",
+    "H06": "UNRESOLVED"
+  },
+  "new_approvals": 0,
+  "operation": "verify",
+  "outcomes": {
+    "SPLIT": 4,
+    "SUPPORTED": 7
+  },
+  "outside_review": {
+    "2": 64,
+    "3": 15
+  },
+  "positions": 31,
+  "post": "703842ac5c7056e3c6a5b9dbe1a7882b10fafeb9e56d28faf4bf2dec86b6d0cf",
+  "pre": "1bcb06fd7e67327a05655a2074f7058f82726031b926ff492f62173256562d47",
+  "preserved": 5,
+  "previous": "040901de535f1b2c786c003dbf53861d7f786420761356defbd4d389770391ba",
+  "profile": "PRIVATE_TRANSCRIPTION",
+  "references": 152,
+  "reviewed": 11,
+  "rules_applied": 0,
+  "still_unapproved": 111,
+  "strict": "BLOCKED",
+  "strict_approvals": 0,
+  "id": "P1-R9",
+  "content": "deeebb7600418ea2abbe81173a8bc4cd60170fd1b2a8c8024a5cce1d7ec07271",
+  "date_kst": "2026-12-15",
+  "integrity": "PASS",
+  "status": "PARTIAL",
+  "pages": {
+    "renderer": "1.27.2.3",
+    "sources": 10,
+    "pages": 46,
+    "cited_sources": 8,
+    "status": "PASS"
+  },
+  "archive": {
+    "bytes": 116706,
+    "files": 10,
+    "largest": 45634
+  },
+  "tests": {
+    "passed": 34,
+    "optimized_same": 34,
+    "regression": 392,
+    "unique_total": 426
+  },
+  "r7_applied": {
+    "links": 13,
+    "fields": 14
+  },
+  "r7_unapproved_cohort": {
+    "total": 120,
+    "applied": 9,
+    "reviewed_unapproved": 32,
+    "pending_review": 79
+  },
+  "first_priority": {
+    "total": 37,
+    "applied": 5,
+    "supported": 15,
+    "split": 14,
+    "hold": 3
+  },
+  "independent_review": "P1-QA-011",
+  "workers": [
+    "r9land",
+    "r9supplement",
+    "r9qa"
+  ],
+  "baseline": "2a1f0bf1a9a5485fc6279bbfb43c8f1e41975d6f"
+}

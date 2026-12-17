@@ -1,0 +1,13 @@
+id,area,fixture_scope,full_strict,evidence,gap
+V01,출처,PARTIAL,BLOCKED,test_full_inventory test_all_six test_anchor,필수 지도·편제·표 셀과 정정 전수 검증
+V02,시퀀스,NOT_RUN,NOT_RUN,,통합 진행 순서 및 모든 반응 창
+V03,수치 경계,PASS_SYNTHETIC,BLOCKED,gate-reg-synthetic test_missing_score_is_not_zero,원본 단위와 규칙별 반올림·최솟값·최댓값
+V04,상태 불변식,PASS_SAMPLE,BLOCKED,gate-reg-source test_cross_relation_cycle_and_open_withdrawal,전체 개체와 자원 보존 및 집단 지시 집행
+V05,초기와 종료,PARTIAL,BLOCKED,test_transition_window test_same_scan_counts_once,전체 초기 상태와 정상·조기 종결 및 종료 후 거부
+V06,명령 권한,PASS_SYNTHETIC,BLOCKED,gate-reg-synthetic,실제 좌석과 단계별 권한·대상 검증
+V07,난수,PASS_SYNTHETIC,BLOCKED,gate-reg-synthetic g-fixture,원본 분포와 다중 스트림 및 롤백 검증
+V08,다중 좌석,NOT_RUN,NOT_RUN,,좌석별 역할·권한·시간 초과 시험
+V09,정보 격리,NOT_RUN,BLOCKED,,비공개 파일과 시드 및 상대 상태 접근 차단
+V10,독립 재생,PASS_SAMPLE,BLOCKED,g-fixture test_source_prefixes test_both_streams test_checkpoint_mismatch,실제 경기 전체의 명령과 시드 재생
+V11,장기 안정성,NOT_RUN,NOT_RUN,,다중 실행과 장기 복구·저장소 장애 검증
+V12,기록 심사,NOT_RUN,NOT_RUN,,실제 경쟁 기록과 규약별 인정 시험
