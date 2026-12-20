@@ -43,9 +43,6 @@ _damage = _legacy("p2-e/damage.py",
                   "9b403c4c99faff58fe606875fa1a9d4b5457c9080ebda3b4178b10e7c1f19bfb",
                   board=_board, points=_points, costs=_costs, terrain=_terrain,
                   clash=SimpleNamespace(**encounter.clash))
-_org = _legacy("p2-j/org_j.py",
-               "04438824381eb2ce2baa3c63775f356e0d6e65ac02e5f535d990118456d8c85d",
-               board=_board)
 
 
 def _line(u, stat):
@@ -116,6 +113,16 @@ def _fight(s, actors, roll, commands):
     require(s["phase"] == "DONE", "UNRESOLVED_BC_PHASE")
 
 
+def remaining(maximum, before, due):
+    """§9.26. The BC link accepts only unattached, full-size battalions."""
+    require(integer(maximum,1) and integer(before,1) and before <= maximum <= 2*before
+            and integer(due) and due <= before,"BC_CONSERVATION")
+    after = before-due
+    require(after > 0,"UNRESOLVED_BC_ELIMINATED")
+    require(after >= (maximum+1)//2,"UNRESOLVED_BC_SIZE")
+    return after
+
+
 def _project(s, actors):
     result, diff, table = s["result"], s["differential"], s["tables"]["close"]
     require(not result["retreat"], "UNRESOLVED_BC_RETREAT")
@@ -133,17 +140,11 @@ def _project(s, actors):
     ledger = dict(units={r: dict(side=r) for r in roles}, result=result,
                   differential=diff, capture_dice={}, steps=0,
                   assignments=[[r, "target", "CLOSE", committed[r]] for r in roles])
-    counters = tuple(_org.Counter(r, s["units"][k]["side"], r, s["units"][k]["maximum"],
-                                  committed[r]) for r,k in roles.items())
     due = {r: _damage.owed(ledger, r, table)[0] for r in roles}
-    survivors = _org.losses(_org.setup(counters), tuple((r,n) for r,n in due.items() if n))
     losses, penalties = {}, {}
     for role, key in roles.items():
-        left = survivors.unit(role).toe
-        require(left > 0, "UNRESOLVED_BC_ELIMINATED")
-        require(not _org.shell(survivors, role), "UNRESOLVED_BC_SIZE")
-        require(left + due[role] == committed[role], "BC_CONSERVATION")
-        losses[key] = due[role]
+        left = remaining(s["units"][key]["maximum"],committed[role],due[role])
+        losses[key] = committed[role]-left
         penalties[key] = encounter.clash["dp"](due[role], committed[role], table)
     return losses, penalties
 

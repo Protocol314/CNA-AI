@@ -1,0 +1,296 @@
+{
+  "added_tests": [
+    "tests_land.test_battle_link.IndependentCounter.test_cutoff_across_even_and_odd_strengths",
+    "tests_land.test_battle_link.IndependentCounter.test_no_organizational_module_for_unattached_battalions",
+    "tests_land.test_coverage.Evidence.test_disagreement_is_never_counted_as_replayed",
+    "tests_land.test_coverage.Evidence.test_external_anchor_and_every_row_required",
+    "tests_land.test_coverage.Evidence.test_no_implicit_group_or_promotion",
+    "tests_land.test_coverage.Evidence.test_stress_uses_real_authority_and_independent_reader",
+    "tests_land.test_coverage.Population.test_long_trials_use_the_continuous_domain",
+    "tests_land.test_registry.Differences.test_exact",
+    "tests_land.test_registry.Differences.test_no_fuzzy_corrections",
+    "tests_land.test_registry.Differences.test_second_review_preserves_original_evidence",
+    "tests_land.test_registry.Differences.test_two_historical_spellings_are_retained",
+    "tests_land.test_registry.Joins.test_count_only_report_b",
+    "tests_land.test_registry.Joins.test_exact_report",
+    "tests_land.test_registry.Joins.test_graph_relation_both_ways",
+    "tests_land.test_registry.Joins.test_group_evidence_keeps_unassigned_tests_separate",
+    "tests_land.test_registry.Joins.test_legacy_hash_keeps_utf8",
+    "tests_land.test_registry.Joins.test_missing_reference_or_forged_locator",
+    "tests_land.test_registry.Joins.test_module_outside_root_or_wrong_hash",
+    "tests_land.test_registry.Joins.test_old_review_delta_is_not_a_live_exception",
+    "tests_land.test_registry.Joins.test_public_checksums_and_test_sources_without_private_inputs",
+    "tests_land.test_registry.Joins.test_public_receipt_needs_matching_method_and_pass",
+    "tests_land.test_registry.Joins.test_wrong_count_or_schema_or_scope",
+    "tests_land.test_regression.Legacy.test_legacy_inventory_includes_middle_steps",
+    "tests_land.test_regression.Legacy.test_require_exact_methods_and_success",
+    "tests_land.test_replay_audit.ReplayAudit.test_bad_container_types_have_a_consistent_error",
+    "tests_land.test_replay_audit.ReplayAudit.test_before_is_previous_event_hash_and_final_is_last_state_hash",
+    "tests_land.test_replay_audit.ReplayAudit.test_command_byte_limit_and_canonical_types",
+    "tests_land.test_replay_audit.ReplayAudit.test_draw_index_raw_faces_and_acceptance_types",
+    "tests_land.test_replay_audit.ReplayAudit.test_empty_and_all_registered_domains",
+    "tests_land.test_replay_audit.ReplayAudit.test_event_identity_and_payload_after_resealing",
+    "tests_land.test_replay_audit.ReplayAudit.test_every_supported_die_size_and_resealed_wrong_seed",
+    "tests_land.test_replay_audit.ReplayAudit.test_external_manifest_and_chain_are_separate",
+    "tests_land.test_replay_audit.ReplayAudit.test_no_dangling_rejections_or_mid_roll_face_switch",
+    "tests_land.test_replay_audit.ReplayAudit.test_rejected_samples_contribute_to_cursor",
+    "tests_land.test_replay_audit.ReplayAudit.test_resealed_unknown_profile_and_invalid_source",
+    "tests_land.test_replay_audit.ReplayAudit.test_schema_keys_are_closed_at_every_level",
+    "tests_land.test_replay_duel.DuelReplay.test_all_outcomes_of_the_small_chart",
+    "tests_land.test_replay_duel.DuelReplay.test_exact_half_and_repeated_loss_against_original_maximum",
+    "tests_land.test_replay_duel.DuelReplay.test_finite_table_cannot_consume_dice_outside_its_range",
+    "tests_land.test_replay_duel.DuelReplay.test_inconsistent_table_never_authorizes_posting",
+    "tests_land.test_replay_duel.DuelReplay.test_malformed_evidence",
+    "tests_land.test_replay_duel.DuelReplay.test_ordered_dice_are_independent_of_engagement_sums",
+    "tests_land.test_replay_duel.DuelReplay.test_report_uses_roles_and_toe",
+    "tests_land.test_replay_duel.DuelReplay.test_scaling_shift_and_reverse_charge",
+    "tests_land.test_replay_duel.DuelReplay.test_unresolved_has_no_partial_posting",
+    "tests_land.test_replay_return.ReturnAudit.test_every_resealed_intermediate_divergence",
+    "tests_land.test_replay_return.ReturnAudit.test_invalid_actions_and_snapshot",
+    "tests_land.test_replay_return.ReturnAudit.test_mobile_and_held",
+    "tests_land.test_replay_return.ReturnAudit.test_moving_lot_can_close_without_a_roll",
+    "tests_land.test_replay_return.ReturnAudit.test_unsupported_weather_leg_or_missing_chart",
+    "tests_land.test_replay_stage.Rebuild.test_both_early_boundaries_and_interruptions",
+    "tests_land.test_replay_stage.Rebuild.test_broken_opening_is_not_a_valid_prefix",
+    "tests_land.test_replay_stage.Rebuild.test_direction_and_independent_score_thresholds",
+    "tests_land.test_replay_stage.Rebuild.test_every_prefix_and_heat",
+    "tests_land.test_replay_stage.Rebuild.test_quiet_stage_and_short_modes",
+    "tests_land.test_replay_stage.Rebuild.test_rehashed_changes_to_valid_shaped_events",
+    "tests_land.test_replay_stage.Rebuild.test_unsupported_domain_or_motor_rejected",
+    "tests_land.test_replay_stage.ReplaySchema.test_march_requires_arrays_even_after_resealing",
+    "tests_land.test_replay_stage.ReplaySchema.test_short_ordinal_and_mode_are_independent_of_digest",
+    "tests_land.test_replay_stage.Unsupported.test_blank_goals_and_fabricated_production_are_not_valid",
+    "tests_land.test_trace.Trace.test_bound_test_must_call_declared_module",
+    "tests_land.test_trace.Trace.test_pinned_evidence_and_scope",
+    "tests_land.test_trace.Trace.test_ranges_only_match_printed_labels_at_the_stated_depth"
+  ],
+  "files": {
+    "harness/land_coverage.py": "2eba82bf073a306e958d47713b4b836ba556451f45002f99f2a032713d9b1e3e",
+    "harness/land_local_check.py": "b1a6ba5041d920d9c272f43339a23bb93a99bd5058a30f4c2e04c7d6726b51e8",
+    "harness/land_registry.py": "784661ab3c735f864acbba60434b5d7be6c95129483fdd74d7d8206ed769af03",
+    "harness/land_regression.py": "675601ce452c4421438762d6622da6e47f28051e5b0b36c9dc8fbf18a22ac5fd",
+    "harness/land_trace.py": "ab7ba4266c4f3b4d4d1e8f5d87a856d1aa8449fe4ce6bc536274d1026e4097ae",
+    "land/VERIFICATION.md": "66ff983afcf70dcf5035b7ccf7570028e22dede89da64ce910367adae9212062",
+    "land/battle_link.py": "3dfe782069c46abeafe2f256ab0eda58a51b8f7bfc65c8d6d9a647f4e1a1b74b",
+    "land/replay_audit.py": "20469b5f174f14552523043b082d86e62410ae85de30919e410c2caabca8cca2",
+    "land/replay_duel.py": "12f1e266be8e6744910daf7c2a42cbd43956a8130ce607137d891be9cc33e6bf",
+    "land/replay_opening.py": "4b4292bb096114829746721510f801d98f620aacaab9a27e35798f1f7aaee604",
+    "land/replay_outcome.py": "ebb1e5ec12ac6a2c70914227df5463c5e6d029e84f489647cb9e92f6ca488991",
+    "land/replay_return.py": "228f31bf4b7dc74d6080f357d18fd087f56f277564b79b6f773a8d749c74401e",
+    "land/replay_stage.py": "775be8f107338dfedde29f2f1dfbcfca2cf31878e7b5e1dd47544d230beae267",
+    "tests_land/test_battle_link.py": "f6904eb1e3375b9beb8ee375e02d7d3a3440c0d6b7124800b262c19895b9e240",
+    "tests_land/test_coverage.py": "ac8613bf9a9f0177341ca2666fbab2e3bde04c337a743521485bd9bda0494242",
+    "tests_land/test_registry.py": "7ac63c34aa4276693126ef2bc60f95629362b1105163cdae66a937d89a6998cd",
+    "tests_land/test_regression.py": "3855e4172ebbe7e98243009506378798396ef566eb28fb1e84c24ea38b469c51",
+    "tests_land/test_replay_audit.py": "93519f197a9dd283b1a83a7ccd5d8925200bb3fc071eb27efabd7426330ffa0a",
+    "tests_land/test_replay_duel.py": "f76623710c3cd2586828aaf82eafdf6128067df4164e45361936991629de6379",
+    "tests_land/test_replay_return.py": "69b2ef473a5d0052e3f0d6e98be90113c9691dd53677d7c5b2be677359d7cf03",
+    "tests_land/test_replay_stage.py": "120d96d28f7d37725c864f3ebead8e740cb50ac2041eb1855de0c9ee7dc2384d",
+    "tests_land/test_trace.py": "8c38a37fc51e5d82e60675eb49e8f2c53b1e0c4fdebf85b6adbe8f821093110a"
+  },
+  "local": {
+    "accepted": 1483,
+    "anchor": "b423be50ce8ec758ce11a2455076635e57852003631648713b20600e5aa8e19e",
+    "boundaries": 146,
+    "by_status": {
+      "DEV_REFERENCE": 406,
+      "NO_DIRECT_LINK": 556,
+      "STRUCTURE_ONLY": 20
+    },
+    "commands": 8327,
+    "draws": 2246,
+    "independent": 36,
+    "index": {
+      "anchor": "47f63139c9811237023eb160b27b6b8c91bdfb6c5059c154837e1e2bb7304452",
+      "focus": 870,
+      "focus_missing": 533,
+      "group_tests": 1073,
+      "groups": 305,
+      "indexed": 982,
+      "linked": 340,
+      "method_refs": 1254,
+      "modules": 212,
+      "overlap": 48,
+      "references": 2431,
+      "review_added": 2,
+      "spelling": 2,
+      "structural": 76,
+      "tests": 1240,
+      "unlinked": 642
+    },
+    "legacy_suites": 44,
+    "observed": {
+      "extended": 66,
+      "external": 24,
+      "locators": 181,
+      "samples": 66,
+      "stages": 28,
+      "tests": 513,
+      "union": 406,
+      "unmatched": 0,
+      "with_calls": 512
+    },
+    "p1": 501,
+    "p2": 1277,
+    "rejected": 5932,
+    "sections": {
+      "1": {
+        "NO_DIRECT_LINK": 1
+      },
+      "10": {
+        "DEV_REFERENCE": 22,
+        "NO_DIRECT_LINK": 2,
+        "STRUCTURE_ONLY": 1
+      },
+      "11": {
+        "DEV_REFERENCE": 13,
+        "NO_DIRECT_LINK": 12
+      },
+      "12": {
+        "DEV_REFERENCE": 21,
+        "NO_DIRECT_LINK": 15
+      },
+      "13": {
+        "DEV_REFERENCE": 10,
+        "NO_DIRECT_LINK": 1
+      },
+      "14": {
+        "DEV_REFERENCE": 18,
+        "NO_DIRECT_LINK": 17,
+        "STRUCTURE_ONLY": 2
+      },
+      "15": {
+        "DEV_REFERENCE": 46,
+        "NO_DIRECT_LINK": 20
+      },
+      "16": {
+        "DEV_REFERENCE": 4,
+        "NO_DIRECT_LINK": 28,
+        "STRUCTURE_ONLY": 2
+      },
+      "17": {
+        "DEV_REFERENCE": 18,
+        "NO_DIRECT_LINK": 9,
+        "STRUCTURE_ONLY": 1
+      },
+      "18": {
+        "DEV_REFERENCE": 12,
+        "STRUCTURE_ONLY": 2
+      },
+      "19": {
+        "DEV_REFERENCE": 22,
+        "NO_DIRECT_LINK": 33,
+        "STRUCTURE_ONLY": 3
+      },
+      "2": {
+        "NO_DIRECT_LINK": 5
+      },
+      "20": {
+        "DEV_REFERENCE": 9,
+        "NO_DIRECT_LINK": 42,
+        "STRUCTURE_ONLY": 2
+      },
+      "21": {
+        "DEV_REFERENCE": 40,
+        "NO_DIRECT_LINK": 6
+      },
+      "22": {
+        "DEV_REFERENCE": 23,
+        "NO_DIRECT_LINK": 16
+      },
+      "23": {
+        "DEV_REFERENCE": 1,
+        "NO_DIRECT_LINK": 13
+      },
+      "24": {
+        "DEV_REFERENCE": 1,
+        "NO_DIRECT_LINK": 65,
+        "STRUCTURE_ONLY": 2
+      },
+      "25": {
+        "DEV_REFERENCE": 1,
+        "NO_DIRECT_LINK": 12
+      },
+      "26": {
+        "DEV_REFERENCE": 2,
+        "NO_DIRECT_LINK": 12
+      },
+      "27": {
+        "DEV_REFERENCE": 2,
+        "NO_DIRECT_LINK": 59
+      },
+      "28": {
+        "DEV_REFERENCE": 11,
+        "NO_DIRECT_LINK": 7
+      },
+      "29": {
+        "DEV_REFERENCE": 11,
+        "NO_DIRECT_LINK": 15,
+        "STRUCTURE_ONLY": 2
+      },
+      "3": {
+        "DEV_REFERENCE": 2,
+        "NO_DIRECT_LINK": 16
+      },
+      "30": {
+        "DEV_REFERENCE": 2,
+        "NO_DIRECT_LINK": 42
+      },
+      "31": {
+        "DEV_REFERENCE": 1
+      },
+      "32": {
+        "NO_DIRECT_LINK": 61
+      },
+      "4": {
+        "DEV_REFERENCE": 2,
+        "NO_DIRECT_LINK": 25
+      },
+      "5": {
+        "DEV_REFERENCE": 3
+      },
+      "6": {
+        "DEV_REFERENCE": 17,
+        "NO_DIRECT_LINK": 3
+      },
+      "7": {
+        "DEV_REFERENCE": 8,
+        "NO_DIRECT_LINK": 1
+      },
+      "8": {
+        "DEV_REFERENCE": 62,
+        "NO_DIRECT_LINK": 15,
+        "STRUCTURE_ONLY": 3
+      },
+      "9": {
+        "DEV_REFERENCE": 22,
+        "NO_DIRECT_LINK": 3
+      }
+    },
+    "status": {
+      "BLOCKED": 1,
+      "CLOSED": 10,
+      "OS_COMPLETE": 9,
+      "RUNNING": 2,
+      "SHORT_COMPLETE": 11,
+      "TERMINAL": 3
+    },
+    "trials": 32
+  },
+  "passing": 576,
+  "previous": "7227b6e892ba46957814ebfdfe6ff78ab7f40d39e4ae64086b1955885624115b",
+  "prior": {
+    "anchor": "a3ea62d9f1eb28c7070598cd9c1bb36c8cab22cf6bed3fd8c374483311959214",
+    "excluded_skips": 0,
+    "paths": 66,
+    "suites": 44
+  },
+  "refs": "§§1~32, 59~64, P2-A~BE, docs/13, ADR BF-01~02",
+  "result": "색인 982건은 개발 근거 406건, 절차 구조만 20건, 직접 연결 없음 556건이다. AD~BE 대표 시험 66건의 실제 호출을 연결했다. P1 501건, P2-A~AC 1,277건을 새 프로세스에서 다시 실행했고 AC의 66개 경로와 보고서도 독립 검사했다.",
+  "review": "독립 구현으로 36개 기록의 명령별 상태 8,327건, 난수 소비 2,246건과 §64.7 사례 146건이 일치했다. 32개 시드로 정상 1,483건·거부 5,932건의 원자성을 확인했다. 재검토로 이동 인자, 빈 목표, 시각과 장기 표본 분류 오류를 재현하고 수정했다. 공개 사본의 비공개 모듈 의존을 제거하고 독립 대대의 규모 경계 17,575개와 BC 원장 20건을 재대조했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-BF",
+  "strict": "BLOCKED",
+  "title": "육상 규칙 전수 대조와 독립 재생·회귀·불변식",
+  "unresolved": "번호 인용과 효과 검증은 구분한다. 후퇴로 멈춘 1건과 중간 기록 2건을 분리했다. 단일 구간과 접전 등 확인 범위 외의 규칙·실제 편제·정식 기록은 미승인이다. 다음은 P2 게이트 심사다."
+}

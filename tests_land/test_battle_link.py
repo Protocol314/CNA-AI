@@ -198,3 +198,22 @@ class BattleLink(unittest.TestCase):
         duel["assignments"]["red"] = [0, 3]
         with self.assertRaises(ValueError):
             battle_link.resolve(duel, lambda _: 2)
+
+class IndependentCounter(unittest.TestCase):
+    def test_no_organizational_module_for_unattached_battalions(self):
+        self.assertFalse(hasattr(battle_link,"_org"))
+
+    def test_cutoff_across_even_and_odd_strengths(self):
+        for full in range(1,51):
+            for before in range((full+1)//2,full+1):
+                for due in range(before+1):
+                    left = before-due
+                    if left*2 >= full:
+                        self.assertEqual(battle_link.remaining(full,before,due),left)
+                    else:
+                        reason = "SIZE" if left else "ELIMINATED"
+                        with self.assertRaisesRegex(ValueError,"UNRESOLVED_BC_"+reason):
+                            battle_link.remaining(full,before,due)
+        for values in ((1,1,True),(4,3,-1),(7,5,6),(3,4,0)):
+            with self.assertRaises(ValueError):
+                battle_link.remaining(*values)
