@@ -1,0 +1,49 @@
+{
+  "added_tests": [
+    "tests_land.test_objectives.Objective.test_capped_charge_with_replay",
+    "tests_land.test_objectives.Objective.test_guard_and_initiative",
+    "tests_land.test_objectives.Objective.test_sas_separate_makes",
+    "tests_land.test_raiders.Raiders.test_air_targets_independent_dice_and_cost",
+    "tests_land.test_raiders.Raiders.test_dehydration_only_at_week_end",
+    "tests_land.test_raiders.Raiders.test_formation_and_cooldown",
+    "tests_land.test_raiders.Raiders.test_guards_city_redaction_and_rounding",
+    "tests_land.test_raiders.Raiders.test_hidden_continuation_and_unoccupied_pipe",
+    "tests_land.test_raiders.Raiders.test_no_reuse_or_budget_bypass",
+    "tests_land.test_raiders.Raiders.test_spotting_uses_engine_not_opponent",
+    "tests_land.test_raiders.Raiders.test_supply_and_hidden_step",
+    "tests_land.test_raiders.Raiders.test_supply_target_and_trucks",
+    "tests_land.test_raiders.Raiders.test_water_without_food_or_fuel_and_enemy_search",
+    "tests_land.test_special.SpecialTests.test_escort_and_training",
+    "tests_land.test_special.SpecialTests.test_layforce_requires_staging_and_no_trucks",
+    "tests_land.test_special.SpecialTests.test_raid_limit_and_final_points",
+    "tests_land.test_special.SpecialTests.test_sas_transport_and_raid_windows",
+    "tests_land.test_special.SpecialTests.test_strict_fields",
+    "tests_land.test_special.SpecialTests.test_turn_presence_and_separate_bonuses"
+  ],
+  "files": {
+    "harness/land_raids.py": "ec83024258f11bc15cde1a3230caf9723de7230ea4ef15768ba0c404078a2670",
+    "land/objectives.py": "a1d088728f1dc85ba80e1d30c3004721d94525e8f3bd0c9c2072f0a623471b64",
+    "land/raiders.py": "afefa9db73ae6321be31acd46d2816e7ab62f9d32c1e038aa707cc2842a3638f",
+    "land/special.py": "5393ca71a755c657dae2c7f6b4bc0a72ce2f9a70e109ab7c0a5ad5873a156c20",
+    "tests_land/test_objectives.py": "e83433544565ef8e5b0bbd27826051de226d0e1453f051bb9326381c85b0824a",
+    "tests_land/test_raiders.py": "bb264b3ce7345ae00badfb66576de91a64f08b8ba712d71b9d491ff716994671",
+    "tests_land/test_special.py": "8ce8215a990f2d0fd13a01503c35e0b3c6bb38a50b9873960c803ff1b6554ada"
+  },
+  "local": {
+    "air_groups": 600,
+    "anchor": "e12665b31cd5d689008d37b2ae534518918550d9d1bbb357a9658832ef543b4a",
+    "approaches": 360,
+    "command": 72,
+    "held": 299
+  },
+  "passing": 293,
+  "previous": "9b70932cf5a5946482ed76a4a850e53b96678773f8390299c49d046af017ecbd",
+  "refs": "Land §§17.28, 27, 31, 공용표 §§27.91·27.93, 영연방표 p30의 표제와 §27.92 상호 참조 및 정오표",
+  "result": "편성부터 보급·은닉 이동·발견·단일 습격까지 연결했다. 특공대의 수송·보급·보충과 롬멜의 부재·동행·피습 분기를 분리했다. 일반 습격 계수 두 판독이 일치했다. 비공개 대조에서 합성 습격 360건을 재생하고 지휘 판정 72건, 기종별 손실 600건을 검사했다. 끝수가 남는 299건을 차단했다.",
+  "review": "신규 모듈 작성 전 실패를 확인한 뒤 독립 검토에서 물만 확보한 경우의 생존, 수색 공지, 비점유 관로 통과와 은닉 인계를 보완했다. 지휘·항공기 표는 단일 판독이다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-AU",
+  "strict": "BLOCKED",
+  "title": "사막 습격대·특공대와 롬멜 표식",
+  "unresolved": "실제 호송대 요격과 복수 화물, 경비 동률, 재은닉·동시 발견, 특공대 일부 반올림, 개인 예외 및 후속 작전은 미확정이다. 영연방표 번호와 본문 참조가 다르고 롬멜 습격 일반비와 특례 비용이 충돌하여 특례만 개발 가정으로 격리했다."
+}
