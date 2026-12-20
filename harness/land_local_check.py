@@ -29,6 +29,7 @@ _MODULES = (
     "siting",
     "junctions",
     "passages",
+    "site_orders",
 )
 
 

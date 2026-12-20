@@ -10,6 +10,7 @@ from . import (calendar, column, convoys, custody, deployment, encounter, fleet,
                maintenance, minefield, objectives, orders, organization, patrol, portage,
                raiders, rail, refit, remount, salvage, short_orders, terrain, theater,
                transit, weather, works, workshop, operations, recommission, campaign, short_game)
+from . import site_orders
 from .kernel import Session, canonical, digest, replay, require, token
 
 _COMPONENTS = (calendar, column, convoys, custody, deployment, encounter, fleet, initial,
@@ -19,19 +20,25 @@ _COMPONENTS = (calendar, column, convoys, custody, deployment, encounter, fleet,
 _LINKED = (operations, recommission, campaign, short_game)
 _REGISTRY = MappingProxyType({x.name:x for x in _COMPONENTS+_LINKED})
 require(len(_REGISTRY) == len(_COMPONENTS)+len(_LINKED), "DUPLICATE_COMPONENT")
+_REVIEW = MappingProxyType({site_orders.name:site_orders})
+require(not _REGISTRY.keys() & _REVIEW.keys(), "DUPLICATE_REVIEW")
 
 
-def packages():
-    return sorted(_REGISTRY)
+def packages(*, review=False):
+    """Preserve the original BF/BG population for pinned audit runs."""
+    if review is False:
+        return sorted(_REGISTRY)
+    require(review is True, "LAND_REVIEW")
+    return sorted(_REGISTRY.keys() | _REVIEW.keys())
 
 
 class Engine:
     """Players receive only observe, candidates and submit through the host."""
 
     def __init__(self, domain, start, seed, *, profile="DEV-LAND"):
-        require(token(domain) and domain in _REGISTRY, "UNKNOWN_PACKAGE")
+        require(token(domain) and (domain in _REGISTRY or domain in _REVIEW), "UNKNOWN_PACKAGE")
         self._source = canonical(dict(domain=domain,start=start,seed=seed,profile=profile))
-        self._domain = _REGISTRY[domain]
+        self._domain = _REGISTRY[domain] if domain in _REGISTRY else _REVIEW[domain]
         self._session = Session(self._domain,start,seed,profile=profile)
 
     @property
@@ -48,7 +55,9 @@ class Engine:
 
     def disposition(self):
         """Host-only development scope. Integration never confers eligibility."""
-        from .qualification import assess
+        from .qualification import Disposition, assess
+        if self._domain is site_orders:
+            return Disposition("LOCATION_REVIEW",site_orders.status(self.state))
         return assess(self._domain.name,self.state)
 
     def observe(self, actor):

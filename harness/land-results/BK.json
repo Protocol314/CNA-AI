@@ -1,0 +1,53 @@
+{
+  "added_tests": [
+    "tests_land.test_site_orders.SiteOrders.test_distance_parity_and_sheet",
+    "tests_land.test_site_orders.SiteOrders.test_immutable_and_not_ranked",
+    "tests_land.test_site_orders.SiteOrders.test_malformed_inputs_inconsistent_training_and_host",
+    "tests_land.test_site_orders.SiteOrders.test_no_double_or_forced_split",
+    "tests_land.test_site_orders.SiteOrders.test_no_foreign_or_premature_summary",
+    "tests_land.test_site_orders.SiteOrders.test_offboard_and_company_preserve_one_face",
+    "tests_land.test_site_orders.SiteOrders.test_private_selection_cannot_rewrite_options",
+    "tests_land.test_site_orders.SiteOrders.test_radius_is_geometric_and_checks_coverage",
+    "tests_land.test_site_orders.SiteOrders.test_region_samples_and_mixed_choices",
+    "tests_land.test_site_orders.SiteOrders.test_resealed_cards_still_require_the_original_source",
+    "tests_land.test_site_orders.SiteOrders.test_source_holds_cannot_be_overridden",
+    "tests_land.test_site_orders.SiteOrders.test_stale_restore_and_different_proof",
+    "tests_land.test_site_orders.SiteOrders.test_summary_rebuilds_even_fixed_locations"
+  ],
+  "files": {
+    "harness/land_local_check.py": "4f22d3469774bd0605b53a13e76937d02b5c99394c0cd41f4a0bb1f817504338",
+    "harness/land_site_orders.py": "7ff96a6a13097ed82757a6a3e255024f0d6ab6dd701811640a4ef832e71faa00",
+    "land/REVIEW.md": "5f3b44f754e3fe319b9118c59ffd08b1e0f5b57ce84602a011063082c811cdcc",
+    "land/engine.py": "c24a1d6ecf1380b5fd12583931f0adb225d3204f72b59fd0d9ad8903d5df0b2a",
+    "land/site_orders.py": "0af8990b83ef8701201ef2dce8c3c2933cc5c5f77d7a7519c893eca08bd3287a",
+    "tests_land/test_site_orders.py": "d426f24dce4868a1d7b69c129bfc5f25f471223698ece56961c1c336f64ecea8"
+  },
+  "local": {
+    "activated": 0,
+    "anchor": "5ecf86902a8781933ab09b899d50df949041642eca005cf0149da410e89be714",
+    "choices": 52,
+    "commands": {
+      "AX": 48,
+      "CW": 56
+    },
+    "divided": 1,
+    "fixed": 233,
+    "objects": 285,
+    "offmap": 23,
+    "options": 754,
+    "replayed": 2,
+    "samples": 23,
+    "sites": 77,
+    "training": 10
+  },
+  "passing": 690,
+  "previous": "6d3b48a1bf179348b28ac673509d54118dc0d663377aad5775997d3fcb88da3a",
+  "refs": "ADR BK-01, §§59.2·60.31·60.41·64.3, 편제표 각주, 지도와 BA·BH",
+  "result": "후보 285개에 대해 물리 ID별 위치 선택지 754개를 확인했다. 고정 233개와 선택 52개로 두 개의 제안을 만들고 추축 48·영연방 56개 명령을 별도 검산하고 복원했다. 지도 77칸과 지도 밖 배치 23개, 훈련 10개 및 일부 분리 1개를 구분했다.",
+  "review": "독립 검토에서 내부 해시를 다시 계산해 소유 진영·고정 위치를 바꾸는 입력을 재현하고 시작과 요약 양쪽에 원본 재구성을 추가했다. 분리행·훈련 대상과 배치행의 동일성 검사도 보강했다. 이전 31개 판정기의 검산 등록은 그대로 유지했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-BK",
+  "strict": "BLOCKED",
+  "title": "초기 배치 지명·반경·선택과 일부 전력 분리",
+  "unresolved": "지역 표본 23개는 전 지역을 열거하지 않았다. 파견 중대의 실제 편제점, 배속·수송·적재와 전력 심사는 남아 있다. 위치 승인으로 승격한 개체는 없다. 다음은 사건·복귀 및 시점별 편제 증거다."
+}
