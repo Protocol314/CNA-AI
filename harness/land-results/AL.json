@@ -1,0 +1,48 @@
+{
+  "added_tests": [
+    "tests_land.test_fronts.Fronts.test_exhaustive_split_budget",
+    "tests_land.test_fronts.Fronts.test_fan_and_all_defensive_accounts",
+    "tests_land.test_fronts.Fronts.test_fan_and_reach_are_independent_checks",
+    "tests_land.test_fronts.Fronts.test_missing_close_and_unattacked_defender",
+    "tests_land.test_fronts.Fronts.test_reject_illegal_shares_and_roles",
+    "tests_land.test_fronts.Fronts.test_same_rules_for_other_active_side",
+    "tests_land.test_theater.Theater.test_joint_armor_losses_are_debited_once_at_origin",
+    "tests_land.test_theater.Theater.test_no_attacker_is_distinct_from_no_defense",
+    "tests_land.test_theater.Theater.test_no_defense_requires_an_eligible_defender",
+    "tests_land.test_theater.Theater.test_reject_split_overspend",
+    "tests_land.test_theater.Theater.test_seal_hidden_until_both",
+    "tests_land.test_theater.Theater.test_sealed_attacker_order",
+    "tests_land.test_theater.Theater.test_second_front_gap_stops_entire_batch",
+    "tests_land.test_theater.Theater.test_simultaneous_fronts",
+    "tests_land.test_theater.Theater.test_undefended_is_not_a_percentage_roll"
+  ],
+  "files": {
+    "harness/land_fronts.py": "ae62ef3d7fa34da2b53ec9aec09335b12b721b390a7826a59ad0eac1c3baae2d",
+    "land/fronts.py": "a0e4465907070327557e2bff280ce9229bf146f89e19d690c97a64760bb7d5e9",
+    "land/theater.py": "33a979cb5f6361589e772c5ec9fad0a025a9ae2f26a1420f02efd472fa458090",
+    "tests_land/test_fronts.py": "765b3cd1e88ea319044661d009294037ff4261fc79fffbaf9ac38c3506bdf393",
+    "tests_land/test_theater.py": "b3058745cfa59358f32d7a97b40466112a852e29e55eff99af10f21068c106b9"
+  },
+  "local": {
+    "anchor": "807d91158e80a71c8b3993466136f3391d631ca049be6ff91b7f19f22dc793ae",
+    "cells": 3,
+    "gaps": 108,
+    "matched": 23220,
+    "pairs": 23328,
+    "parent": {
+      "ATTACK_LOST": 26,
+      "UNRESOLVED_AL_DEFENSE_LOST": 2,
+      "UNRESOLVED_AL_PINNED": 14
+    }
+  },
+  "passing": 150,
+  "previous": "460a6041670ee9a30da56d195dc36b8ccb2196a36f9d84894fb8567cffaa9b07",
+  "refs": "Land §§11·13–15, P2-D·E·N·T·AB·AK, SEP-034-1 비공개 적용 범위",
+  "result": "선택된 표의 모든 열과 양측 순서 주사위 23,328조합에서 독립 판독 일치 23,220건, 빈칸 3개에 해당하는 차단 108건이다. AK 보류 42건을 재생해 공격 배정분 소멸 26건은 DEV에서 무굴림과 의무 재검토로 분류했다. 전원 고정 14건과 방어 배정분 소멸 2건은 보류했다.",
+  "review": "독립 검토로 고정·후퇴 도착만 남아도 무배정 후퇴를 부과하던 경계를 수정했다. 두 번째 전선에서 중단될 때 첫 결과를 공개하지 않는지 확인했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-AL",
+  "strict": "BLOCKED",
+  "title": "다중 전선·복수 출발지·혼합 방어와 근접전표 전수 대조",
+  "unresolved": "서로 호환되는 승인 배정안의 판정 결과와 대장갑 손실까지다. 근접전 후속 손실·후퇴·CP 이행은 별도다. 복합 전원 도착·전원 고정과 배정 소멸의 정식 판정은 UNRESOLVED다. 전체 게임 경로를 열거한 것은 아니다."
+}
