@@ -1,0 +1,50 @@
+"""Rebuild sealed AD-AZ development checks. Private input directory required.
+
+Run from the repository root with python -I -B -X utf8. No network calls,
+extraction or re-saving of inputs. Only validated summary counts are printed.
+"""
+from importlib import import_module
+import json
+from pathlib import Path
+import sys
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parent
+sys.path[:0] = [str(ROOT), str(HERE)]
+import land_check
+from land.kernel import canonical, digest, require
+
+
+_MODULES = (
+    "return", "salvage", "workshop", "rail", "terrain", "capacity",
+    "initiative", "mixed", "fronts", "morale", "patrol", "affiliation",
+    "training", "calendar", "landings", "build", "fields", "raids",
+    "weather", "borders", "muster", "rulings", "scenarios",
+)
+
+
+def verify():
+    local = ROOT / "reference_pack/.local"
+    require(local.is_dir(), "PRIVATE_INPUT_REQUIRED")
+    land_check.verify()
+    total = 0
+    for i, suffix in enumerate(_MODULES):
+        stage = "A"+chr(ord("D")+i)
+        report = json.loads((land_check.EVIDENCE / (stage+".json")).read_bytes())
+        name = "land_"+suffix
+        require("harness/"+name+".py" in report["files"], "LOCAL_RUNNER_"+stage)
+        frozen = report["local"]
+        run = "run-001" if stage == "AD" else "run-"+frozen["anchor"][:16]
+        path = local / ("p2-"+stage.lower()) / run / "replay.jsonl"
+        archived = list(map(json.loads, path.read_bytes().splitlines()))
+        require(digest(archived) == frozen["anchor"], "LOCAL_ARCHIVE_"+stage)
+        current, rows = import_module(name).run()
+        require(canonical(current) == canonical(frozen) and canonical(rows) == canonical(archived),
+                "LOCAL_REBUILD_"+stage)
+        total += len(archived)
+        print(f"PASS P2-{stage} | {len(archived)} records")
+    print(f"PASS | {len(_MODULES)} stages | {total} records")
+
+
+if __name__ == "__main__":
+    verify()
