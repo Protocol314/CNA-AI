@@ -1,0 +1,64 @@
+{
+  "added_tests": [
+    "tests_land.test_editions.EditionsTests.test_correction_cannot_leave_overlapping_replacement",
+    "tests_land.test_editions.EditionsTests.test_corrupt_boundaries_or_false_dice",
+    "tests_land.test_editions.EditionsTests.test_cycle_or_dangling_or_duplicate",
+    "tests_land.test_editions.EditionsTests.test_double_patch_or_extra_permission",
+    "tests_land.test_editions.EditionsTests.test_duplicate_or_malformed_interval",
+    "tests_land.test_editions.EditionsTests.test_nonrequired_reciprocal_link_stays_outside",
+    "tests_land.test_editions.EditionsTests.test_one_roll_only",
+    "tests_land.test_editions.EditionsTests.test_overlap_is_not_missing",
+    "tests_land.test_editions.EditionsTests.test_post_validation_gap_injection_and_false_value",
+    "tests_land.test_editions.EditionsTests.test_seal_and_independence",
+    "tests_land.test_editions.EditionsTests.test_stale_manifest_or_ambiguous_domain",
+    "tests_land.test_editions.EditionsTests.test_transitive_required_link",
+    "tests_land.test_editions.EditionsTests.test_wrong_row_or_value_or_no_prior"
+  ],
+  "files": {
+    "harness/land_editions.py": "0c5469d53e1c2c9221a84b01613155a521630caf72a8a0628a4a6b32dce55850",
+    "harness/land_local_check.py": "22972b933e2a03149533aed7ea951e9d5938f077ed937c0231ec2cf987560c84",
+    "land/REVIEW.md": "e04d6ed55460beb79a722738d1b149209a859a9cafb1092792a31f58815ffc73",
+    "land/editions.py": "972c34d6b5bc27d9bcaf0c04868464dabefc87101079ef8aeb37b63a756b9c41",
+    "tests_land/test_editions.py": "61be41f53b8b0d5744e971c33dc84d89042eabb982fa381d812409395a064e4f"
+  },
+  "local": {
+    "anchor": "5844c81336dfcef0a558fb874fb25957289d2772da637e147fe51cd0fbe20f7a",
+    "approved": 0,
+    "checks": {
+      "local": 2232,
+      "printed": 2232
+    },
+    "corrected": 6,
+    "land": 85,
+    "land_unmet": 0,
+    "links": 152,
+    "missing": 4,
+    "other_unmet": 1,
+    "outcomes": {
+      "APPLIED_PRIVATE": 13,
+      "HOLD": 2,
+      "NO_EDIT": 2,
+      "OUT_OF_SCOPE": 3,
+      "PROFILE_ONLY": 1,
+      "RETAIN_PROJECTED": 1,
+      "SPLIT": 22,
+      "SUPPORTED": 41
+    },
+    "positions": {
+      "CHART": 1,
+      "EXACT": 78,
+      "INSERT": 1,
+      "SUBLABEL": 5
+    }
+  },
+  "passing": 770,
+  "previous": "0a54531609280c545eb509d7c864705dec9dd6bc574a8a029c91807ab723826c",
+  "refs": "P1-R8·12·13 H05, A·AY, 공용표 §§15.79·17.4, 9월 정오표와 부록, ADR BP-01",
+  "result": "152건에서 육상 연결 85건의 필수 미충족 관계가 0건임을 확인했다. 전체의 1건은 항공 조항 사이에 남는다. 본문 추가와 공용표 참조 각 1건의 위치를 확인했다. 인쇄본과 비공개 교정본 각각 2,232칸을 기존 판정기와 비교했다. 한 구간을 바로잡아 중복 6칸을 해소했다. 누락 4칸은 그대로 거부했다.",
+  "review": "독립 검산에서 필수 관계 10,935건과 경계 조회 59,056회가 일치했다. 조회값 변조와 교정한 구간의 잔여 중복 반례를 거부했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-BP",
+  "strict": "BLOCKED",
+  "title": "판본별 표 검사와 필수 관계 범위",
+  "unresolved": "육상 링크 13건의 기존 비공개 적용을 유지했다. H05 전체 승인, 본문과 예시 충돌, 부록 탈락 문구 및 표 결측은 보류한다. 다음은 계절 경계와 캠페인 마지막 주의 기상이다."
+}

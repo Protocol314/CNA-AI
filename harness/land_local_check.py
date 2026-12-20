@@ -34,6 +34,7 @@ _MODULES = (
     "service",
     "garrison",
     "grades",
+    "editions",
 )
 
 
