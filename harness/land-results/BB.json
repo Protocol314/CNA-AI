@@ -1,0 +1,53 @@
+{
+  "added_tests": [
+    "tests_land.test_victory.Automatic.test_commonwealth_opens_on_first_stage_and_ignores_other_units",
+    "tests_land.test_victory.Automatic.test_early_over_normal_and_deadline_only",
+    "tests_land.test_victory.Automatic.test_held_across_changes_requires_all_hexes_and_whole_turn",
+    "tests_land.test_victory.Automatic.test_no_default_tiebreak_or_invalid_clock",
+    "tests_land.test_victory.Automatic.test_reachable_everywhere_exact_scaled_cost_and_complete_supply",
+    "tests_land.test_victory.Tally.test_award_clamp_return_and_absence",
+    "tests_land.test_victory.Tally.test_each_threshold_and_no_stacking_of_victory_points",
+    "tests_land.test_victory.Tally.test_exact_score_tiers_high_precision_and_missing_ratio",
+    "tests_land.test_victory.Tally.test_leave_requires_eligible_voluntary_start",
+    "tests_land.test_victory.Tally.test_production_exclusions",
+    "tests_land.test_victory.Tally.test_reject_unlinked_conversions_and_invented_categories",
+    "tests_land.test_victory.Tally.test_return_cooldown_uses_calendar_and_unit_cap",
+    "tests_land.test_victory.Tally.test_schema_and_purity",
+    "tests_land.test_victory.Tally.test_unknown_readiness_and_incomplete_ledger_are_blocked",
+    "tests_land.test_victory_routes.VictoryRoutes.test_directed_supply_and_truck_legs",
+    "tests_land.test_victory_routes.VictoryRoutes.test_empty_authorized_sets_are_disconnected",
+    "tests_land.test_victory_routes.VictoryRoutes.test_exhaustive_three_sites",
+    "tests_land.test_victory_routes.VictoryRoutes.test_exhaustive_two_sites_all_base_and_dump_subsets",
+    "tests_land.test_victory_routes.VictoryRoutes.test_explicit_coverage_and_closed_schema",
+    "tests_land.test_victory_routes.VictoryRoutes.test_illegal_unreachable_edges_still_rejected",
+    "tests_land.test_victory_routes.VictoryRoutes.test_unsupported_dump_may_be_traversed",
+    "tests_land.test_victory_routes.VictoryRoutes.test_zero_cost_cycles_and_overlapping_base"
+  ],
+  "files": {
+    "harness/land_local_check.py": "42d06cb4d32a2fa1657e6e5be47144a38cfc39cd46ee250c7eae1a0f8a0bb21b",
+    "harness/land_victory.py": "3909f42694cfc869c1dc242fde83b94592353d346a1ad616f3c4dc6370769814",
+    "land/CAMPAIGN.md": "e127e651bf99f54ec9db924d16161d260782d7497f04ad0e592b8bbfc0a711f5",
+    "land/victory.py": "bbd83ff7168b1f005cf81385be47ca2b4522936a5a693c648c95fbb61331ff59",
+    "land/victory_routes.py": "18816835c9a564f370d9e137e445f7e0dce09a5b47bf87b38cff03deee1726b2",
+    "tests_land/test_victory.py": "a33aaf5aad053aa3b250aad3f10465c9f0046566543f1737b2d61e18aefbc2bf",
+    "tests_land/test_victory_routes.py": "a29ab68b3c0b3d21e22b62fd2201d45be53882270a2592c83606eb2166eed02a"
+  },
+  "local": {
+    "anchor": "dd08903b79932fc4f616c30d70aca33922decfb64a1c8f785992e0c96e27697c",
+    "cases": 146,
+    "cities": 7,
+    "locations": 10,
+    "playable": false,
+    "readings": 2
+  },
+  "passing": 433,
+  "previous": "8d3d4b2e05bc2ad69084233c50be5a4917156fd9b0d0f4aefb5d3ed5e8127e9f",
+  "refs": "§64.2, §64.71~76, 정오표, 지도 지점표, ADR BB-01",
+  "result": "두 도시의 7칸과 점수 지점 10곳 및 판정 수치를 이중 확인했다. 합성 경로·부대를 넣은 비공개 경계 146건을 재현했다. 방향별 보급 경로, 양측 자동 승리, 위치·생산·철수와 복귀 점수를 구분하고 정수로 동점과 비율을 판정한다.",
+  "review": "독립 개발 가정 대조 71,524건과 소형 경로망 4,672개에서 차이가 없었다. 재편 근거 없이 동일 ID의 병과가 바뀌거나 잘못된 예정 철수 분류가 통과하는 문제를 재현해 차단했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-BB",
+  "strict": "BLOCKED",
+  "title": "자동 승리와 정상 종료·자격·점수·등급",
+  "unresolved": "실제 공급망·생산·철수 원장 인증은 미완이다. 보급 거리 구간, 검사 시점, 재철수와 주수 산정은 DEV 가정이다. 동시 자동 종결과 비양수 분모는 차단한다. 다음은 육상 판정기 통합이다."
+}

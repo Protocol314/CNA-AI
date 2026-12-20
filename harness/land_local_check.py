@@ -20,6 +20,7 @@ _MODULES = (
     "initiative", "mixed", "fronts", "morale", "patrol", "affiliation",
     "training", "calendar", "landings", "build", "fields", "raids",
     "weather", "borders", "muster", "rulings", "scenarios", "initial",
+    "victory",
 )
 
 
