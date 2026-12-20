@@ -1,0 +1,40 @@
+{
+  "added_tests": [
+    "tests_land.test_terrain.Terrain.test_boundary_and_route_selection",
+    "tests_land.test_terrain.Terrain.test_journey_conserves_fractional_costs",
+    "tests_land.test_terrain.Terrain.test_malformed_wet_quote_and_restore",
+    "tests_land.test_terrain.Terrain.test_mixed_heat_blocked_before_wear",
+    "tests_land.test_terrain.Terrain.test_salt_and_desert",
+    "tests_land.test_terrain.Terrain.test_track_road_and_crossings",
+    "tests_land.test_terrain.Terrain.test_unverified_direction_and_delta_start",
+    "tests_land.test_terrain.Terrain.test_weather_does_not_turn_roads_into_physical_tracks"
+  ],
+  "files": {
+    "harness/land_terrain.py": "45344d9664bfe29c011e73951d25b379121c836c11be1bba76e9fe50c164cadc",
+    "land/terrain.py": "1261751b7e52cc8a344a92740044a1cde0f887c445953ae3362b7064540832eb",
+    "tests_land/test_terrain.py": "ca034238752123ac3f3055f712c75bd6bb4011bc909a1c1054f5f1f8c4c133fe"
+  },
+  "local": {
+    "anchor": "359210a924b253a2c93daff21134f7ef79ba170b7b4985bfb7c8049e540f987f",
+    "blocked": 27642,
+    "boundaries": 61600,
+    "different_reason": 0,
+    "legal": 33958,
+    "ordinary": 18096,
+    "rail": 5008,
+    "road": 5594,
+    "sand": 33958,
+    "track": 5260,
+    "wet_road": 664
+  },
+  "passing": 85,
+  "previous": "96c41f20930603286c6d7ee076ef47fce3624ce2d2e303cf508a6a122f517a65",
+  "refs": "Land §§8.31~49, 21.37, 29.41~46, 29.55~58, 지도 지형표, D10과 SEP-015·057·058 검토",
+  "result": "방향별 통행비와 고장점을 분수로 누적하고 AF에 넘긴다. `python -I -B -X utf8 harness/land_terrain.py`에서 보통 날씨 61,600개 조합을 대조했다. 기존 허용 33,958건, 거절 27,642건과 사유가 일치했다. 허용분의 산술과 모래폭풍 효과를 각각 검산했고 폭우 도로 664건도 대조했다.",
+  "review": "검토에서 드러난 미등록 지형, 불완전한 우천 비용, 잘못된 이동 이력, 혼합 고온 고장 판정을 차단했다. 비공개 검사에는 지도 표의 두 판독본과 기상 판독값을 사용했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-AH",
+  "strict": "BLOCKED",
+  "title": "지형별 이동비, 도로·궤도와 악천후",
+  "unresolved": "합성 경계 조합이다. 실제 지도 통행 권한을 부여하지 않는다. 궤도 비용은 개발 판정이며 염지 도로·폭우 와디·습지 철도 등 상충 조건은 UNRESOLVED다."
+}
