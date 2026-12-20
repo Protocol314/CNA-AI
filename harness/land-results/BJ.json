@@ -1,0 +1,60 @@
+{
+  "added_tests": [
+    "tests_land.test_passages.Passages.test_cliff_facing_sorted_endpoints_and_bad_data",
+    "tests_land.test_passages.Passages.test_coast_and_unclear_overlap_never_use_track",
+    "tests_land.test_passages.Passages.test_different_middle_on_either_reading_blocks_both_legs",
+    "tests_land.test_passages.Passages.test_double_reversal_partial_data_and_multi_feature",
+    "tests_land.test_passages.Passages.test_failed_end_does_not_block_other_end",
+    "tests_land.test_passages.Passages.test_faint_approach_never_makes_a_through_route",
+    "tests_land.test_passages.Passages.test_foot_cost_distinguishes_cliff_directions",
+    "tests_land.test_passages.Passages.test_missing_surface_and_road_are_separate",
+    "tests_land.test_passages.Passages.test_motor_cliff_denied_wadi_and_ridge_valid",
+    "tests_land.test_passages.Passages.test_no_invented_third_kind_or_bad_alias",
+    "tests_land.test_passages.Passages.test_omitted_site_is_never_billable",
+    "tests_land.test_passages.Passages.test_previous_records_cannot_be_relabelled",
+    "tests_land.test_passages.Passages.test_reverse_pairing_matches_explicit_costs_for_symmetric_terrain",
+    "tests_land.test_passages.Passages.test_single_leg_does_not_confer_passage",
+    "tests_land.test_passages.Passages.test_two_slopes_invert_independently",
+    "tests_land.test_passages.Passages.test_unknowns_are_not_positive_support",
+    "tests_land.test_passages.Passages.test_unoriented_correction_requires_two_flanking_sides"
+  ],
+  "files": {
+    "harness/land_local_check.py": "2ca38d66477e3ecd6951b89a628046c33d49812dc6546f2c890717898f1dd09c",
+    "harness/land_passages.py": "1b19ddab72c3d1afc1470f8e008795144d28971159cbec8c25a90f5b0f63b0d5",
+    "land/REVIEW.md": "b17341ec41a3d2cc471fd521cdf89e1563d4bee705e32626c07522585b4d4d5c",
+    "land/passages.py": "52d4864fddcad109b6fb6f8fdb49b9cd37da1176317e47b76eab8fa634e62267",
+    "tests_land/test_passages.py": "b2ae0336920064605a0a558618610a04eadcb6d3ee36d710734073596c6b7109"
+  },
+  "local": {
+    "anchor": "e5c6fd3cdd5823702c5b15c96750e22ab7a210fda6b516f57fe40f41a3643469",
+    "cliff_hypotheses": 1,
+    "complete": 35,
+    "denied": 28,
+    "differences": 12,
+    "directional": 17,
+    "held_checks": 408,
+    "holds": {
+      "MARK": 2,
+      "NUMBER_OR_COAST": 45,
+      "OVERLAP": 2,
+      "TERRAIN": 2
+    },
+    "link_checks": 88,
+    "partial": 3,
+    "priced": 508,
+    "reviewed": 68,
+    "sides": 56,
+    "stopped": 30,
+    "strict_grants": 0
+  },
+  "passing": 677,
+  "previous": "18dd6255e7b6a163c0d6814c5152b7fc1b34c445acbae901526d3875ec6f014f",
+  "refs": "ADR BJ-01, Land §§8.31~37·8.41, 지도 범례와 지도 정정, BI 검산 기록",
+  "result": "지도 밖을 제외한 68행의 107개 변을 다시 이중 판독했다. 표식·지형과 방향을 확인한 56개 변에서 비용 508건과 규칙상 거부 28건을 대조했다. 35행에서 전체 변, 3행에서 한쪽 변을 확인해 BI와 합치면 150행의 수평 구간을 검산할 수 있다. 지도 D의 두 인접 변 판독은 하나의 연속성 가설을 지지한다.",
+  "review": "독립 검토로 잘못된 정정 입력의 예외를 고치고 부분 판독과 보병의 절벽 양방향 차이를 시험했다. 원본 파일·행 식별자와 이전 판독을 별도 대조했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-BJ",
+  "strict": "BLOCKED",
+  "title": "보류 구간의 단일 변과 방향별 통행",
+  "unresolved": "51개 변은 번호·해안 45, 지형 2, 중첩 2, 표식 2로 보류했다. 절벽 정정의 방향과 실제 배치는 정식 미승인이다. 다음 검토는 배치 지명·선택·반경·분할 조건이다."
+}

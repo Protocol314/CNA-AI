@@ -28,6 +28,7 @@ _MODULES = (
     "gate",
     "siting",
     "junctions",
+    "passages",
 )
 
 
