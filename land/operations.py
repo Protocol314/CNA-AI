@@ -314,9 +314,16 @@ def _opponents(s,declared):
 
 def _fight(s, a, d, roll):
     cfg = s["config"]["spec"]["combat"]
-    t = s["turn"]
     b = battle_link.duel(a,d,s["positions"],s["stats"],cfg["tables"])
     result = battle_link.resolve(b,roll)
+    _post_duel(s,a,d,result)
+    _after(s,True)
+    probe(s)
+
+
+def _post_duel(s,a,d,result):
+    cfg = s["config"]["spec"]["combat"]
+    t = s["turn"]
     report = result["report"]
     s["battle"] = report
     require(not result["reason"],result["reason"])
@@ -343,8 +350,6 @@ def _fight(s, a, d, roll):
     s["fought"] = sorted(set(s["fought"]) | {a,d})
     s["participated"] = sorted(set(s["participated"]) | {t["active"]})
     s["pending"] = []
-    _after(s,True)
-    probe(s)
 
 
 def _handoff(s,actor):

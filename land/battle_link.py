@@ -123,9 +123,12 @@ def remaining(maximum, before, due):
     return after
 
 
-def _project(s, actors):
+def _project(s, actors, *, steps=None):
     result, diff, table = s["result"], s["differential"], s["tables"]["close"]
-    require(not result["retreat"], "UNRESOLVED_BC_RETREAT")
+    if steps is None:
+        require(not result["retreat"], "UNRESOLVED_BC_RETREAT")
+        steps = 0
+    require(integer(steps) and steps <= result["retreat"], "BT_DISTANCE")
     require(not result["capt_a"] and not result["capt_d"], "UNRESOLVED_BC_CAPTIVES")
     require(type(diff["final"]) is int, "UNRESOLVED_BC_DEFENSE_COST")
     require(integer(table.get("overrun_start"), 1) and table["overrun_start"] <= len(table["columns"])
@@ -138,7 +141,7 @@ def _project(s, actors):
     roles = dict(zip(SIDES, actors, strict=True))
     committed = {r: s["units"][key]["steps"] for r, key in roles.items()}
     ledger = dict(units={r: dict(side=r) for r in roles}, result=result,
-                  differential=diff, capture_dice={}, steps=0,
+                  differential=diff, capture_dice={}, steps=steps,
                   assignments=[[r, "target", "CLOSE", committed[r]] for r in roles])
     due = {r: _damage.owed(ledger, r, table)[0] for r in roles}
     losses, penalties = {}, {}
@@ -149,23 +152,27 @@ def _project(s, actors):
     return losses, penalties
 
 
+def projection(s, actors, commands, *, steps=None):
+    losses, penalties = _project(s, actors, steps=steps)
+    report = dict(phase="DONE", commands=commands, attacker=actors[0], defender=actors[1],
+                  active=s["active"], points=s["points"], result=s["result"],
+                  differential=s["differential"], penalty=penalties)
+    canonical(report)
+    return dict(report=report, losses=losses, engaged=s["result"]["engaged"], reason="")
+
+
 def resolve(battle, roll):
     """Apply legal full-close commands on a private copy. Keep dice in the host."""
     s, commands = deepcopy(battle), []
     try:
         actors = _actors(s)
         _fight(s, actors, roll, commands)
-        losses, penalties = _project(s, actors)
+        return projection(s, actors, commands)
     except ValueError as exc:
         if not str(exc).startswith("UNRESOLVED_"):
             raise
         report = dict(phase="BLOCKED", commands=commands, reason=str(exc))
         return dict(report=report, losses={}, engaged=False, reason=str(exc))
-    report = dict(phase="DONE", commands=commands, attacker=actors[0], defender=actors[1],
-                  active=s["active"], points=s["points"], result=s["result"],
-                  differential=s["differential"], penalty=penalties)
-    canonical(report)
-    return dict(report=report, losses=losses, engaged=s["result"]["engaged"], reason="")
 
 
 def charges(report, rates):

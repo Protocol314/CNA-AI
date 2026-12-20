@@ -52,7 +52,8 @@ def _draft(s, uid, *, reaction):
     require(not reaction or p["motor"] and uid in s["responsible"], "ILLEGAL_BC_REACTION")
     _,spec = _parts(s)
     return column.opening(**_grid(s),side=p["side"],movers=[uid],
-                          reach=spec["reach"],reaction=reaction)
+                          reach=spec["reach"],reaction=reaction,
+                          vacated=[] if reaction else s.get("vacated",[]))
 
 
 def _travel(s, draft, uid, steps, reaction):

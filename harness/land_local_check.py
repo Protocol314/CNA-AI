@@ -38,6 +38,7 @@ _MODULES = (
     "season_clock",
     "absence",
     "relief",
+    "fallback",
 )
 
 

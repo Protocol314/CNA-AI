@@ -1,0 +1,52 @@
+{
+  "added_tests": [
+    "tests_land.test_fallback.FallbackTests.test_block_without_certified_direction_and_retain_roll",
+    "tests_land.test_fallback.FallbackTests.test_defender_alone_chooses_on_the_same_clock",
+    "tests_land.test_fallback.FallbackTests.test_exact_charges_losses_and_direct_recovery_once",
+    "tests_land.test_fallback.FallbackTests.test_intermediate_automatic_claim_cannot_be_overrun",
+    "tests_land.test_fallback.FallbackTests.test_invalid_supply_or_tampered_opening",
+    "tests_land.test_fallback.FallbackTests.test_no_direction_across_unconnected_sheets_or_missing_links",
+    "tests_land.test_fallback.FallbackTests.test_no_fake_destinations_or_replayed_turns",
+    "tests_land.test_fallback.FallbackTests.test_nonretreat_default_remains_playable",
+    "tests_land.test_fallback.FallbackTests.test_partial_path_and_unsupported_size_not_silently_lost",
+    "tests_land.test_fallback.FallbackTests.test_refusal_with_aggregate_rounding_and_no_vacancy",
+    "tests_land.test_fallback.FallbackTests.test_reoccupation_consumes_special_entry",
+    "tests_land.test_fallback.FallbackTests.test_retained_spend_and_second_handoff",
+    "tests_land.test_fallback.FallbackTests.test_reversed_sides_and_nearest_destination",
+    "tests_land.test_fallback.FallbackTests.test_separate_chart_reader_enforces_actual_distance",
+    "tests_land.test_fallback.FallbackTests.test_three_steps_and_cp_overage"
+  ],
+  "files": {
+    "harness/land_fallback.py": "0a9aebc656a64c7cccc70f7f35c045fb53aeb84e648041955aedf74ab7af0078",
+    "harness/land_local_check.py": "aa2b9ab9c189376220f8c5f6b9cc659819b96bcf4fb8744cd321cb23465da6e2",
+    "land/REVIEW.md": "584bec234513e7a8462db4f6ce6a0a9aa8d9f0df5171bd57f3046bf56c006e5b",
+    "land/battle_link.py": "463d79a2770fecc33215b24c67c7c64a32f66610810eb3641260b4490580a985",
+    "land/engine.py": "565ac621947094a502f255210690c63363203c2f8c7d1135997c555d47dedb44",
+    "land/fallback.py": "4cd54a863d6926876446195b2688b1086dc100f6695866a8336be9037d1c76b2",
+    "land/maneuver.py": "877773e32bd00cda076da1aa643be4ffa98be7c044bb6ae3a320a73e8fc9e218",
+    "land/operations.py": "2a9d4f7baa6c038b9f91acd4500b90a6e0398c0b04b0ced4fd854050e1a826b0",
+    "land/replay_duel.py": "5af64c5df8286dc6bd28f9a91b0c643cbe8f6f23f593bc73183c902c091acc8e",
+    "tests_land/test_fallback.py": "3a0978004c5d48161fc527002618cec5c7503010d5c2ffceba5802cc82c3ba29"
+  },
+  "local": {
+    "anchor": "0a86f41b4fee7589741803cfdced49f893b577d53616819310dd140df31ac824",
+    "blocked": 1,
+    "branches": 3,
+    "commands": 137,
+    "complete": 11,
+    "independently_priced": 2,
+    "prior": 10,
+    "strict_grants": 0,
+    "unchanged": 9
+  },
+  "passing": 841,
+  "previous": "96ad5d76c0d6c608328c487565230f1425da3eb0af885cac6d55d7b4625648b6",
+  "refs": "§§6.14~26, 8.64~67, 9.26·35, 10.23~26, 15.82~87, E·I·K·U, BC·BF, ADR BT-01",
+  "result": "BC 10건의 명령과 난수 대조에서 기존 마감 9건의 상태가 일치했다. 중단 1건의 동일 전투에 새 가정을 붙여 전 거리 이동과 잔류를 각각 정산하고 양측 인계까지 마쳤다. 기준점 없는 대조군은 중단했다. 12개 기록의 137개 명령과 §5 경유를 확인했다.",
+  "review": "독립 판독과 별도 손실·접촉·지출 검산을 거쳤다. 독립 검토로 드러난 이동 도중 자동 승리 누락, 연결 없는 도엽·기준점 문제, 중단 판정 사본 누락을 수정했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-BT",
+  "strict": "BLOCKED",
+  "title": "강제 후퇴·잔류와 양측 작전 인계 재검증",
+  "unresolved": "원래 표본의 보급 방향은 미확인이다. 새 2건은 합성 기준점을 사용한 개발 시험이다. 포로·규모 변경·복합 회랑 등은 미승인이다. 다음은 전투 전 후퇴 창과 재배정이다."
+}

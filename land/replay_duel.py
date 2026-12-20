@@ -141,7 +141,7 @@ def _charge(rates, differential, a, d):
     return {a:attack, d:upper if differential > threshold else lower}
 
 
-def _adjudicate(s, a, d, dice):
+def _adjudicate(s, a, d, dice, steps):
     pieces, stats = _participants(s, a, d)
     contract = s["config"]["spec"]["combat"]
     chart = contract["tables"]["close"]
@@ -175,8 +175,13 @@ def _adjudicate(s, a, d, dice):
     withdrawals = sum(sum(defense) in group for group in row["retreat"])
     if withdrawals > 1:
         return blocked("UNRESOLVED_RETREAT")
-    if withdrawals:
+    if withdrawals and steps is None:
         return blocked("UNRESOLVED_BC_RETREAT")
+    distance = sum(n for n,group in enumerate(row["retreat"],1) if sum(defense) in group)
+    extra = 0
+    if steps is not None:
+        _check(_whole(steps) <= distance and distance > 0)
+        extra = (distance-steps)*_whole(chart["refused_percent"])
     if sum(attack) in row["capt_a"] or sum(defense) in row["capt_d"]:
         return blocked("UNRESOLVED_BC_CAPTIVES")
     if diff["final"] is None:
@@ -185,20 +190,22 @@ def _adjudicate(s, a, d, dice):
     threshold = _whole(chart["dp_percent"], 1)
     dp = _whole(chart["dp"], 1)
     _check(barrier <= len(chart["columns"]) and threshold <= 100)
-    engaged = sum(attack) in row["engage"]
+    engaged = not withdrawals and sum(attack) in row["engage"]
     losses, penalty = {}, {}
-    for k, percent in ((a,p), (d,q)):
+    for k, percent in ((a,p), (d,q+extra)):
         committed = stats[k]["toe"]
         removed, remainder = divmod(committed * percent, 100)
         if remainder and (k == a or diff["column"] >= barrier):
             removed += 1
+        if removed > committed:
+            return blocked("UNRESOLVED_LOSS_CEILING")
         if removed == committed:
             return blocked("UNRESOLVED_BC_ELIMINATED")
         if committed - removed < (stats[k]["maximum"] + 1)//2:
             return blocked("UNRESOLVED_BC_SIZE")
         losses[k] = removed
         penalty[k] = dp if (100 * removed)//committed >= threshold else 0
-    result = dict(loss_a=p, loss_d=q, capt_a=False, capt_d=False, engaged=engaged, retreat=0)
+    result = dict(loss_a=p, loss_d=q, capt_a=False, capt_d=False, engaged=engaged, retreat=distance)
     report = dict(phase="DONE", commands=orders, attacker=a, defender=d, active=pieces[a]["side"],
                   points={pieces[k]["side"]:power[k] for k in (a,d)}, result=result,
                   differential=diff, penalty=penalty)
@@ -206,9 +213,9 @@ def _adjudicate(s, a, d, dice):
                 engaged=engaged, reason="")
 
 
-def resolve(s, a, d, dice):
-    """Verify a single BC duel. Unsupported profiles or malformed evidence fail closed."""
+def resolve(s, a, d, dice, *, steps=None):
+    """Verify a BC duel, or recompute BT losses for a separately verified route."""
     try:
-        return _adjudicate(s, a, d, dice)
+        return _adjudicate(s, a, d, dice, steps)
     except (KeyError, IndexError, TypeError, AttributeError) as exc:
         raise ValueError("BF_DUEL_SCHEMA") from exc
