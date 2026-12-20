@@ -11,6 +11,7 @@ from copy import deepcopy
 from .kernel import canonical, integer, require, token
 
 name = "AG/rail-v1"
+empty_at_start = ("done", "trips")
 
 
 def _empty(line):
@@ -47,6 +48,8 @@ def _travel(line, a, b):
 
 
 def validate(s):
+    require(type(s) is dict and s.keys() == {"line","closed","hostile","zones","cut",
+            "capacity","riders","limits","trips","done","origins","loads"}, "AG_RAIL_SCHEMA")
     line, riders, limits = s["line"], s["riders"], s["limits"]
     require(type(line) is list and len(line) >= 2 and all(token(h) for h in line)
             and len(set(line)) == len(line) and integer(s["capacity"], 1)

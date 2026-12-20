@@ -25,6 +25,7 @@ _MODULES = (
     "campaign",
     "short",
     "coverage",
+    "gate",
 )
 
 

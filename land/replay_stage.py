@@ -266,20 +266,26 @@ def _step(s,e):
         terminal(s)
 
 
-def review(bundle, *, expected):
+def review(bundle, *, expected, with_path=False):
     """Recalculate every state. Unsupported domains and commands fail closed."""
     try:
         data = deepcopy(bundle)
         receipt = audit(data,expected=expected)
         s = build(data["domain"],data["start"])
+        need(type(with_path) is bool,"PATH_FLAG")
+        path = list(s["via"]) if with_path else None
         seals = []
         for event in data["record"]["events"]:
             closed = s.get("completed",0)
             _step(s,event)
             need(_digest(s) == event["after"],"AFTER_"+str(event["version"]))
+            if with_path:
+                path.extend(s["via"])
             if closed != s.get("completed",0):
                 seals.append(s["last"])
         need(_digest(s) == receipt["final"],"FINAL")
+        if with_path:
+            receipt["path"] = path
         return receipt | dict(status=s["status"],reason=s["reason"],terminal=s["terminal"],
                  boundary=s.get("terminal_event"),assessment=s.get("assessment"),
                  seals=_digest(seals),stages=len(seals),at=s["date"],

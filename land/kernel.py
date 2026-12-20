@@ -62,7 +62,7 @@ class Session:
     """The host alone may read state or record. Players use observe/candidates/submit."""
 
     def __init__(self, domain, initial, seed=0, *, profile="DEV-LAND"):
-        require(profile == "DEV-LAND", "STRICT_BLOCKED")
+        require(type(profile) is str and profile == "DEV-LAND", "STRICT_BLOCKED")
         require(integer(seed) and seed < 2**63, "SEED")
         self._lock = RLock()
         # JSON has no shared references. Initial state must have exactly the
@@ -71,6 +71,8 @@ class Session:
         self._events, self._ids, self._index = [], set(), 0
         self._root = self._tip = digest([profile, domain.name, seed, self._state])
         domain.validate(self._state)
+        for key in getattr(domain, "empty_at_start", ()):
+            require(not self._state[key], "REPLAY_ONLY")
         # A continuation of a clocked slice must use replay, with all receipts.
         if hasattr(domain, "validate_initial"):
             domain.validate_initial(self._state)

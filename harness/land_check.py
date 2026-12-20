@@ -51,6 +51,9 @@ def verify():
         check(report["previous"] == last, "evidence chain " + step)
         last = sha(path)
         check(report["strict"] == "BLOCKED" and report["scope"] == "DEV-LAND", "profile")
+        if step == "BG":
+            from harness.land_gate import sealed
+            sealed(report["local"])
         ids = report["added_tests"]
         check(ids and not seen.intersection(ids) and len(ids) == len(set(ids)), "test registry")
         seen.update(ids)

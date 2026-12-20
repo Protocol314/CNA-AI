@@ -46,6 +46,11 @@ class Engine:
     def integrated(self):
         return self._domain in _LINKED
 
+    def disposition(self):
+        """Host-only development scope. Integration never confers eligibility."""
+        from .qualification import assess
+        return assess(self._domain.name,self.state)
+
     def observe(self, actor):
         return self._session.observe(actor)
 
