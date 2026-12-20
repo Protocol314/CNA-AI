@@ -21,6 +21,7 @@ _MODULES = (
     "training", "calendar", "landings", "build", "fields", "raids",
     "weather", "borders", "muster", "rulings", "scenarios", "initial",
     "victory",
+    "operations",
 )
 
 

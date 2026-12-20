@@ -1,0 +1,75 @@
+"""Host entry point for integrated land play and isolated adjudication fixtures.
+
+The package name is a closed registry key. A checkpoint is private. Its
+external digest must be obtained from an independent trusted manifest.
+"""
+import json
+from types import MappingProxyType
+
+from . import (calendar, column, convoys, custody, deployment, encounter, fleet, initial,
+               maintenance, minefield, objectives, orders, organization, patrol, portage,
+               raiders, rail, refit, remount, salvage, short_orders, terrain, theater,
+               transit, weather, works, workshop, operations, recommission)
+from .kernel import Session, canonical, digest, replay, require, token
+
+_COMPONENTS = (calendar, column, convoys, custody, deployment, encounter, fleet, initial,
+               maintenance, minefield, objectives, orders, organization, patrol, portage,
+               raiders, rail, refit, remount, salvage, short_orders, terrain, theater,
+               transit, weather, works, workshop)
+_LINKED = (operations, recommission)
+_REGISTRY = MappingProxyType({x.name:x for x in _COMPONENTS+_LINKED})
+require(len(_REGISTRY) == len(_COMPONENTS)+len(_LINKED), "DUPLICATE_COMPONENT")
+
+
+def packages():
+    return sorted(_REGISTRY)
+
+
+class Engine:
+    """Players receive only observe, candidates and submit through the host."""
+
+    def __init__(self, domain, start, seed, *, profile="DEV-LAND"):
+        require(token(domain) and domain in _REGISTRY, "UNKNOWN_PACKAGE")
+        self._source = canonical(dict(domain=domain,start=start,seed=seed,profile=profile))
+        self._domain = _REGISTRY[domain]
+        self._session = Session(self._domain,start,seed,profile=profile)
+
+    @property
+    def state(self):
+        return self._session.state
+
+    @property
+    def version(self):
+        return self._session.version
+
+    @property
+    def integrated(self):
+        return self._domain in _LINKED
+
+    def observe(self, actor):
+        return self._session.observe(actor)
+
+    def candidates(self, actor):
+        return self._session.candidates(actor)
+
+    def submit(self, uid, version, actor, action, args):
+        return self._session.submit(uid,version,actor,action,args)
+
+    def record(self):
+        return self._session.record()
+
+    def checkpoint(self):
+        return json.loads(self._source) | {"record":self.record()}
+
+
+def restore(bundle, *, expected):
+    frozen = json.loads(canonical(bundle))
+    require(type(frozen) is dict and frozen.keys() == {"domain","start","seed","profile","record"}
+            and digest(frozen) == expected, "LAND_MANIFEST")
+    record = frozen.pop("record")
+    try:
+        game = Engine(**frozen)
+        game._session = replay(game._domain,frozen["start"],frozen["seed"],record)
+    except (TypeError,KeyError,AttributeError,IndexError) as exc:
+        raise ValueError("LAND_REPLAY_SCHEMA") from exc
+    return game
