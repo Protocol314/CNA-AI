@@ -6,7 +6,7 @@ from tempfile import TemporaryDirectory
 import unittest
 from unittest.mock import patch
 
-from land.ac_bridge import _project, repairs
+from land.ac_bridge import _project, repairs, _remaining
 
 
 def seal(row):
@@ -38,6 +38,13 @@ def sample():
 
 
 class ACBridge(unittest.TestCase):
+    def test_repaired_points_leave_their_marker(self):
+        row = sample()
+        self.assertEqual(_remaining(row), [["m0", "CW", "test", 2]])
+        row["state"]["repair"]["fixed"]["0"] += 1
+        with self.assertRaises(ValueError):
+            _remaining(seal(row))
+
     def test_balance_does_not_automatically_assign(self):
         row = sample()
         self.assertEqual(_project(row), dict(

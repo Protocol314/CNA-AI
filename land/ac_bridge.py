@@ -101,7 +101,19 @@ def _project(episode):
                 initial=stock["initial"], cohesion=line["cohesion"], parent=episode["hash"])
 
 
-def repairs(root: Path) -> dict[str, dict]:
+def _remaining(episode):
+    row = _project(episode)
+    state = episode["state"]
+    survivors = []
+    for i, marker in enumerate(state["recovery"]["markers"]):
+        count = marker["amount"] - state["repair"]["fixed"].get(str(i), 0)
+        if count:
+            survivors.append([f"m{i}", marker["owner"], marker["at"], count])
+    _require(sum(m[-1] for m in survivors) == row["broken"])
+    return survivors
+
+
+def _read_orders(root, projection):
     """Return all AC episodes with repair orders, including failed attempts.
 
     Only the manifest and its pinned episode files are needed. A caller cannot
@@ -121,6 +133,14 @@ def repairs(root: Path) -> dict[str, dict]:
             _require(key not in seen and e["parent"] == manifest["parent"])
             seen.add(key)
             if e["state"]["repair"]["orders"]:
-                result[key] = _project(e)
+                result[key] = projection(e)
     _require(len(seen) == manifest["rows"]["episodes"] and len(result) == 10)
     return result
+
+
+def repairs(root: Path) -> dict[str, dict]:
+    return _read_orders(root, _project)
+
+
+def remnants(root: Path) -> dict[str, list]:
+    return _read_orders(root, _remaining)

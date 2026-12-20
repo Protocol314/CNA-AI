@@ -88,7 +88,12 @@ class Session:
     def candidates(self, actor):
         with self._lock:
             require(actor in SIDES, "SIDE")
-            return [[op, deepcopy(args)] for op, args in self._domain.choices(self.state, actor)]
+            menu = []
+            for op, args in self._domain.choices(self.state, actor):
+                require(token(op) and type(args) is list, "ORDER")
+                require(len(canonical([op, args])) <= 8192, "ORDER_SIZE")
+                menu.append([op, deepcopy(args)])
+            return menu
 
     def submit(self, uid, version, actor, action, args):
         with self._lock:

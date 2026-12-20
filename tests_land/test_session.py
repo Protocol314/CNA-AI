@@ -84,6 +84,15 @@ class WriterTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             Session(Die, self.state, profile="FULL-STRICT")
 
+    def test_no_menu_that_cannot_be_submitted(self):
+        class LongRoute(Die):
+            @staticmethod
+            def choices(s, actor):
+                yield "ROUTE", ["x" * 95] * 96
+
+        with self.assertRaisesRegex(ValueError, "ORDER_SIZE"):
+            Session(LongRoute, self.state).candidates("AX")
+
     def test_caller_cannot_rewrite_order_during_apply(self):
         data = [1]
 
