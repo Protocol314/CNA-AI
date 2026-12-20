@@ -28,7 +28,7 @@ def _band(rows, point, code):
     return match
 
 
-def barrage(table, raw, dice):
+def barrage(table, raw, dice, *, shift=0):
     """P2-D's line-target bands only. No extrapolation or fractional column."""
     pair = _pair(table, raw, dice)
     require(table.get("target", "line") == "line" and
@@ -37,6 +37,10 @@ def barrage(table, raw, dice):
     power, remainder = divmod(raw, table["divisor"])
     require(not remainder, "UNRESOLVED_BARRAGE_POWER")
     i = _band(table.get("columns"), power, "UNRESOLVED_BARRAGE_POWER")
+    require(type(shift) is int and shift <= 0, "AT_BARRAGE_SHIFT")
+    i += shift
+    if i < 0:
+        return "NONE"
     rows = table["columns"][i][2]
     j = _band(rows, pair, "UNRESOLVED_BARRAGE_CELL")
     result = rows[j][2]
@@ -44,7 +48,7 @@ def barrage(table, raw, dice):
     return result
 
 
-def anti(table, raw, dice, phasing):
+def anti(table, raw, dice, phasing, *, shift=0):
     """P2-E ordered anti-armour lookup. Preserve the disputed low-strength gap."""
     pair = _pair(table, raw, dice)
     require(type(phasing) is bool, "AK_PHASING")
@@ -64,7 +68,9 @@ def anti(table, raw, dice, phasing):
     require(type(cells) is list and cells and all(
         type(row[2]) is list and len(row[2]) == len(cells) for row in rows),
         "UNRESOLVED_ANTI_COLUMNS")
-    loss = cells[min(actual, len(cells)-1)]
+    require(type(shift) is int and shift <= 0, "AT_ANTI_SHIFT")
+    require(not shift or actual < len(cells), "UNRESOLVED_AT_OVERFLOW_ORDER")
+    loss = cells[max(0, min(actual, len(cells)-1) + shift)]
     require(integer(loss), "UNRESOLVED_ANTI_CELL")
     return loss
 

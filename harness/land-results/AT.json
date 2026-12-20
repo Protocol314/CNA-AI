@@ -1,0 +1,42 @@
+{
+  "added_tests": [
+    "tests_land.test_defenses.DefenseTest.test_bad_and_unread",
+    "tests_land.test_defenses.DefenseTest.test_damage_sources",
+    "tests_land.test_defenses.DefenseTest.test_fort_engineer_and_armor",
+    "tests_land.test_defenses.DefenseTest.test_mine_once",
+    "tests_land.test_defenses.DefenseTest.test_mixed_and_disputed_table",
+    "tests_land.test_defenses.DefenseTest.test_target_alone_requires_a_reading",
+    "tests_land.test_minefield.Fields.test_clear_requires_whole_stationary_interval",
+    "tests_land.test_minefield.Fields.test_completed_work_becomes_marker",
+    "tests_land.test_minefield.Fields.test_escort_conflict_limit_and_release",
+    "tests_land.test_minefield.Fields.test_first_entry_reveals_later_unit_still_pays",
+    "tests_land.test_minefield.Fields.test_identification_handoff_and_ownership",
+    "tests_land.test_minefield.Fields.test_motor_decoy_held_and_reentry_forbidden",
+    "tests_land.test_minefield.Fields.test_separate_vehicle_exposure_and_loss",
+    "tests_land.test_minefield.Fields.test_shift_columns_independent_of_dice"
+  ],
+  "files": {
+    "harness/land_fields.py": "7a5015fa86a1cbbe61022460288a7381e6a8d8ff5bc8a4267c144a63e0ca9162",
+    "land/defenses.py": "85967e030f420f8b4dc1b336c12172ab8781c01adc25e7c3e43a64040267dab2",
+    "land/gunnery.py": "a037f6906d051303b7eb732473805ac5afec742edbc574c1c86221e4da2af466",
+    "land/minefield.py": "d74b9fdf77a0ea5ce0dd7db05338cd92acf9c7cb7f2898f56b883eab3c7cd87a",
+    "tests_land/test_defenses.py": "c6d05a5900780b40cc70fcd3a12ee0c0f6139d2b851c7a83d73ba1cd99432de0",
+    "tests_land/test_minefield.py": "e718775b1c70fc03bdcf433951c02f0a2a2f0468a86b16a8542a6b10a5139463"
+  },
+  "local": {
+    "anchor": "b8e158958642fb230bf752f9d5123c823f12d1ff63afd279dc4ed120780eb439",
+    "disputed": 1,
+    "moves": 192,
+    "shifted": 1728
+  },
+  "passing": 274,
+  "previous": "ece4c4a8eb10507fccf3c4fe5b89242595fe83c0f709bdc85e52512791b8ca13",
+  "refs": "Land §§8.37, 12.34, 14.33, 15.35, 23, 25, 26 및 지도 A 지형표 각주 12·13",
+  "result": "AS의 완공 표식에 AH의 평시 인접 이동비와 지뢰 비용을 합산했다. 비공개 지형표로 192회 이동·손실을 재생하고, 대장갑 전력 열을 보정한 1,728건을 별도 판독과 대조했다. 적격 공병의 전 구간 잔류와 무지출 증거가 있을 때만 제거한다.",
+  "review": "첫 실행의 모듈 경로와 두 주사위 쌍을 한 행으로 묶는 대조 인덱스를 고쳤다. 독립 검토로 표식 공개 상태 인계, 진영 검사, 표적만 지뢰인 대장갑 보정의 누락된 보류 조건을 재현해 수정했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-AT",
+  "strict": "BLOCKED",
+  "title": "요새 방어와 지뢰 진입·정체 공개·제거",
+  "unresolved": "적 지뢰 공병 비용, 가짜 표식의 차량 손실·제거 시점, 2급 요새 근접전, 일부 출발지만 지뢰인 경우, 모래 지형 대응은 UNRESOLVED다. 마지막 이동 구간과 단계가 함께 끝나는 개발 사례로 한정하고, 초과 지출 회계와 복합 지형은 분리했다."
+}
