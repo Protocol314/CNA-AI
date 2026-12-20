@@ -1,0 +1,53 @@
+{
+  "added_tests": [
+    "tests_land.test_calendar.Calendar.test_integration_no_cyclic_attachment_or_overdrawn_stock",
+    "tests_land.test_calendar.Calendar.test_missing_deadline_is_not_return_authority",
+    "tests_land.test_calendar.Calendar.test_no_space_and_no_inference",
+    "tests_land.test_calendar.Calendar.test_reject_invalid_predecessor_or_duplicate_id",
+    "tests_land.test_calendar.Calendar.test_return_only_after_verified_departure",
+    "tests_land.test_calendar.Calendar.test_substitute_does_not_restore_other_id",
+    "tests_land.test_calendar.Calendar.test_supply_stock_controls_entry_and_category",
+    "tests_land.test_schedule.ScheduleTest.test_cross_references_and_approval",
+    "tests_land.test_schedule.ScheduleTest.test_excluded_mention_must_not_gain_an_event",
+    "tests_land.test_schedule.ScheduleTest.test_groups_are_context_only",
+    "tests_land.test_schedule.ScheduleTest.test_nonarrival_roles",
+    "tests_land.test_schedule.ScheduleTest.test_origin_exception_and_rebound",
+    "tests_land.test_schedule.ScheduleTest.test_sorted_held_and_copied",
+    "tests_land.test_schedule.ScheduleTest.test_unreferenced_and_incomplete_inputs_fail_closed"
+  ],
+  "files": {
+    "harness/land_calendar.py": "d7d6bfba1c5618b57986ad6ef04fc1e2aa1c5f12c7b256c7df1dd107b3cd686f",
+    "land/calendar.py": "bfd64c0aa7e6e53cb578629f947526990b2a4e01bd191dea3c43d9d48fbef8a5",
+    "land/refit.py": "9453486828f4f9cbd6866d59eb6084e42ee1ab6ba1a72a5f2328f9dcc8b46b25",
+    "land/schedule.py": "1248dbb48cc4483fd27c6dcc3b3a01a95953103c281cffa1b993b71590aba705",
+    "tests_land/test_calendar.py": "592da397c418e16e4b29898d73535699126ba3aef1e1d4b49d22560610479c36",
+    "tests_land/test_schedule.py": "5d5183bb83ef98870975ae478aa6dfd3ede2b1ef0bd82f17fecbe5010d581093"
+  },
+  "local": {
+    "anchor": "92edc0c3b92f2e89c897144cb5b917bcb99fca77d216ec1e8ff7f1ac13385448",
+    "conditional": 8,
+    "counts": {
+      "arrive": 367,
+      "attach": 15,
+      "initial": 82,
+      "replace": 2,
+      "return": 21,
+      "withdraw": 38
+    },
+    "keyed": 397,
+    "other_returns": 13,
+    "replays": 16,
+    "subjects": 1105,
+    "uncertain": 1
+  },
+  "passing": 227,
+  "previous": "fe68d0dbf713d70399ac54cb985337b6917affc4eafb8215ea4fbe51f2d94b85",
+  "refs": "Land §§4·20, P1-R12~13 H02, P2-AP",
+  "result": "비공개 일정 525건을 개체 1,105건·문맥 315행·언급 576건과 양방향 대조했다. 고유 시작 397건에서 실물 후보 1건이 남았다. 복귀 21건 중 직접 동일 ID와 선행 철수가 있는 8건은 실제 시점·ID에 합성 위치와 전력을 붙여 두 경로씩 16회 재생했다.",
+  "review": "원천 필드 누락의 비정상 예외를 수정했다. 독립 검토 후 보충점의 적 점유·적재량·병종을 검사하고 철수 후 재지정을 강제했다. AP의 초과 지출 초기화·소속과 배속 순환을 막았다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-AQ",
+  "strict": "BLOCKED",
+  "title": "양측 증원·보충·철수·복귀 일정과 개체 이력 연결",
+  "unresolved": "주소가 승인된 단일 개체의 일정과 보충점 인계만 실행한다. 나머지 복귀 13건·본부·집단 제외와 최저 전력 예외는 UNRESOLVED다. 후보 원본의 적용 상태는 바꾸지 않았다."
+}

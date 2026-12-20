@@ -28,6 +28,12 @@ def opening(units, points, rules, actor, schools):
     for plan in schools.values():
         require(all(token(k) and type(v) is str for k, v in plan.items()), "AP_ENROLLMENT")
     for k, u in units.items():
+        for relation in ("assigned", "attached"):
+            node, seen = k, set()
+            while node is not None:
+                require(node in units and node not in seen, "AQ_ATTACHMENT_CHAIN")
+                seen.add(node)
+                node = units[node].get(relation)
         require(u["kind"] in _ACCEPTS and u.get("attached") != k and u.get("assigned") != k
                 and type(u.get("withdrawn", False)) is bool,
                 "AP_KIND")
@@ -74,6 +80,7 @@ def _post(s, k, count, rebuild):
     rules, units = s["rules"], s["units"]
     j = p["to"]
     u = units[j]
+    require(accounts._cost(p["spent"]) <= u["cpa"], "UNRESOLVED_AQ_POINT_COLLAPSE")
     require(p["kind"] == _ACCEPTS[u["kind"]] and p["at"] == u["at"] and p["trained"]
             and p["count"] >= count and not u["training"], "AP_UNAVAILABLE")
     if rebuild:
@@ -105,11 +112,15 @@ def _post(s, k, count, rebuild):
 def choices(s, actor):
     if s["phase"] != "ORG" or actor != s["actor"]:
         return
+    if any(accounts._cost(p["spent"]) > s["units"][p["to"]]["cpa"] for p in s["points"].values()):
+        yield "HOLD", []
+        return
     for k, p in sorted(s["points"].items()):
         u = s["units"][p["to"]]
-        if u.get("withdrawn") or not u["steps"] and u["kind"] != "hq":
+        if u.get("withdrawn") or not u["steps"] and (u["kind"] != "hq" or not _eligible(s, p["to"], u)):
             targets = [j for j, v in sorted(s["units"].items()) if v["steps"]
-                       and not v.get("withdrawn") and _ACCEPTS[v["kind"]] == p["kind"]]
+                       and not v.get("withdrawn") and _ACCEPTS[v["kind"]] == p["kind"]
+                       and accounts._cost(p["spent"]) <= v["cpa"]]
             if not targets:
                 yield "HOLD", []
             for j in targets:
