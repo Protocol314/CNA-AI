@@ -37,6 +37,7 @@ _MODULES = (
     "editions",
     "season_clock",
     "absence",
+    "relief",
 )
 
 

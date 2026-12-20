@@ -1,0 +1,57 @@
+{
+  "added_tests": [
+    "tests_land.test_relief.ReliefTests.test_air_and_coast_cannot_replace_ground_or_deny_claim",
+    "tests_land.test_relief.ReliefTests.test_bad_or_extraneous_tariffs",
+    "tests_land.test_relief.ReliefTests.test_best_dump_can_change",
+    "tests_land.test_relief.ReliefTests.test_cannot_move_goal_or_change_scale",
+    "tests_land.test_relief.ReliefTests.test_complete_gt_may_not_cross_turn",
+    "tests_land.test_relief.ReliefTests.test_cyclic_networks_against_separate_distance_matrices",
+    "tests_land.test_relief.ReliefTests.test_first_claim_is_absorbing",
+    "tests_land.test_relief.ReliefTests.test_identical_outcome_with_different_best_eligible_costs",
+    "tests_land.test_relief.ReliefTests.test_incomplete_history_cannot_establish_occupation",
+    "tests_land.test_relief.ReliefTests.test_os3_opening_or_last_change_is_still_pre_close",
+    "tests_land.test_relief.ReliefTests.test_post_terminal_corruption_and_wrong_seal",
+    "tests_land.test_relief.ReliefTests.test_reachable_witness_with_alternate_base",
+    "tests_land.test_relief.ReliefTests.test_reoccupied_after_one_gap",
+    "tests_land.test_relief.ReliefTests.test_reversed_supply_is_not_usable",
+    "tests_land.test_relief.ReliefTests.test_simultaneous_replacement",
+    "tests_land.test_relief.ReliefTests.test_site_inventory_and_allegiance_stay_bound",
+    "tests_land.test_relief.ReliefTests.test_threshold_inclusive_and_ambiguous_outcome",
+    "tests_land.test_relief.ReliefTests.test_tie_at_final_change_never_grants",
+    "tests_land.test_relief.ReliefTests.test_uncertain_price_irrelevant_if_bound_already_exceeded",
+    "tests_land.test_relief.ReliefTests.test_unknown_is_not_a_free_connection"
+  ],
+  "files": {
+    "harness/land_local_check.py": "144869632ef6addec2156e390ec4ffaf059b71d74765162d532e070d8abd626b",
+    "harness/land_relief.py": "5183733df3d322ff537f737c1c5f54a4361c4ba9ab014366a688beae8bf4090c",
+    "land/REVIEW.md": "a120b1443237a8f26618759299d67f4057956a4ffd20fa49008562c9f97497bb",
+    "land/relief.py": "7319bda93eb74b3e34b68c61e7089a18a0b23a37a1acf0dcf992bfa69c2377d0",
+    "tests_land/test_relief.py": "e593f74de110cc88b9b6b08a9771ca070be65e088fd84952c0224a54fa4e6d13"
+  },
+  "local": {
+    "actual_routes": 0,
+    "anchor": "1c90177e1348f0d3ac62c4886464b03c4bf7ce7c5a81f7f4a743b55708a44349",
+    "distinct": 7,
+    "gaps": 21,
+    "illegal": 72,
+    "quoted": 292,
+    "strict_grants": 0,
+    "thresholds": {
+      "AX": 21,
+      "CONTINUE": 42,
+      "CW": 21,
+      "UNRESOLVED": 42
+    },
+    "unpriced": 102
+  },
+  "passing": 826,
+  "previous": "5556a0d1cd17fdcd241e291f1b94cfea3e8a7b0b0ba161a415c5b5aa98584d49",
+  "refs": "§§64.71~72, P0 D15, H04, BB·BI·BJ, ADR BS-01",
+  "result": "인접 구간 방향·방식의 고유 조합 466개 중 소형 트럭 비용 292개, 통행 불가 72개, 미확정 102개를 확인했다. 서로 다른 비용 7종과 합성 연결 구간으로 시험한 경계 126건에서 해석에 따라 바뀌는 42건은 보류했다. 21개 점유 공백을 검출했다.",
+  "review": "독립 합성망 350개와 공개 순환망 64개의 경로 검산이 일치했다. 독립 검토에서 발견한 OS3 시작과 GT 마감의 합산 오류, 지점 목록과 진영 변경을 수정했다. 최초 집계 상수 오기 476은 고유 조합 대조 후 466으로 수정했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-BS",
+  "strict": "BLOCKED",
+  "title": "자동 승리의 보급 경로 범위와 최초 판정",
+  "unresolved": "실제 보급망을 복원하지 않았다. H04·D15 정식 승인과 비용 합산 범위는 보류한다. 다음은 BC의 강제 후퇴 표본 재검증이다."
+}
