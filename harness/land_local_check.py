@@ -31,6 +31,7 @@ _MODULES = (
     "passages",
     "site_orders",
     "bindings",
+    "service",
 )
 
 

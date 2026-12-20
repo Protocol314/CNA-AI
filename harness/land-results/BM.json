@@ -1,0 +1,63 @@
+{
+  "added_tests": [
+    "tests_land.test_service.ServiceTests.test_alternate_faces_and_nomination",
+    "tests_land.test_service.ServiceTests.test_cross_group_ancestry",
+    "tests_land.test_service.ServiceTests.test_duplicate_face_or_bad_ancestry",
+    "tests_land.test_service.ServiceTests.test_earlier_losses_stay_out",
+    "tests_land.test_service.ServiceTests.test_earlier_return",
+    "tests_land.test_service.ServiceTests.test_excluded_tree_later_cycle",
+    "tests_land.test_service.ServiceTests.test_first_date_and_identity_hold",
+    "tests_land.test_service.ServiceTests.test_malformed_history_is_rejected",
+    "tests_land.test_service.ServiceTests.test_missed_deadline_and_ratio",
+    "tests_land.test_service.ServiceTests.test_missing_or_forged_facts",
+    "tests_land.test_service.ServiceTests.test_no_new_hq_from_later_group",
+    "tests_land.test_service.ServiceTests.test_not_yet_present_is_not_a_source",
+    "tests_land.test_service.ServiceTests.test_reordered_or_duplicate_events",
+    "tests_land.test_service.ServiceTests.test_replay_or_no_continuation",
+    "tests_land.test_service.ServiceTests.test_same_time_collision",
+    "tests_land.test_service.ServiceTests.test_sealed_facts",
+    "tests_land.test_service.ServiceTests.test_seat_and_clock",
+    "tests_land.test_service.ServiceTests.test_unrelated_or_future_source"
+  ],
+  "files": {
+    "harness/land_local_check.py": "dae1deb72e8fa1c08b9b58f31469347ae8f0d396c6b8ffd4bd917f4030943155",
+    "harness/land_service.py": "a83c40a4c333578c578996e13b5d2681ce14a76bb8f75b4f68d4999f1efd3867",
+    "land/REVIEW.md": "9cec9b9ee691621f14a0fd5516430a5480b0574eec35c7ecc19071a0cdf90887",
+    "land/engine.py": "64cf7bafc4d3435cec886341b576e7ca44dc685e3fb9b43974684b65e3f90a04",
+    "land/service.py": "099ba2ca6d522eed3f7f27462ba6b782c3c6d9e50dca77c5d705a99dc2e227e8",
+    "tests_land/test_service.py": "de2c2a1226409abf326dc4cd943d7c985b4d34b986a2f4107d32582f27068243"
+  },
+  "local": {
+    "activated": 0,
+    "adverse": {
+      "departed": 197,
+      "held": 3,
+      "linked": 21,
+      "lost": 2,
+      "outstanding": 100,
+      "returned": 97
+    },
+    "anchor": "2b6675ddb87794355dd025b561abcd2db2a434e03ac914bbcffd69820a07efe0",
+    "events": 59,
+    "regular": {
+      "departed": 201,
+      "held": 3,
+      "linked": 21,
+      "lost": 0,
+      "outstanding": 101,
+      "returned": 100
+    },
+    "trials": 2,
+    "units": 212
+  },
+  "passing": 725,
+  "previous": "d406f35a3cf720aee4a680e6b16ef894a4c89ba3db32d2be7a87708012a0ecc8",
+  "refs": "Land §§4.43a·20.8, §§62.31·63.31, 영연방 편제표·일정·정오표, AX·BL, ADR BM-01",
+  "result": "개체 후보 212개의 편제표 기준 소속을 고정하고 철수 38건과 복귀 21건을 두 번 재생했다. 정상 조건에서 이탈 201회와 복귀 100회·미복귀 101회가 일치했다. 기한과 전력 미달을 한 건씩 넣은 경우 이탈 197회, 복귀 97회, 미복귀 100회였다. 두 경우 모두 복귀 21건에 개체별 철수 근거가 있었다. 누락 본부 복귀를 만들지 않았고 앞서 복귀한 예하 부대와 재철수한 개체를 구별했다.",
+  "review": "독립 검산 125조합과 원본 표본의 철수별 집합 대조를 수행했다. 지명 부대의 제외 조건을 시험에 명시했다. 미등장 개체의 과거 철수 참조와 손상된 기록의 예외 형식을 고치고 재검증했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-BM",
+  "strict": "BLOCKED",
+  "title": "철수별 복귀 근거와 재철수",
+  "unresolved": "실물 이견 1개체의 대상 기록 3건을 각각 보류했다. 시험 지명, 충원 후 전력, 기한·장소 및 정적 소속을 실제 이력으로 승인하지 않는다. 다음은 소속 전환과 배속·감편이다."
+}
