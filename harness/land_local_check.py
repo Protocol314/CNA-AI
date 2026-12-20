@@ -30,6 +30,7 @@ _MODULES = (
     "junctions",
     "passages",
     "site_orders",
+    "bindings",
 )
 
 

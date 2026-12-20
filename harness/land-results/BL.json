@@ -1,0 +1,58 @@
+{
+  "added_tests": [
+    "tests_land.test_bindings.Bindings.test_all_shortlists_against_independent_pair_scores",
+    "tests_land.test_bindings.Bindings.test_bad_clock_and_false_integers_are_rejected",
+    "tests_land.test_bindings.Bindings.test_choice_requires_current_side_strength_kind_and_count",
+    "tests_land.test_bindings.Bindings.test_distinguish_same_number_other_arm_or_period",
+    "tests_land.test_bindings.Bindings.test_earlier_group_omission_is_not_a_withdrawal",
+    "tests_land.test_bindings.Bindings.test_explicit_typo_is_local_to_one_face",
+    "tests_land.test_bindings.Bindings.test_incompatible_shared_event_alias_and_group",
+    "tests_land.test_bindings.Bindings.test_live_evidence_and_owner_must_agree",
+    "tests_land.test_bindings.Bindings.test_living_assignments_override_reference_list",
+    "tests_land.test_bindings.Bindings.test_nested_assignment_cycle_cannot_supply_a_withdrawal",
+    "tests_land.test_bindings.Bindings.test_no_phantom_arrivals_or_invented_ordinal_links",
+    "tests_land.test_bindings.Bindings.test_no_reuse_or_dropped_pending",
+    "tests_land.test_bindings.Bindings.test_parent_date_is_not_an_individual_arrival",
+    "tests_land.test_bindings.Bindings.test_priority_ties_and_first_rejection_are_stable",
+    "tests_land.test_bindings.Bindings.test_repeated_withdrawal_does_not_imply_return",
+    "tests_land.test_bindings.Bindings.test_same_event_cannot_double_quota_or_mix_arrival_with_withdrawal",
+    "tests_land.test_bindings.Bindings.test_short_candidate_keeps_mandatory_restoration"
+  ],
+  "files": {
+    "harness/land_bindings.py": "d209e0a975ff069b6f38c4d214473d2b3d613a2e2d10e43ca07e5b15162896ac",
+    "harness/land_local_check.py": "3c2ce5ec8611ad3300ad84247be2fd4a360c3e365d6934a0ce456604541797a8",
+    "land/REVIEW.md": "dcfdd7ab47609005bf51b3ad21e9f8034900c4cd0fa1dfb1dda00962a20f3681",
+    "land/bindings.py": "dacbd4deab2550a879456550b73d891b0101a00ed0c566c33eb068c2d4140e67",
+    "tests_land/test_bindings.py": "09a90f980c1e47e8f61614f265e0928f2f961ba6610c861996cf656253b169c9"
+  },
+  "local": {
+    "activated": 0,
+    "added_members": 4,
+    "anchor": "8474d5f84326476ad8a432416cea462d82333fd8b903c3a0e24d584f7420a247",
+    "bound": 14,
+    "excluded": 5,
+    "groups": {
+      "CHOICE": 3,
+      "EXCLUDE_SET": 3,
+      "RELATION": 1,
+      "SCOPE": 1,
+      "SET": 4
+    },
+    "identities": {
+      "LOCAL": 2,
+      "PARENT_ONLY": 1,
+      "SPELLING": 1
+    },
+    "new_events": 0
+  },
+  "passing": 707,
+  "previous": "09d50bd402bfccc9b3f89eee013c069636068dc18f3d12522c0dcd4e3cf0fed1",
+  "refs": "ADR BL-01, 양측 편제·일정, 실물, Land §20.8과 정오표, P1-R13 H02·AX",
+  "result": "독립 판독 결과 실물 충돌 4건은 명시적 표기 정정 1건, 개발용 일정 연결 2건, 상급 일정만 확인 1건이다. 언급 14건을 개별 후보 2건과 집단 지시 5종의 12건으로 구분했다. 집합 4개체를 한 번씩 연결하고 초기 집단 도착의 제외 5개체를 구분했다. 독립 도착이나 복귀를 새로 만들지 않았다.",
+  "review": "독립 검토로 같은 사건의 추가·제외 중복, 반대 진영 및 이중 카운터 제출, 집합 순서별 상이한 거부 사유를 재현해 차단했다. 두 순위의 동률·필수 후보 1,980개 조합을 별도 점수 계산과 대조했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-BL",
+  "strict": "BLOCKED",
+  "title": "실물 대응과 증원·제외·철수 범위 판정",
+  "unresolved": "상급 일정만으로 서수가 다른 하위 표식의 명칭을 정정하지 않는다. 실제 철수 시 소속, 대체·충원과 복귀 자격은 시점별 원장이 필요하다. 다음 검토는 본부·집단 반복 철수와 복귀 21건이다."
+}
