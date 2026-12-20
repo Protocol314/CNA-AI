@@ -1,0 +1,50 @@
+{
+  "added_tests": [
+    "tests_land.test_patrol.Patrol.test_anti_or_close_participation_ends_patrol",
+    "tests_land.test_patrol.Patrol.test_destroyed_patrol_still_inflicts_objective_loss",
+    "tests_land.test_patrol.Patrol.test_dummy_is_indistinguishable_in_report",
+    "tests_land.test_patrol.Patrol.test_engineer_can_be_disclosed_with_combat_unit",
+    "tests_land.test_patrol.Patrol.test_hq_excluded_and_captor_balance",
+    "tests_land.test_patrol.Patrol.test_multiple_patrols_cannot_reopen_source_limit",
+    "tests_land.test_patrol.Patrol.test_noncombat_skips_survival",
+    "tests_land.test_patrol.Patrol.test_overloss_is_held_after_payment",
+    "tests_land.test_patrol.Patrol.test_sealed_report_and_price",
+    "tests_land.test_patrol.Patrol.test_shared_end_and_stage_clock",
+    "tests_land.test_scouting.ScoutingTest.test_alternate_routes_must_work_for_entire_group",
+    "tests_land.test_scouting.ScoutingTest.test_bad_graph_flags_and_limits",
+    "tests_land.test_scouting.ScoutingTest.test_enumerate_cartesian_oracle",
+    "tests_land.test_scouting.ScoutingTest.test_intermediate_vs_endpoints",
+    "tests_land.test_scouting.ScoutingTest.test_opposite_side_and_multiple_occupants",
+    "tests_land.test_scouting.ScoutingTest.test_shared_source_limit_and_individual_steps",
+    "tests_land.test_scouting.ScoutingTest.test_stage_and_weather",
+    "tests_land.test_scouting.ScoutingTest.test_too_many_choices_never_returns_partial_set"
+  ],
+  "files": {
+    "harness/land_patrol.py": "4be7d374a63660155a0b334b4f93488305ba17066c664c55508c69316a620258",
+    "land/patrol.py": "cec8204cd1ebf129ab548b1760ce18cda1d1c45748be1f232b221badcbbdcd8b",
+    "land/scouting.py": "b8ae6f54cae256a7967aed043dd219c027984ef199b2cc0336f5888a8dee28d3",
+    "tests_land/test_patrol.py": "a8afa096d7076483c9c54678572ce8a4616ce7af889740fc81d799e4a0364116",
+    "tests_land/test_scouting.py": "dd66c7d8ecb4027022637eb3b0ea023b3b360b3186b00891c8492974e312ebf6"
+  },
+  "local": {
+    "anchor": "d350700875583ce28a9cf760cffa66fb3b59c1b985e25941ebe14846181ab725",
+    "checked": 180,
+    "results": {
+      "AFTER1": 30,
+      "AFTER2": 27,
+      "AFTER3": 30,
+      "LEADING": 90,
+      "UNRESOLVED_AN_OVERLOSS": 3
+    }
+  },
+  "passing": 184,
+  "previous": "77eb131c8bfefb015e68887a62ed05d02f100073ce5683e0e8d20035c535eb52",
+  "refs": "Land §§5·6·16, 공통표 §§16.6–8, P2-A·AJ",
+  "result": "독립 전사 두 건을 대조했다. 180건 중 선행측 90건과 후행측 87건이 기존 네 인계 지점과 일치했다. 사살·포획 요구가 인원을 넘은 3건은 비용과 난수를 보존하고 차단했다. 선행측 종료에는 회계를 유지하고 후행측 종료에만 정산했다.",
+  "review": "시험의 폭풍 설정을 바로잡았다. 확대 재판독으로 순찰점별 지출과 공병 공개를 확인했다. 독립 검토에서 찾은 단독 모의 전차의 정체 누출은 차단하고 혼재 시 장갑 보고와 동일함을 시험했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-AN",
+  "strict": "BLOCKED",
+  "title": "순찰·정찰의 공개 범위와 양측 작전 단계 종료",
+  "unresolved": "후보는 승인된 점유·통제 투영을 쓴다. 출발·목표 한도는 해당 구간 누계 해석이다. 초과 손실·단독 모의 전차는 UNRESOLVED다. 실제 좌석 격리는 검증하지 않았다."
+}
