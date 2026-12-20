@@ -1,0 +1,54 @@
+{
+  "added_tests": [
+    "tests_land.test_absence.AbsenceTests.test_cannot_be_in_two_absences",
+    "tests_land.test_absence.AbsenceTests.test_cooldown_at_same_month_week_stage",
+    "tests_land.test_absence.AbsenceTests.test_direct_grade_requires_validated_ratios",
+    "tests_land.test_absence.AbsenceTests.test_early_scheduled_does_not_consume_cooldown",
+    "tests_land.test_absence.AbsenceTests.test_inclusive_final_week_without_return",
+    "tests_land.test_absence.AbsenceTests.test_incomplete_or_absent_production_is_not_zero",
+    "tests_land.test_absence.AbsenceTests.test_mid_week_counterexamples",
+    "tests_land.test_absence.AbsenceTests.test_negative_and_missing_are_different",
+    "tests_land.test_absence.AbsenceTests.test_never_present_before_arrival",
+    "tests_land.test_absence.AbsenceTests.test_no_credit_or_return_fee_for_mandatory",
+    "tests_land.test_absence.AbsenceTests.test_no_promotion_or_false_manifest",
+    "tests_land.test_absence.AbsenceTests.test_no_reappearance_after_failed_mandatory",
+    "tests_land.test_absence.AbsenceTests.test_nonpositive_both_and_exact_ratio",
+    "tests_land.test_absence.AbsenceTests.test_nonpositive_is_project_only",
+    "tests_land.test_absence.AbsenceTests.test_reject_duplicate_reused_id_and_changed_calendar",
+    "tests_land.test_absence.AbsenceTests.test_repeat_cap_not_restored_by_return",
+    "tests_land.test_absence.AbsenceTests.test_scheduled_only_from_completed_replay",
+    "tests_land.test_absence.AbsenceTests.test_unknown_origin_and_unverified_role",
+    "tests_land.test_absence.AbsenceTests.test_voluntary_cooldown_with_mandatory_conflict"
+  ],
+  "files": {
+    "harness/land_absence.py": "9907b7332f114557077f2386175a5b4d52d1ac842092533c78239ae3e12fc130",
+    "harness/land_local_check.py": "6b6f8cbece6441bf743a00fa67be3da12f63d574e89b31860077b2fd37904beb",
+    "land/REVIEW.md": "3c1ce4f1667de0aeff78ba3ac73f217d31f97b149ceb12741488f76a0bf552a4",
+    "land/absence.py": "364f395657e092a2f0c648ab8f6b340df132353056f915fa13f22543f9fa28e9",
+    "tests_land/test_absence.py": "5d91100597441de7cfb1f91deac7532688400d943c1c7ceaedd6970786172b21"
+  },
+  "local": {
+    "anchor": "c982b9817285a1fea39cb5c9af5091214b7381f9c1232a6db1b016c7768a9981",
+    "approved": 0,
+    "disagreements": 36,
+    "mandatory": [
+      201,
+      199
+    ],
+    "ratios": {
+      "D16": 10201,
+      "D17": 2343
+    },
+    "trials": 156
+  },
+  "passing": 806,
+  "previous": "7df2905e0018eb80d2b2ef7d5138043e626412a3cfb1d52a1ba0fe6583525055",
+  "refs": "Land §§20.8~9, §§64.73~76, P0 D15~18, H04, BB·BM·BQ, ADR BR-01",
+  "result": "두 BM 원장의 의무 이탈·탈락 201건과 199건이 자발 철수 승점을 생성하지 않음을 대조했다. 달력 기준 자발 철수 156개 중 36개의 점수가 주수 가정에 따라 달랐다. D16 양수 점수 10,201쌍과 D17 비양수 프로젝트 비교 2,343쌍을 검산했다. 같은 개체의 상한은 복귀 시 복원하지 않는다.",
+  "review": "독립 검산 점수 11,881쌍, 부재 구간 3,608건, 대기 경계 1,842건이 일치했다. 양측 생산 기록의 완전성 확인과 영점 구분을 추가했다. 등급 단독 계산도 설정 오류를 거부한다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-BR",
+  "strict": "BLOCKED",
+  "title": "철수별 주수·재철수 제한과 종료 승점",
+  "unresolved": "정상 종료 전제의 비교 실험이다. H04·D16~18의 승인, 부분 주 해석과 의무 일정·재철수 제한 충돌, 실제 생산·재고는 보류한다. 다음은 자동 종결과 보급 경로 범위다."
+}

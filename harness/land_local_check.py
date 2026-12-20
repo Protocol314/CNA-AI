@@ -36,6 +36,7 @@ _MODULES = (
     "grades",
     "editions",
     "season_clock",
+    "absence",
 )
 
 
