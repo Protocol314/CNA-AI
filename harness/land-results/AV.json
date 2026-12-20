@@ -1,0 +1,52 @@
+{
+  "added_tests": [
+    "tests_land.test_fleet.FleetTest.test_debt_and_consecutive_limit",
+    "tests_land.test_fleet.FleetTest.test_eligible_aircraft_and_fixed_ship_exception",
+    "tests_land.test_fleet.FleetTest.test_exact_aa_damaged_force_and_sinking",
+    "tests_land.test_fleet.FleetTest.test_rejected_orders_and_invalid_input",
+    "tests_land.test_fleet.FleetTest.test_remote_full_and_damaged_ship_cannot_escape",
+    "tests_land.test_fleet.FleetTest.test_remote_slot_swap_and_conditional_exposure",
+    "tests_land.test_fleet.FleetTest.test_repair_threshold_and_interruption",
+    "tests_land.test_fleet.FleetTest.test_sortie_barrage_and_replay",
+    "tests_land.test_fleet.FleetTest.test_special_attacks",
+    "tests_land.test_fleet.FleetTest.test_transfer_is_not_refit_and_remote_port_limit",
+    "tests_land.test_portage.Portage.test_early_cp_and_bombardment",
+    "tests_land.test_portage.Portage.test_no_alias_or_repeated_debit",
+    "tests_land.test_portage.Portage.test_one_per_endpoint_simultaneous_budget_and_replay",
+    "tests_land.test_portage.Portage.test_smaller_capacity_and_conditions",
+    "tests_land.test_weather.Weather.test_calendar_gap_disagreement_override",
+    "tests_land.test_weather.Weather.test_draws_announcement_once_and_replay",
+    "tests_land.test_weather.Weather.test_local_exceptions",
+    "tests_land.test_weather.Weather.test_lookup_ranges_and_ambiguity",
+    "tests_land.test_weather.Weather.test_rain_replenishes_well_and_applies_route_rules"
+  ],
+  "files": {
+    "harness/land_weather.py": "f2789bfd9e33622374fe595fd824d87b0e688e111a8a5870022725a9822ca0f7",
+    "land/fleet.py": "b614ae834d05d6ed3464a552b0fb206861492111be40bff4f2195596e240b7d4",
+    "land/portage.py": "729ac514e536b025e0eb924eb8d7da149d453392e4cef57f6ecd2fdf4702b060",
+    "land/weather.py": "d8ba5c5f3e945903b8d8a3cdd944b583d5fb7a8641ede98b5f306dbec3bc72dd",
+    "tests_land/test_fleet.py": "684c131873bb04acb902262bc84783292c0a886479a688b778344a528cdb7748",
+    "tests_land/test_portage.py": "c651c31024afb9b9fcaa405632b6cc799958f6f23e792c4175c8a824d19481d5",
+    "tests_land/test_weather.py": "d0b12276f63d9a2f0544885c4b3834b3e2c766428bac050a8fa31a08a596e45d"
+  },
+  "local": {
+    "accepted": 68,
+    "anchor": "6ca48877834c2c4708663a542cbfd33caef4689dcb19d7d729889f9daf60534c",
+    "boundaries": 158,
+    "conflicting": 110,
+    "fleet_orders": 15,
+    "missing": 1,
+    "pairs": 144,
+    "regional": 304
+  },
+  "passing": 312,
+  "previous": "88b3c2aa0456fa3a9024c5fa5f3566a74f17d6a7a6e7b05d9cab9ffaeb88ce61",
+  "refs": "Land §§29~30, 55, 공용표 pp6·8·15, 정오표 p2, D01, SEP-057~063, SEP-107",
+  "result": "기상표 두 판독의 주사위 144쌍, 지역 결과 304건을 대조했다. 인쇄표와 지도 달력 기준 계절은 110턴 불일치, 1턴 누락으로 모두 자동 선택을 차단한다. 계절을 명시한 DEV_ROW로 폭염·폭우·모래폭풍을 검증했다. 비공개 함대 계수로 배정·피해·포격·수리 15개 명령을 재생하고 항구표의 합성 이송 경계 158건 중 68건의 허용을 확인했다.",
+  "review": "항구표 첫 판독 두 칸을 확대 대조해 바로잡았다. 독립 검토와 시험에서 배정 후 중복 검사, 원격 항구의 마지막 슬롯, 사거리 초과 초기 배치 오류를 수정했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-AV",
+  "strict": "BLOCKED",
+  "title": "기상 판정·지중해 함대·항구 간 병력 이송",
+  "unresolved": "함대·항구 계수는 단일 판독이다. 피해는 호스트가 제공하며 특수 공격의 실제 명중, 원격 항구에 묶인 피해함의 복구, 강제 CP 선지출, 손상 항구와 인원·톤수 연동, GT1 배치 예외 및 최종 계절 해석은 미확정이다."
+}
