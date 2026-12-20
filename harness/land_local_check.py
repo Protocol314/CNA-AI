@@ -32,6 +32,7 @@ _MODULES = (
     "site_orders",
     "bindings",
     "service",
+    "garrison",
 )
 
 
