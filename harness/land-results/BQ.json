@@ -1,0 +1,57 @@
+{
+  "added_tests": [
+    "tests_land.test_season_clock.SeasonClock.test_all_season_dice_validated",
+    "tests_land.test_season_clock.SeasonClock.test_all_year_not_just_sample",
+    "tests_land.test_season_clock.SeasonClock.test_bad_calendar_payload_yields_domain_error",
+    "tests_land.test_season_clock.SeasonClock.test_bad_example_and_unsupported_choice",
+    "tests_land.test_season_clock.SeasonClock.test_broken_ranges",
+    "tests_land.test_season_clock.SeasonClock.test_date_advance_and_resume",
+    "tests_land.test_season_clock.SeasonClock.test_different_policy_never_shares_root",
+    "tests_land.test_season_clock.SeasonClock.test_disagreement_not_silently_resolved",
+    "tests_land.test_season_clock.SeasonClock.test_end_and_replay",
+    "tests_land.test_season_clock.SeasonClock.test_exponent_cannot_hide_oversize_input",
+    "tests_land.test_season_clock.SeasonClock.test_extra_printed_last_week_rejected_as_a_different_edition",
+    "tests_land.test_season_clock.SeasonClock.test_incomplete_or_noncontinuous_dates",
+    "tests_land.test_season_clock.SeasonClock.test_initial_store_must_fit_av_input_before_roll",
+    "tests_land.test_season_clock.SeasonClock.test_legal_actor_and_one_draw_set",
+    "tests_land.test_season_clock.SeasonClock.test_reversal_and_last_week",
+    "tests_land.test_season_clock.SeasonClock.test_tampering",
+    "tests_land.test_season_clock.SeasonClock.test_wrap_and_stop_before_advancing_rng"
+  ],
+  "files": {
+    "harness/land_local_check.py": "f98a9115a9285f7bc4070088e202097b035b8de4770232d0c70da5fdf6f71b25",
+    "harness/land_season_clock.py": "653a9229c7e1dce167cf7f7ebcf0fefdae9474e94c3c4398d5bc553866462a10",
+    "land/REVIEW.md": "a76eb58934719bf0451bcb9a1c102617e275007952c57741d427c8c627e70132",
+    "land/engine.py": "68405582beb0df190713dbe0dedd116adb1ebc58cb475161fe7fd87e7290d44a",
+    "land/season_clock.py": "812627ec1b4ca4e6272d9d9d4fc3ef84a3f965781735a55a72140276c0a384ca",
+    "tests_land/test_season_clock.py": "2c4e31aca251fd47e15526ea7118447914101a9d0edf4a41f3189aa69a9c685b"
+  },
+  "local": {
+    "anchor": "923ec17dec62d4bb58f538830271c07d7ffb59acabdfd21866d89ba0581f94bc",
+    "approved": 0,
+    "common": 107,
+    "disputed": 4,
+    "draws": [
+      738,
+      738,
+      162
+    ],
+    "runs": [
+      333,
+      333,
+      72
+    ],
+    "verified": 738,
+    "weeks": 111
+  },
+  "passing": 787,
+  "previous": "55ce8186f980d52841a07ae6d8025474170ef222de9b36662e413f4af1380912",
+  "refs": "Land §29.1, 9월 정오표 §§29.1·29.61, 공용표와 양측 지도 달력, D01·AV, ADR BQ-01",
+  "result": "달력 두 장 111주가 모두 일치했다. 본문 기준과 예시 비교안은 107주가 같고 4주가 다르다. 인쇄 구간이 없는 마지막 주는 양측 날짜와 계절 규정으로 확인했다. 비교 실행 두 건은 각각 333개 OS, 공통 경로는 첫 이견 직전의 72개 OS를 재생했다. 세 실행의 기상 판정 738회와 난수 소비·우물·증발을 대조했다.",
+  "review": "독립적으로 날짜 판정 34,299건과 333회 연속 고온을 검산했다. 잘못된 달력 형태와 확장 표기의 초기 저장량을 차단하고 이월 분수를 보존했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-BQ",
+  "strict": "BLOCKED",
+  "title": "양측 달력과 계절 경계의 기상 시계",
+  "unresolved": "이견 4주와 정식 판본 승인은 보류한다. 단독 기상 시계의 결과다. 지도·작전과 실제 재고의 동시 실행은 포함하지 않는다. 다음은 H04의 종료 조건, 보급과 철수 원장이다."
+}

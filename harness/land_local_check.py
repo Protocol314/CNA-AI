@@ -35,6 +35,7 @@ _MODULES = (
     "garrison",
     "grades",
     "editions",
+    "season_clock",
 )
 
 
