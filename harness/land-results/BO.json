@@ -1,0 +1,56 @@
+{
+  "added_tests": [
+    "tests_land.test_grades.GradesTests.test_actual_not_assigned",
+    "tests_land.test_grades.GradesTests.test_artillery_strictly_below_quarter",
+    "tests_land.test_grades.GradesTests.test_assigned_head_detached",
+    "tests_land.test_grades.GradesTests.test_broken_assignment_or_location",
+    "tests_land.test_grades.GradesTests.test_counter_and_subject_unique",
+    "tests_land.test_grades.GradesTests.test_damaged_pair_or_missing_pin",
+    "tests_land.test_grades.GradesTests.test_direct_battalions_do_not_replace_brigade",
+    "tests_land.test_grades.GradesTests.test_extra_body_does_not_extend_two_slot_exception",
+    "tests_land.test_grades.GradesTests.test_invariant_under_permutation",
+    "tests_land.test_grades.GradesTests.test_no_double_counting_in_a_single",
+    "tests_land.test_grades.GradesTests.test_no_ordinary_counter_can_take_exception",
+    "tests_land.test_grades.GradesTests.test_no_zero_dead_or_marked_missing",
+    "tests_land.test_grades.GradesTests.test_odd_slot_limits",
+    "tests_land.test_grades.GradesTests.test_parent_cannot_assign_more_than_normal_slots",
+    "tests_land.test_grades.GradesTests.test_reduced_single_no_implicit_grading",
+    "tests_land.test_grades.GradesTests.test_single_requires_full_pair_and_attachment",
+    "tests_land.test_grades.GradesTests.test_threshold_and_cascade",
+    "tests_land.test_grades.GradesTests.test_two_slot_exception"
+  ],
+  "files": {
+    "harness/land_grades.py": "7cf071f46bf842b3de2733c30282cbbbf9ae4864a4772e7c450dc0b65ddff455",
+    "harness/land_local_check.py": "01315cc535e8487ae0ca69db87ce9fc0b71837369125c36b88be02abb38775c4",
+    "land/REVIEW.md": "55cd67321fc036586b042d3c39277200ea5cc6394729170ca5d05cc161981b78",
+    "land/grades.py": "73a97e8e8a06bf219c9d72ccb7641c07f082fdb3dc94d0b61c6168f65785bdd8",
+    "tests_land/test_grades.py": "9fd528b2704d8e6cdc2e2215a9431c3bfacd4ad7aba022e1605ac09f973bbd4a"
+  },
+  "local": {
+    "anchor": "15b8e821696fd0a8ca5c6e94bf7ef9a761acca1f5e4c9f0c94eac6c2f11c25cf",
+    "approved": 0,
+    "grades": {
+      "brigade": 480,
+      "division": 32
+    },
+    "historical_attachments_granted": 0,
+    "integrated": {
+      "detached": 20,
+      "full": 2,
+      "pending": 18,
+      "unknown": 20
+    },
+    "ordinary": 512,
+    "shifts": 1024
+  },
+  "passing": 757,
+  "previous": "d4b7efcb1730d8d5cd7191ab39e7f4560fd30cc4a691d8d85c2df0828bd6a4e0",
+  "refs": "Land §§9.21~28·15.52~55·19.1, 추축 편제표·특성표·편성표와 정오표, H06, ADR BO-01",
+  "result": "원본 편제 2개의 배속과 전력 변화를 바꾼 512경우에서 사단 상당 32건과 여단 상당 480건을 확인했다. 공수 방향별 규모 보정 1,024건을 대조했다. 통합 표식 시험 60건 중 완편·직접 배속 2건을 산입하고 비배속 20건을 제외했다. 일부 손실 18건과 배속 미확인 20건을 차단했다.",
+  "review": "독립 규모 검산 4,197건, 별칭·중복 등 거부 14종, 원소속과 배속 조합 9종을 확인했다. 두 대대 예외의 초과 배속과 상급 보류 전파 시험을 추가하고 정상 소속 정원 초과를 거부했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-BO",
+  "strict": "BLOCKED",
+  "title": "감편과 직접 배속의 전투 규모 판정",
+  "unresolved": "H06의 통합 표식 일부 손실 경계, 실제 배속 및 정식 승인은 미확정이다. 본부의 전투 참가 권한이나 부대 이동을 만들지 않았다. 다음은 H05의 필수 선행 자료와 표 결측이다."
+}

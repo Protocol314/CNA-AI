@@ -33,6 +33,7 @@ _MODULES = (
     "bindings",
     "service",
     "garrison",
+    "grades",
 )
 
 
