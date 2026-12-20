@@ -19,8 +19,9 @@ def sha(path):
 
 
 def code(i):
-    check(type(i) is int and 0 <= i < 30, "land stage index")
-    return "A"+chr(ord("D")+i) if i < 23 else "B"+chr(ord("A")+i-23)
+    check(type(i) is int and 0 <= i < 26*26-3, "land stage index")
+    high,low = divmod(i+3,26)
+    return chr(ord("A")+high)+chr(ord("A")+low)
 
 
 class Result(unittest.TextTestResult):

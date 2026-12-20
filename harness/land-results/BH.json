@@ -1,0 +1,72 @@
+{
+  "added_tests": [
+    "tests_land.test_evidence.StageIndex.test_reassessment_and_upper_boundary",
+    "tests_land.test_siting.Opening.test_both_index_directions",
+    "tests_land.test_siting.Opening.test_digest_pins_all_inputs",
+    "tests_land.test_siting.Opening.test_every_undated_link_has_one_primary_position",
+    "tests_land.test_siting.Opening.test_forbidden_implicit_inheritance",
+    "tests_land.test_siting.Opening.test_inventory_and_ownership_tampering",
+    "tests_land.test_siting.Opening.test_new_attachment_cannot_override_prior_silently",
+    "tests_land.test_siting.Opening.test_no_bypass_of_detachment_or_assignment",
+    "tests_land.test_siting.Opening.test_no_rebinding_or_unsplitting_under_external_commitment",
+    "tests_land.test_siting.Opening.test_one_sheet_correction_preserves_original",
+    "tests_land.test_siting.Opening.test_order_independent_and_no_shared_state",
+    "tests_land.test_siting.Opening.test_part_is_not_a_second_whole_or_a_target_choice",
+    "tests_land.test_siting.Opening.test_prior_review_notes_are_retained",
+    "tests_land.test_siting.Opening.test_schema_does_not_substitute_a_string_for_a_list",
+    "tests_land.test_siting.Opening.test_unconfirmed_or_overbroad_correction",
+    "tests_land.test_siting.Opening.test_unknown_input_never_grants_execution",
+    "tests_land.test_siting.Opening.test_unreviewed_row_keeps_its_hold"
+  ],
+  "files": {
+    "harness/land_check.py": "a64af03ec22bab204c7036bbde2584d3e87176ef00a79219506817c25d08d1ab",
+    "harness/land_local_check.py": "f437935abaca0910d193d8866320ab8a4b7b9cec8b61d1ce1579f15df21b7c8c",
+    "harness/land_siting.py": "b404822a57cdb3a949ce837088e2bfe5dbd3a95f60bcbfed1b9f5a29643357c3",
+    "land/REVIEW.md": "1cf2e4ffb06ec5d8e2b5e972ee528de2b4c858ea48ba9b63b9d14246ba705493",
+    "land/siting.py": "286fb7b9af801311278c1a9b1071d31921c71b21ecb6e4425a39189addcbd1c4",
+    "tests_land/test_evidence.py": "9bc9ce091d46370edf694b230db3fc3abaf416a20ec48682adc8faead68eaf19",
+    "tests_land/test_siting.py": "c0fbe95955739a9545a57df2bde457f242f8267374125c89841b79180c07a36d"
+  },
+  "local": {
+    "activated": 0,
+    "added": 23,
+    "all_modes": {
+      "CHOICE": 8,
+      "MIXED": 10,
+      "NAME": 33,
+      "RADIUS": 7,
+      "REGION": 17,
+      "SINGLE": 209,
+      "SPLIT": 1
+    },
+    "anchor": "ffc369b3f94236aaf410c596a38e021d74d3300c506ebcc2572c6f748859471f",
+    "case_notes": 1,
+    "linked": 285,
+    "links": {
+      "ATTACHED": 8,
+      "CORRECTION": 2,
+      "GARRISON": 2,
+      "MEMBER": 10,
+      "SPLIT": 1
+    },
+    "map_candidates": 1,
+    "modes": {
+      "CHOICE": 3,
+      "SINGLE": 19,
+      "SPLIT": 1
+    },
+    "new_arrivals": 0,
+    "previous": 262,
+    "strict": "UNRESOLVED"
+  },
+  "passing": 644,
+  "previous": "e493987fc1a412060ff5a01cef772d6702a01065cd6f420e1a61a3d95ba94d71",
+  "refs": "§§4.25, 19, 59.2, 60.31·41, 64.3, OA-2, BA·BB, [ADR BH-01](../land/REVIEW.md)",
+  "result": "초기 후보 285개에 모두 위치 근거를 연결했다. 신규 23개 중 19개는 단일 칸, 3개는 배치 선택, 1개는 일부 전력 분리다. 명시 배속 8개와 정정에 따른 소속 2개를 대조하고 도착 사건 추가는 0건이다. 도엽 충돌 1개는 지도와 지점표의 일치로 해당 행에만 개발용 후보를 붙였다.",
+  "review": "개체와 위치에서 따로 읽은 두 판독을 대조했다. 독립 검토에서 확인된 재배속·분리 누락·지도 근거 변조와 기존 위치 충돌을 차단했다. 기존 검사기의 BG 이후 단계 인식도 확장했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-BH",
+  "strict": "BLOCKED",
+  "title": "초기 위치 미연결 23건과 도엽 표기 충돌 재검토",
+  "unresolved": "정식 도엽 교정 승인, 소문자 표기 1건, 분할 수량과 76개의 단일 칸 외 위치 조건을 남긴다. 초기 배치와 H01~H06의 정식 효력은 미승인이다. 다음은 지도와 배치 범위 재검증이다."
+}

@@ -26,6 +26,7 @@ _MODULES = (
     "short",
     "coverage",
     "gate",
+    "siting",
 )
 
 
