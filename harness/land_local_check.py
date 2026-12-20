@@ -23,6 +23,7 @@ _MODULES = (
     "victory",
     "operations",
     "campaign",
+    "short",
 )
 
 

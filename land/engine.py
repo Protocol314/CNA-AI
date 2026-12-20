@@ -9,14 +9,14 @@ from types import MappingProxyType
 from . import (calendar, column, convoys, custody, deployment, encounter, fleet, initial,
                maintenance, minefield, objectives, orders, organization, patrol, portage,
                raiders, rail, refit, remount, salvage, short_orders, terrain, theater,
-               transit, weather, works, workshop, operations, recommission, campaign)
+               transit, weather, works, workshop, operations, recommission, campaign, short_game)
 from .kernel import Session, canonical, digest, replay, require, token
 
 _COMPONENTS = (calendar, column, convoys, custody, deployment, encounter, fleet, initial,
                maintenance, minefield, objectives, orders, organization, patrol, portage,
                raiders, rail, refit, remount, salvage, short_orders, terrain, theater,
                transit, weather, works, workshop)
-_LINKED = (operations, recommission, campaign)
+_LINKED = (operations, recommission, campaign, short_game)
 _REGISTRY = MappingProxyType({x.name:x for x in _COMPONENTS+_LINKED})
 require(len(_REGISTRY) == len(_COMPONENTS)+len(_LINKED), "DUPLICATE_COMPONENT")
 

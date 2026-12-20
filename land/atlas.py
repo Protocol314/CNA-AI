@@ -67,11 +67,12 @@ def _reverse(obstacle, link):
     return _REVERSE.get(obstacle, obstacle), link
 
 
-def _reading(source):
+def _reading(source, *, isolated=False):
     require(type(source) is dict and source.keys() == {"cells", "edges"}
             and type(source["edges"]) is list, "AW_READING")
     cells = _cells(source["cells"])
-    require(len({cell["sheet"] for cell in cells.values()}) == 1, "UNRESOLVED_AW_SEAM")
+    require(type(isolated) is bool and (isolated or len({cell["sheet"] for cell in cells.values()}) == 1),
+            "UNRESOLVED_AW_SEAM")
     edges = {}
     for edge in source["edges"]:
         require(type(edge) is list and len(edge) == 4, "AW_EDGE")
@@ -114,21 +115,26 @@ def _correct(edges, corrections):
     return log
 
 
-def build(left, right, corrections=None):
+def build(left, right, corrections=None, *, isolated=False):
     """Compare directed readings, then apply approved physical-edge corrections once."""
-    cells, edges = _reading(left)
-    require((cells, edges) == _reading(right), "UNRESOLVED_AW_READINGS")
+    cells, edges = _reading(left, isolated=isolated)
+    require((cells, edges) == _reading(right, isolated=isolated), "UNRESOLVED_AW_READINGS")
     log = _correct(edges, [] if corrections is None else corrections)
     data = dict(cells=cells, edges=[[a, b, *edges[a, b]] for a, b in sorted(edges)],
                 corrections=log)
+    if isolated:
+        data["isolated"] = True
     return data | dict(seal=digest(data))
 
 
 def _checked(atlas):
-    require(type(atlas) is dict and set(atlas) == {"cells", "edges", "corrections", "seal"}
+    keys = {"cells", "edges", "corrections", "seal"}
+    require(type(atlas) is dict and (set(atlas) == keys or
+            set(atlas) == keys | {"isolated"} and atlas["isolated"] is True)
             and atlas["seal"] == digest({k:v for k,v in atlas.items() if k != "seal"}),
             "AW_SEAL")
-    cells, edges = _reading(dict(cells=atlas["cells"], edges=atlas["edges"]))
+    cells, edges = _reading(dict(cells=atlas["cells"], edges=atlas["edges"]),
+                            isolated=atlas.get("isolated",False))
     # Match each canonical correction to the current post-image, then replay.
     # This also catches reverse duplicates in a newly serialized log.
     changes = atlas["corrections"]

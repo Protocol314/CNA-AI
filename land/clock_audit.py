@@ -50,7 +50,8 @@ def _other(side):
 
 
 class _Clock:
-    def __init__(self, start, stop, holder):
+    def __init__(self, start, stop, holder, policy=None):
+        self.policy = policy
         self.at, self.stop, self.holder = start, stop, holder
         self.stages = self.portions = self.turns = 0
         self.status = "RUNNING"
@@ -117,7 +118,7 @@ class _Clock:
             # changes. In either case both portions have already closed.
             _check(os == 3 and after in (self.at, successor), "BD_CLOCK_BLOCKED")
         elif self.at == self.stop:
-            expected = "TERMINAL" if self.stop == _LAST else "SHORT_COMPLETE"
+            expected = "TERMINAL" if self.stop == _LAST and self.policy is None else "SHORT_COMPLETE"
             _check(after == self.at and self.status == expected, "BD_CLOCK_END")
         elif self.status == "TERMINAL":
             _check(os == 3 and after in (self.at, successor), "BD_CLOCK_EARLY")
@@ -127,6 +128,10 @@ class _Clock:
         self.first = self.active = ""
         if os == 3:
             self.holder = ""
+        if self.policy is not None and self.status == "RUNNING":
+            slot = self.policy[self.stages]
+            if slot != "NORMAL":
+                self.holder = "" if slot == "ROLL" else slot
         self.next = ("FIRST",) if self.holder else ("INITIATIVE",)
 
     def read(self, row):
@@ -153,6 +158,7 @@ class _Clock:
         _check(row["actor"] == owner, "BD_CLOCK_ACTOR")
         _payload(op, args)
         self.status = row["status"]
+        _check(self.policy is None or self.status != "TERMINAL","BE_CLOCK_EARLY")
         if op == "HANDOFF":
             self._handoff(after)
         else:
@@ -161,7 +167,7 @@ class _Clock:
             self._command(op, args)
 
 
-def audit(events, *, start=[1, 1], stop=[111, 3]):
+def audit(events, *, start=[1, 1], stop=[111, 3], policy=None):
     """Return the clock immediately after the last accepted event.
 
     A leading handoff closes one portion. A trailing handoff closes a stage,
@@ -171,7 +177,14 @@ def audit(events, *, start=[1, 1], stop=[111, 3]):
     first, last = _date(start), _date(stop)
     _check(first <= last and type(events) is list and events and type(events[0]) is dict,
            "BD_CLOCK_INPUT")
-    state = _Clock(first, last, events[0].get("holder"))
+    holder = events[0].get("holder")
+    if policy is not None:
+        length = 3*(last[0]-first[0])+last[1]-first[1]+1
+        _check((first,last) != ((1,1),_LAST) and type(policy) is list and len(policy) == length
+               and all(k in (*_SIDES,"ROLL","NORMAL") for k in policy)
+               and policy[0] != "NORMAL", "BE_CLOCK_POLICY")
+        holder = "" if policy[0] == "ROLL" else policy[0]
+    state = _Clock(first, last, holder, policy)
     for row in events:
         state.read(row)
     return dict(stages=state.stages, portions=state.portions, turns=state.turns,

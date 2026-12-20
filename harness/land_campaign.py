@@ -66,10 +66,10 @@ class Walk:
             if self.s["status"] != "RUNNING":
                 return
 
-    def verify(self,*,start=None,stop=None):
+    def verify(self,*,start=None,stop=None,policy=None):
         lower = [1,1] if start is None else start
         upper = [111,3] if stop is None else stop
-        book = clock_audit.audit(self.rows,start=lower,stop=upper)
+        book = clock_audit.audit(self.rows,start=lower,stop=upper,policy=policy)
         s = self.s
         require(book == dict(stages=s["completed"],portions=s["portions"],turns=s["turns"],
                              at=s["date"],status=s["status"]) and len(self.seals) == book["stages"]

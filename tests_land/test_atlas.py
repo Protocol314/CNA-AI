@@ -132,3 +132,19 @@ class AtlasTest(unittest.TestCase):
             atlas.quote(region, rules(), "CW", "line", True, "a", "b")
         with self.assertRaises(ValueError):
             atlas.placement(region, {"u":unit(at="b", side="CW")}, 7, 7)
+
+class Islands(unittest.TestCase):
+    def test_separate_sheets_may_coexist_without_crossing(self):
+        sample = reading()
+        sample["cells"]["c"].update(sheet="T",number="007",q=0,r=0)
+        with self.assertRaises(ValueError):
+            atlas.build(sample,deepcopy(sample))
+        board = atlas.build(sample,deepcopy(sample),isolated=True)
+        cells,edges = atlas._checked(board)
+        self.assertEqual(len(cells),3)
+        self.assertEqual(len(edges),2)
+        with self.assertRaisesRegex(ValueError,"UNRESOLVED_AW_EDGE"):
+            atlas.quote(board,{},"AX","line",False,"c","a")
+        sample["edges"] += [["c","b","",""],["b","c","",""]]
+        with self.assertRaisesRegex(ValueError,"UNRESOLVED_AW_SEAM"):
+            atlas.build(sample,deepcopy(sample),isolated=True)
