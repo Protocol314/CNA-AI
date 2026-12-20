@@ -71,6 +71,9 @@ class Session:
         self._events, self._ids, self._index = [], set(), 0
         self._root = self._tip = digest([profile, domain.name, seed, self._state])
         domain.validate(self._state)
+        # A continuation of a clocked slice must use replay, with all receipts.
+        if hasattr(domain, "validate_initial"):
+            domain.validate_initial(self._state)
 
     @property
     def version(self):

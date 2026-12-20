@@ -1,0 +1,43 @@
+{
+  "added_tests": [
+    "tests_land.test_accounts.Accounts.test_charge_uses_effective_individual_allowances",
+    "tests_land.test_accounts.Accounts.test_malformed_inputs",
+    "tests_land.test_accounts.Accounts.test_nested_summary_without_rewriting_accounts",
+    "tests_land.test_accounts.Accounts.test_nonparticipating_and_training_recovery",
+    "tests_land.test_accounts.Accounts.test_per_leaf_payment_and_penalty_are_atomic",
+    "tests_land.test_accounts.Accounts.test_released_reserve_odd_cpa_and_cumulative_costs",
+    "tests_land.test_accounts.Accounts.test_separate_ids_can_share_an_input_template",
+    "tests_land.test_accounts.Accounts.test_tie_and_collapse",
+    "tests_land.test_orders.Orders.test_flag_precedence_and_interval",
+    "tests_land.test_orders.Orders.test_illegal_price_or_child_template",
+    "tests_land.test_orders.Orders.test_no_resuming_from_snapshot_without_receipts",
+    "tests_land.test_orders.Orders.test_preset_is_not_global",
+    "tests_land.test_orders.Orders.test_previous_portion_spending_counts",
+    "tests_land.test_orders.Orders.test_reject_subunit_or_enemy",
+    "tests_land.test_orders.Orders.test_release_exception_lasts_one_window",
+    "tests_land.test_orders.Orders.test_tie_then_same_winner_all_stages"
+  ],
+  "files": {
+    "harness/land_initiative.py": "b48925d7067f502d0668b6a3f6131edd808c4fcdcb1abdd04836a158d881a964",
+    "land/accounts.py": "022decac5552477f868581b515da541b1a3d98f9e8d429fe977ea26263d88f16",
+    "land/kernel.py": "4ec6e0a50fa243ad41028b8ad92657fb81c4921a15fe4f4a0ded5fc41de9ae2d",
+    "land/orders.py": "735512935a73a62bd78ed97cc2180b1635c63eeb0773b422e239227123fd1834",
+    "tests_land/test_accounts.py": "d84ccf29792376cf49c939995695ab145f0fdd0db355cd4074202b0677781452",
+    "tests_land/test_orders.py": "2567c2c5856ef9771659d59ecd42b981865b6bf2b987f30f960206ec315c26e5"
+  },
+  "local": {
+    "anchor": "d69d60ff8119f075e8fdbf2a6e1b627feb309232a0c1b5088cae25bd5cace019",
+    "combinations": 444,
+    "ties": 71
+  },
+  "passing": 119,
+  "previous": "953b0d75e88f53eda904f9aae076104e3a4fd5119dc697cc6a9bd99e084216a2",
+  "refs": "Land §§5–7·18, 공통표 §7.2, P2-B·G",
+  "result": "두 판독본의 111턴과 지휘관·독일 부대 유무 444조합을 대조했다. 동률 재굴림 71회와 모든 주도권 결과를 재생했다. 양측 지출, 예비대 한도, 거리 예외 만료와 단계별 선후 재선택을 시험했다.",
+  "review": "독립 검토에서 기록 삭제 후 재이동이 가능해 AJ는 초기 상태에서만 시작하고 복원은 기록 재생을 거치게 했다. 공유 입력에서 부대별 중복 차감도 수정했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-AJ",
+  "strict": "BLOCKED",
+  "title": "편제별 행동점·응집도와 주도권, 예비대 해제",
+  "unresolved": "사전 승인된 행동 비용의 회계만 다룬다. 예비 I의 한 칸은 통상 비용으로 계산했다. 정확히 절반인 대표 응집도, 분수 초과분, 해제 I의 탐색 공격 및 II의 혼합 공격은 UNRESOLVED다."
+}
