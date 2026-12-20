@@ -1,0 +1,72 @@
+{
+  "added_tests": [
+    "tests_land.test_amendments.AmendmentTests.test_closed_populations_and_order",
+    "tests_land.test_amendments.AmendmentTests.test_dependencies_and_snapshot",
+    "tests_land.test_amendments.AmendmentTests.test_duplicate_or_missing_in_every_set",
+    "tests_land.test_amendments.AmendmentTests.test_hidden_approvals_and_missing_nested_fields",
+    "tests_land.test_amendments.AmendmentTests.test_invalid_prior_even_after_link_rehash",
+    "tests_land.test_amendments.AmendmentTests.test_policy_and_link_tampering",
+    "tests_land.test_amendments.AmendmentTests.test_reject_payload_in_place_of_field_or_form",
+    "tests_land.test_rulings.RulingsTest.test_bad_surrender_range_never_changes_a_gap_into_surrender",
+    "tests_land.test_rulings.RulingsTest.test_command_only_after_ordinary_cap_and_explicit_preview",
+    "tests_land.test_rulings.RulingsTest.test_double_entry_and_previous_overlap_must_agree",
+    "tests_land.test_rulings.RulingsTest.test_gap_stays_blocked_and_surrender_has_no_command_bonus",
+    "tests_land.test_rulings.RulingsTest.test_holes_do_not_start_surrender_ranges_with_wrong_threshold",
+    "tests_land.test_rulings.RulingsTest.test_injected_approvals_rejected_even_on_link",
+    "tests_land.test_rulings.RulingsTest.test_inventory_omission_and_duplicate_rejected",
+    "tests_land.test_rulings.RulingsTest.test_join_compacts_new_rows_preserving_old_outcomes",
+    "tests_land.test_rulings.RulingsTest.test_link_status_locks_and_distinguishes_scope",
+    "tests_land.test_rulings.RulingsTest.test_missing_duplicate_and_wrong_order_are_never_interpolated",
+    "tests_land.test_rulings.RulingsTest.test_no_bad_labels_or_missing_row",
+    "tests_land.test_rulings.RulingsTest.test_unmatched_locator_cannot_authorize_a_revision"
+  ],
+  "files": {
+    "harness/land_rulings.py": "45becb6756b7e0442ba7244f3d0fc0b8f038228cddea2808251ad3f4bf7bc8eb",
+    "land/amendments.py": "7baf06e88970e0ec62a80c4374abc73dc5a7a2f3911c42039b0fe5ada84cb29d",
+    "land/rulings.py": "298ac52b316595ec587a51edc1319b8d74d7fdd3383cafe4d28b43e96bbdd9ef",
+    "tests_land/test_amendments.py": "7cd522b8e329f985b81ef98bbe921a33a78301f776ce45ce80e45013a8c34e5d",
+    "tests_land/test_rulings.py": "44eab6d35dc24b7fe3e30fcc3285b666e858273525400720f46c1a138ad13da3"
+  },
+  "local": {
+    "anchor": "894fafb311610f41a63680a442a614f19783cf6cf38e5d4d9f636f8086f6458c",
+    "catalog": {
+      "anchor": "d00f2df6812c81d1cfc7961f80d38b823bec43c9c3aad3d6413c1eefd3846878",
+      "applied_fields": 26,
+      "applied_links": 22,
+      "dependencies": 24,
+      "other": 19,
+      "preserved_fields": 5,
+      "prior_checked": true,
+      "proposals": 44,
+      "references": 152,
+      "required": 1,
+      "strict": "UNRESOLVED",
+      "unapproved": 111
+    },
+    "checked": 936,
+    "close_missing": 3,
+    "denied": 108,
+    "dual_checked": 935,
+    "exceptions": 24,
+    "explicit": 178,
+    "land": {
+      "land": 85,
+      "private": 13,
+      "unmatched": 2
+    },
+    "missing": 1,
+    "numeric": 757,
+    "overlap": 108,
+    "positive": 288
+  },
+  "passing": 363,
+  "previous": "486ce3e63fbce44f16cd2856bb5042a78670133b94cad0711762ee3ad1827645",
+  "refs": "P1-R10·R12·R13 H05, P2-A·AC·AL·AM·AU, Land §§15.79·17.2·17.4·17.5, 공용표 pp4~5 및 정오표 p2",
+  "result": "선행 해시 152개, 적용 22건의 변경 필드 26개, 보존 5개, 제안 44개와 의존 관계 24개를 재검증했다. 육상 연결 85건 중 비공개 적용은 13건이다. 양수 288칸을 이중 판독해 기존 108칸과 대조했다. 사기표 936칸 중 기본 사기 0 기준 수치 757칸, 항복 178칸, 누락 1칸이다. 양수 기본 사기와 낮은 적 전력에서 24칸은 항복 예외다.",
+  "review": "격리 실행의 모듈 경로 오류를 고쳤다. 독립 검토에서 승인 필드 삽입·부적합한 선행값·해시를 재계산한 위조와 항복 행 경계 변경을 재현하고 거부했다. 근접전표 누락 3칸과 관련된 조합 108건을 다시 확인했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-AY",
+  "strict": "BLOCKED",
+  "title": "정오표 적용 경계와 전투표·사기표 재검증",
+  "unresolved": "H05는 미승인 111건·기타 19건, 필수 의존 1건, 판본·범위 보류를 유지한다. 빈칸에는 이웃 열의 정오표를 전파하지 않는다. 미승인 지휘관 보정은 명시적인 개발용 미리보기다. 공격 측 역전력비·혼합 사기·엄격 적용은 미확정이다."
+}
