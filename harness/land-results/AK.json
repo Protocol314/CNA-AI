@@ -1,0 +1,45 @@
+{
+  "added_tests": [
+    "tests_land.test_encounter.Encounter.test_invalid_rear",
+    "tests_land.test_encounter.Encounter.test_missing_cell_preserves_draws",
+    "tests_land.test_encounter.Encounter.test_mixed",
+    "tests_land.test_encounter.Encounter.test_no_armor_on_board",
+    "tests_land.test_encounter.Encounter.test_no_double_allocation",
+    "tests_land.test_encounter.Encounter.test_oversized_escaped_id_cannot_break_later_menu",
+    "tests_land.test_encounter.Encounter.test_pin_both_and_armor_only",
+    "tests_land.test_encounter.Encounter.test_retreat_arrival_only_absorbs",
+    "tests_land.test_encounter.Encounter.test_sealed_fire_and_no_friendly_target",
+    "tests_land.test_encounter.Encounter.test_withheld_armor_is_present_but_not_exposed",
+    "tests_land.test_gunnery.Gunnery.test_dice_are_ordered_and_barrage_is_bounded",
+    "tests_land.test_gunnery.Gunnery.test_floor_shift_zero_band_and_saturation",
+    "tests_land.test_gunnery.Gunnery.test_invalid_allocation_and_search_limit",
+    "tests_land.test_gunnery.Gunnery.test_loss_menu_matches_every_irredundant_choice",
+    "tests_land.test_gunnery.Gunnery.test_missing_or_ambiguous_cell_is_blocked",
+    "tests_land.test_gunnery.Gunnery.test_strict_numeric_types"
+  ],
+  "files": {
+    "harness/land_mixed.py": "bb945ec8c9cd5df07bc5b43ba19e3bed89bf0774a986f5772644a89c15d9de75",
+    "land/encounter.py": "2ac60946717e3345c81c32998e18134f2ee5f7f00866572c6f61797691f6f3dc",
+    "land/gunnery.py": "9e0d01414a4390666f60032cc6257fd042c4fc82865077ecba6f692cc7c0666e",
+    "tests_land/test_encounter.py": "a1d72c5659515ff2d80bcc3583777b3c592f5a343ffbed1c1e8a4957b805b214",
+    "tests_land/test_gunnery.py": "2ca5ac58e3558be5fb3861cad755091fdfb7c40568f33226083c70e7114c38e9"
+  },
+  "local": {
+    "anchor": "25a42e83896c89a276605653015726028934088044d41b1d60ceef4c265bd2af",
+    "anti": 1224,
+    "barrage": 144,
+    "blocked": 42,
+    "completed": 54,
+    "pins": 52
+  },
+  "passing": 135,
+  "previous": "a9758b367ed535e5a391d5166d85a5c8630bfdc7cafbfca6d50b3ac8ac2dd222",
+  "refs": "Land §§11–15, P2-D·E·AA~AC",
+  "result": "독립 판독과 포격 144건·대장갑 1,224건이 일치했다. 비공개 표와 합성 교전을 결합한 96건을 재생했다. 근접전 결과까지 54건, 한쪽 근접전력이 0이 된 보류 42건, 고정 52건이다. 장갑 손실은 편제점 용도별로 나눠 차감했다.",
+  "review": "처음에 합성 표의 0차 열 경계 때문에 두 시험이 실패해 경계를 수정했다. 독립 검토에서 확인한 긴 ID의 손실 명령 초과를 막고 유보 장갑의 무굴림 처리를 기록했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-AK",
+  "strict": "BLOCKED",
+  "title": "보병·기갑·포병의 동시 사격과 근접전 전력 재산정",
+  "unresolved": "적격 사거리·탄약·후퇴·동급·동사기를 전제한다. 보병 단일 표적과 비분할 포격, 전방 합동은 동칸만 지원한다. 분수 포격·저화력 경계·재배정 및 빈 근접전의 미확정 분기는 UNRESOLVED다."
+}
