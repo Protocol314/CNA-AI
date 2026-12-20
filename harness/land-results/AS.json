@@ -1,0 +1,41 @@
+{
+  "added_tests": [
+    "tests_land.test_engineers.EngineerTests.test_exact_fort_crew_and_repair_exception",
+    "tests_land.test_engineers.EngineerTests.test_facilities_and_dump",
+    "tests_land.test_engineers.EngineerTests.test_mines_dummy_and_specialists",
+    "tests_land.test_engineers.EngineerTests.test_railhead_build_and_distinct_repair",
+    "tests_land.test_engineers.EngineerTests.test_road_roles_and_footprints",
+    "tests_land.test_engineers.EngineerTests.test_validation_and_no_mutation",
+    "tests_land.test_works.Construction.test_completed_road_cannot_be_built_twice",
+    "tests_land.test_works.Construction.test_dismantle_credit_is_typed_once",
+    "tests_land.test_works.Construction.test_finish_next_organization",
+    "tests_land.test_works.Construction.test_heat_and_conflicts",
+    "tests_land.test_works.Construction.test_interruption_consumes_stock_once",
+    "tests_land.test_works.Construction.test_later_event_cannot_reference_lost_worker",
+    "tests_land.test_works.Construction.test_major_repair_does_not_consume_temporary_quota",
+    "tests_land.test_works.Construction.test_rain_pauses_departure_resets",
+    "tests_land.test_works.Construction.test_unresolved_recipe_and_restoration"
+  ],
+  "files": {
+    "harness/land_build.py": "521704b1db50ede89145f3e5b1cb883a1aada62b8bacba0d59f1c38848f55b15",
+    "land/engineers.py": "63e8c138075ead33a68c5f9bd1027e03dccbe3c578c2cb38272d1e8afd25e181",
+    "land/works.py": "09e849dde0b9e60bef5da604e82c159991596cf481f51000fc8c6a8860952c22",
+    "tests_land/test_engineers.py": "8adaf9270d3bd1adf0bd7e170d009606cfe0597f30cccbae590b7aa6e4a4df64",
+    "tests_land/test_works.py": "a6ea77e635346a06a5caf6724118546306d3de0739ced04d85ddbad9c8a603c2"
+  },
+  "local": {
+    "anchor": "960025735b59d1ed75ba228d39f87eb9ebe621a8fd88297931a8b9c0411d22b0",
+    "kinds": 4,
+    "verified": 24
+  },
+  "passing": 260,
+  "previous": "995ed44c3582fd8ad999b4809ff91e9a8077cfa6b763f90f71c7ba916ca65dd9",
+  "refs": "Land §§5·23–24, 공통표 §24.17",
+  "result": "일치한 4종 건설의 이중 판독으로 정상·고온 및 지출·고정에 따른 24경로를 재생했다. 착수 지출과 완료 시점을 분리하고 작업자·장소 중복, 폭풍 정지, 반응과 이탈을 시험했다.",
+  "review": "독립 검토로 철거 반환 항목·손상 표식·예약 제한·소멸자 후속 사건을 수정했다. 주요시설 복구를 임시시설 한도에서 제외했다. 지뢰 지형과 일부 혼성·본부 조합의 충돌을 차단했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-AS",
+  "strict": "BLOCKED",
+  "title": "공병 배정과 건설 착수·중단·재개·완료",
+  "unresolved": "한 사업당 한 칸이다. 손실 또는 현장 이탈 시 진척을 지우는 것은 DEV다. 단독 철도 신설 기간, 임시시설 연료·기간, 보급창 행동과 철거 예외는 UNRESOLVED다."
+}
