@@ -9,7 +9,7 @@ from heapq import heappop, heappush
 from . import morale
 from .kernel import SIDES, canonical, integer, token, require
 
-name = "AM/custody-v1"
+name = "AP/custody-v2"
 _STATES = ("held", "free", "wait", "training", "lost")
 
 
@@ -37,6 +37,7 @@ def opening(units, edges, windows, rules, *, owner, at, recipient, contest=None)
         require(token(a) and token(b) and a != b and key not in seen and integer(price, 1), "AM_EDGE")
         seen.add(key)
     require(units[recipient]["side"] != owner and units[recipient]["at"] in _near(s, at), "AM_RECIPIENT")
+    require(integer(units[recipient].get("receive_limit")), "AP_ACCEPTANCE_BUDGET")
     where = {}
     for k, u in units.items():
         require(token(k) and u["side"] in SIDES and token(u["at"]) and _near(s, u["at"])
@@ -138,9 +139,12 @@ def _escape(s, key, number):
     s["history"].append(["ESCAPE", key, number])
 
 
-def _accept(s):
+def _accept(s, *, voluntary=True):
     receiver = s["units"][s["recipient"]]
-    receiver["spent"] += s["rules"]["accept"]
+    # §17.54 acceptance is specific to a voluntary surrender. A morale
+    # result relies on the combat invoice and must not bill this cost again.
+    if voluntary:
+        receiver["spent"] += s["rules"]["accept"]
     for key, unit in sorted(list(s["units"].items())):
         if unit["at"] == s["at"]:
             n = unit["steps"]
@@ -183,13 +187,14 @@ def _march(s, src, dst):
 def choices(s, actor):
     phase = s["phase"]
     if phase == "OFFER" and actor == s["owner"]:
-        yield "SURRENDER", []
+        u = s["units"][s["recipient"]]
+        if u["spent"] + s["rules"]["accept"] <= u["receive_limit"]:
+            yield "SURRENDER", []
         yield "KEEP", []
     if phase == "CHECK" and actor == _captor(s):
         yield "TEST", []
     if phase == "ACCEPT" and actor == _captor(s):
         yield "ACCEPT", []
-        yield "DECLINE", []
     if phase == "CONVOY" and actor == _captor(s):
         from copy import deepcopy
         locations = sites(s)
@@ -305,7 +310,7 @@ def _contest(s, roll):
                            dice=[roll(r["faces"]) for _ in range(2)]))
     s["decision"] = morale.resolve(*results)
     if s["decision"]["surrendered"] == "DEFENDER":
-        _accept(s)
+        _accept(s, voluntary=False)
     else:
         require(s["decision"]["surrendered"] != "ATTACKER", "UNRESOLVED_AM_REVERSE_HANDOFF")
         s["phase"] = "DONE"
@@ -319,7 +324,7 @@ def apply(s, actor, op, args, roll):
             _contest(draft, roll)
         elif op == "SURRENDER":
             draft["phase"] = "ACCEPT"
-        elif op in ("KEEP", "DECLINE"):
+        elif op == "KEEP":
             draft["phase"] = "DONE"
         elif op == "ACCEPT":
             _accept(draft)

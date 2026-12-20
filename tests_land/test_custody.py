@@ -6,7 +6,7 @@ from tests_land.test_encounter import send
 
 def case(windows=None):
     def unit(side, at, n):
-        return dict(side=side, at=at, steps=n, spent=0)
+        return dict(side=side, at=at, steps=n, spent=0, receive_limit=6)
     units = dict(a=unit("AX", "1", 3), b=unit("AX", "1", 4), f=unit("AX", "8", 2),
                  x=unit("CW", "0", 5), y=unit("CW", "2", 4))
     rules = dict(maximum=31, threshold=4, capacity=3, convoy=4, guard=6,
@@ -93,8 +93,13 @@ class Custody(unittest.TestCase):
     def test_surrender_declined(self):
         h = Session(c, case())
         send(h, "AX", "SURRENDER")
-        send(h, "CW", "DECLINE")
-        self.assertEqual(h.state["phase"], "DONE")
+        with self.assertRaises(ValueError):
+            send(h, "CW", "DECLINE")
+        self.assertEqual(h.candidates("CW"), [["ACCEPT", []]])
+        s = case()
+        s["units"]["x"]["receive_limit"] = 0
+        h = Session(c, s)
+        self.assertEqual(h.candidates("AX"), [["KEEP", []]])
         self.assertFalse(h.state["lots"])
 
     def test_morale_acceptance_and_bilateral_failure(self):
@@ -108,6 +113,7 @@ class Custody(unittest.TestCase):
                           "owner", "at", "recipient")}, contest=spec))
             send(h, "CW", "TEST")
             self.assertEqual(h.state["decision"]["engaged"], both)
+            self.assertEqual(h.state["units"]["x"]["spent"], 0)
             self.assertEqual(c.totals(h.state)["held"], 0 if both else 7)
             self.assertEqual(h.state["phase"], "DONE" if both else "CONVOY")
 

@@ -1,0 +1,42 @@
+{
+  "added_tests": [
+    "tests_land.test_instruction.InstructionTest.test_ceiling_terminates_morale_only",
+    "tests_land.test_instruction.InstructionTest.test_interruption_keeps_prior_progress",
+    "tests_land.test_instruction.InstructionTest.test_malformed_records_and_counters",
+    "tests_land.test_instruction.InstructionTest.test_mixed_batch_preserves_inputs_and_one_period",
+    "tests_land.test_instruction.InstructionTest.test_no_overlapping_roles_or_unauthorized_waiver",
+    "tests_land.test_instruction.InstructionTest.test_teacher_and_school_eligibility",
+    "tests_land.test_refit.Refit.test_absorption_cost_and_inheritance",
+    "tests_land.test_refit.Refit.test_collapsed_instructor_or_trainee_is_not_available",
+    "tests_land.test_refit.Refit.test_no_refit_for_dead_battalion_or_incomplete_cost",
+    "tests_land.test_refit.Refit.test_no_retroactive_refit_after_withdrawal",
+    "tests_land.test_refit.Refit.test_revive_hq_against_frozen_roster",
+    "tests_land.test_refit.Refit.test_school_close_and_next_os",
+    "tests_land.test_refit.Refit.test_training_does_not_erase_spending_or_create_replacements",
+    "tests_land.test_refit.Refit.test_wrong_hex_and_side"
+  ],
+  "files": {
+    "harness/land_training.py": "6b1f13cd3e3a2352314fcf924542579071effc3efb39c63333a36a99eca3124d",
+    "land/custody.py": "78a0a0c114908652f0777af1e7591be340f64470b0941a6de39966314e157781",
+    "land/instruction.py": "bb54337964e3e0edc85dc1f28e26977d72e54b7db9f78d0698e76a172f620511",
+    "land/refit.py": "ff10ae48ca56899dac024f1d38a538050ced17590eccd79468a4011b3ad78962",
+    "tests_land/test_custody.py": "b7f3d9a6a4467cd0beb014d95612025513220265beacaaa7300330268c2f65d3",
+    "tests_land/test_instruction.py": "1d92ca5311d7222604f39aa6c7ca0cd72eca4bf94119507db4acdcd3f5aa9d60",
+    "tests_land/test_refit.py": "710168a2ec586698ab4aa00fdd1e4c2da7a3f00ec2c8764b615ff8906c80ee69"
+  },
+  "local": {
+    "anchor": "34eef0f3cd5d89c85042435c688238121d33db2aeed4b08071732a276d661ad4",
+    "cohorts": 24,
+    "replays": 144
+  },
+  "passing": 213,
+  "previous": "bed24d54c385937b7d8e6f504218cdfb955fc1080a857e937ef7dccac30dd8da",
+  "refs": "Land §§6·17.3·17.54·19.6·20.4, 공통표 §§6.3·17.6",
+  "result": "독립 판독한 규칙을 적용해 양측 4종 24집단의 중단·수료와 다음 단계 흡수까지 144회 재생했다. 지정 부대 소멸·철수 시 재지정, 정원·모부대 비용·잔여 보충점과 본부 소멸 전 명단을 검사했다.",
+  "review": "독립 검토 후 붕괴 교관·학생과 다른 편제에 재소속된 본부 재건 후보를 제외했다. AM의 자발 항복 수락은 거부할 수 없도록 수정하고 수령 한도를 선검사했다. 강제 항복에는 이 비용을 중복 부과하지 않는다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-AP",
+  "strict": "BLOCKED",
+  "title": "훈련 진도·사기와 보충점 흡수, 본부 재건",
+  "unresolved": "단일 진영의 승인된 원장이다. 중단 전 진도 유지, 포 개봉의 교관 면제와 본부 복원 강도는 DEV다. 홀수 비용·추가 배속비·도착과 수료의 특례·전멸 소부대 재건은 UNRESOLVED다."
+}
