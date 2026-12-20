@@ -7,7 +7,7 @@ from copy import deepcopy
 from fractions import Fraction
 
 from . import accounts, atlas, battle_link, initial, maneuver, orders, victory, weather
-from .kernel import SIDES, canonical, digest, integer, require
+from .kernel import SIDES, canonical, digest, integer, require, token
 
 name = "BC/linked-os-v1"
 EMPTY = frozenset(("SEA_PLAN","REORGANIZE","WORKS","TRAINING","CONVOY","FLEET",
@@ -87,6 +87,20 @@ def _weather(s):
                            dev_season=choice,sites=deepcopy(s["sites"]))
 
 
+def _calendar(atmosphere):
+    rules = atmosphere["rules"]
+    for source in (rules["seasons"],atmosphere["calendar"]):
+        require(type(source) is dict and source, "UNRESOLVED_BC_CALENDAR")
+        for label,spans in source.items():
+            require(token(label) and type(spans) is list and all(
+                type(span) is list and len(span) == 2 and all(integer(n,1) for n in span)
+                and span[0] <= span[1] <= 111 for span in spans), "UNRESOLVED_BC_SPAN")
+    for gt,label in atmosphere.get("dev_rows",{}).items():
+        require(label in rules["weather"] and any(start <= int(gt) <= end
+                for src in (rules["seasons"],atmosphere["calendar"])
+                for start,end in src.get(label,[])), "UNRESOLVED_BC_SEASON")
+
+
 def _create(c, hand, *, profile, date, holder, via):
     spec = c["spec"]
     board,limits = hand["board"],hand["limits"]
@@ -106,6 +120,7 @@ def _create(c, hand, *, profile, date, holder, via):
                 for k,v in atmosphere.get("dev_rows",{}).items())
             and type(atmosphere["sites"]) is dict and atmosphere["sites"].keys() == board["cells"].keys(),
             "BC_CLIMATE")
+    _calendar(atmosphere)
     for key,cell in board["cells"].items():
         site = atmosphere["sites"][key]
         require((cell["sheet"] not in tuple("ABCDE") or cell["sheet"] == site["section"])

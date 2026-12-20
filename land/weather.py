@@ -5,13 +5,27 @@ in-use fuel and well capacity remain separate. Losses stay rational until
 a logistics policy can settle their rounding.
 """
 from fractions import Fraction
+import re
 from itertools import product
 from .kernel import SIDES, canonical, integer, require, token
-from .terrain import WEATHER, number
+from .terrain import WEATHER, number as _short_number
 
 name = "AV/weather-v1"
 TYPES = ("land", "delta", "coast", "sea", "outside", "air_base")
 SECTIONS = "ABCDE"
+
+
+def number(value):
+    """Accept the growing reduced fractions produced by repeated evaporation."""
+    if type(value) is not str or len(value) <= 96:
+        return _short_number(value)
+    # At most two further decimal digits per numerator and denominator per OS
+    # for the 333 stages of a campaign, plus the original short amount.
+    require(len(value) <= 1600 and re.fullmatch(r"[1-9][0-9]*/[1-9][0-9]*",value),
+            "UNRESOLVED_AV_QUANTITY")
+    amount = Fraction(value)
+    require(str(amount) == value,"UNRESOLVED_AV_QUANTITY")
+    return amount
 
 
 def _season(calendar, gt):

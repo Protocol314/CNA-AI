@@ -22,6 +22,7 @@ _MODULES = (
     "weather", "borders", "muster", "rulings", "scenarios", "initial",
     "victory",
     "operations",
+    "campaign",
 )
 
 
