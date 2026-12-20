@@ -1,0 +1,43 @@
+{
+  "added_tests": [
+    "tests_land.test_custody.Custody.test_cannot_repeat_free_detail_or_bypass_contest",
+    "tests_land.test_custody.Custody.test_convoy_does_not_refund_a_returned_detail",
+    "tests_land.test_custody.Custody.test_guard_transfer_does_not_refund",
+    "tests_land.test_custody.Custody.test_illegal_orders_atomic",
+    "tests_land.test_custody.Custody.test_morale_acceptance_and_bilateral_failure",
+    "tests_land.test_custody.Custody.test_near_contact_and_month",
+    "tests_land.test_custody.Custody.test_recapture_entry_before_second_convoy",
+    "tests_land.test_custody.Custody.test_surplus_escapes_then_starves",
+    "tests_land.test_custody.Custody.test_surrender_declined",
+    "tests_land.test_morale.MoraleTest.test_cap_after_addition_and_high_row",
+    "tests_land.test_morale.MoraleTest.test_certain_and_conditional_surrender",
+    "tests_land.test_morale.MoraleTest.test_dual_surrender_excludes_combat_and_capture",
+    "tests_land.test_morale.MoraleTest.test_incapacity_needs_new_entry",
+    "tests_land.test_morale.MoraleTest.test_ordered_dice_and_edge_of_each_band",
+    "tests_land.test_morale.MoraleTest.test_raw_does_not_infer_unread_cells",
+    "tests_land.test_morale.MoraleTest.test_strict_inputs"
+  ],
+  "files": {
+    "harness/land_morale.py": "ace2bc3c39a0cc238af49bd24f3d2333a97497b7643053da0149a9e10536faf2",
+    "land/custody.py": "280cb9d9457e6de8df0588fac6f9f91e610e937c96b293a82b037d5c4180bbc5",
+    "land/morale.py": "10dc9c0f2040ed2917a764c39cbff3c0fa1b7815e215ff46de97263d8727c802",
+    "tests_land/test_custody.py": "c76faf0c132625eda5c2022b1d9731c954431f4908f1e3bd58287c4c16cf90cc",
+    "tests_land/test_morale.py": "dca6f87caa0bdfa4ad895731fd531d7ce5959ddb0f9d41c3f0e3b9eebb8eff93"
+  },
+  "local": {
+    "anchor": "7aef7b8c7c6b9dfd95b049d5d4beef24360850e4393f7a0b67c2c7abc7dfd5ad",
+    "checked": 720,
+    "explicit": 142,
+    "missing": 1
+  },
+  "passing": 166,
+  "previous": "10d9d196d1edadfc54fc9e937f22429c03bec3f5acb87636f94b48b3f920a4a0",
+  "refs": "Land §§6.26·17·28, P2-F·M~Z, SEP-056-1 비공개 범위",
+  "result": "두 판독본의 720조합이 일치했다. 명시적 항복 142개와 누락 1개를 구별했다. 양측 동시 항복, 원대별 인원 보존, 경비 교대·재포획 시 누적 CP, 물 부족과 훈련 인계를 시험했다.",
+  "review": "아군을 같은 항복 칸에 둔 오류와 합류 거리 설정을 수정했다. 독립 검토 후 적 점유 칸 진입, 빈 사기 판정 입력과 같은 경비의 무비용 반복을 막았다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-AM",
+  "strict": "BLOCKED",
+  "title": "사기·항복과 포로 경비·호송·탈출·재포획",
+  "unresolved": "동질 보병·인증된 수령자와 이동 기회에 한정한다. 차출 재시도는 이동 전 같은 인원당 한 번으로 제한했다. 호송 정원은 포획 순서로 채운다. 혼합 사기·역방향 인계·동거리 합류·연계 보급은 UNRESOLVED다."
+}
