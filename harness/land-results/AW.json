@@ -1,0 +1,52 @@
+{
+  "added_tests": [
+    "tests_land.test_atlas.AtlasTest.test_all_axial_directions_only",
+    "tests_land.test_atlas.AtlasTest.test_corrections_require_old_reading_and_single_physical_edge",
+    "tests_land.test_atlas.AtlasTest.test_directional_prices_and_weather",
+    "tests_land.test_atlas.AtlasTest.test_no_half_alias_or_unresolved_link",
+    "tests_land.test_atlas.AtlasTest.test_opening_stacks_and_route_limits",
+    "tests_land.test_atlas.AtlasTest.test_recognizable_position_labels_cannot_be_aliases",
+    "tests_land.test_atlas.AtlasTest.test_resealed_bad_correction_cannot_override_direction",
+    "tests_land.test_atlas.AtlasTest.test_two_readings_and_no_implicit_edges",
+    "tests_land.test_borders.Border.test_axial_proximity_cannot_link_far_printed_numbers",
+    "tests_land.test_borders.Border.test_disagreement_or_wrong_direction",
+    "tests_land.test_borders.Border.test_map_correction_is_not_direction",
+    "tests_land.test_borders.Border.test_neither_geometry_nor_flags_grant_access",
+    "tests_land.test_borders.Border.test_projection_and_road_guard",
+    "tests_land.test_borders.Border.test_reject_invalid_standard_labels",
+    "tests_land.test_borders.Border.test_resealed_label_swap_and_unverified_road",
+    "tests_land.test_borders.Border.test_separate_maps_cannot_supply_two_limits",
+    "tests_land.test_borders.Border.test_two_labels_one_limit"
+  ],
+  "files": {
+    "harness/land_borders.py": "ec31244e2e4089eef47678203400d249edde4b2ef3c2c6e2d0affbabc91415b3",
+    "land/atlas.py": "3332b7cf6ebe95abba11a104e4c6866ac42fa9a6d8e414ef2a9104161a770777",
+    "land/borders.py": "86ee378c57a10ccc1e113c59274c7126b8642d29a05161daa7b6d853559333ab",
+    "tests_land/test_atlas.py": "fb26128fef55c9eb6d9e5d914dc1fe6d6258d0a45cb01ced0968dde06ab23b7f",
+    "tests_land/test_borders.py": "1fa67260ce8e36354ad21d57905d401eeb344d0fdc8e31d40e2cda205ffbd1a8"
+  },
+  "local": {
+    "anchor": "79fec22cc3a294321d041e6768d4fe9daf53f9e6c533444c05a61079018cd5d5",
+    "candidates": 30,
+    "disputed": 14,
+    "held_rims": 20,
+    "inside": 40,
+    "previews": 16,
+    "reasons": {
+      "UNRESOLVED_AW_READINGS": 14,
+      "UNRESOLVED_AW_RIM": 210
+    },
+    "rows": 240,
+    "strict_grants": 0
+  },
+  "passing": 329,
+  "previous": "bf5fed84b3ad61ef0e446573330f2e4fc9b604d192c9d845f26f19dd9f7d5791",
+  "refs": "Land §§4.1, 8.19, 8.35~37, 9, 지도 A~E, MAP-D, P1-R12·R13 H01, D02·D03",
+  "result": "접합부 240행의 보류 상태를 재검증했다. 지도별 내부 1쌍씩 40개 조합을 검사했다. 닫힌 육지 중첩 후보 30행의 두 공통 변을 독립 대조해 16행에서 두 방향·양측·차량화 여부 128건의 비용을 검산하고 한도 및 한도 초과 32건을 대조했다. 양쪽 번호를 같은 칸으로 취급하는 제한된 개발 검사다.",
+  "review": "독립 검토에서 도로 연결 할인, 서로 다른 지도를 합친 중복 배치, 번호 범위 및 변경한 접합 라벨의 재검사 누락을 재현해 차단했다. 직접 확인한 두 초기 위치는 정식 편제 배치에 사용하지 않았다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-AW",
+  "strict": "BLOCKED",
+  "title": "지도 내부와 접합부의 지형·통행·배치 검증",
+  "unresolved": "후보 14행의 지형·연결 불일치 또는 미판독, R6의 20행과 열린 테두리·무번호 절반, 지도 D 무방향 절벽 정정의 방향은 보류했다. 실제 이동·배치 승인 0건으로 H01을 유지한다. 시점별 이동 제약은 상위 판정이 필요하다."
+}
