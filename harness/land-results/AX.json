@@ -1,0 +1,58 @@
+{
+  "added_tests": [
+    "tests_land.test_eligibility.EligibilityTest.test_brigade_and_battalion_follow_current_division",
+    "tests_land.test_eligibility.EligibilityTest.test_closed_exception_pair_and_no_inferred_expiry",
+    "tests_land.test_eligibility.EligibilityTest.test_eliminated_or_absent_not_attached",
+    "tests_land.test_eligibility.EligibilityTest.test_exact_special_pair_without_generalization",
+    "tests_land.test_eligibility.EligibilityTest.test_morale_uses_the_current_force",
+    "tests_land.test_eligibility.EligibilityTest.test_qualification_depends_on_attachment",
+    "tests_land.test_eligibility.EligibilityTest.test_transition_never_substitutes_one_relationship_for_another",
+    "tests_land.test_muster.Muster.test_aggregate_never_duplicates_direct_start",
+    "tests_land.test_muster.Muster.test_alias_alternate_and_unbound_line_are_not_people",
+    "tests_land.test_muster.Muster.test_held_and_missing_dates_are_not_activated",
+    "tests_land.test_muster.Muster.test_invalid_reference_names_and_unknown_decisions",
+    "tests_land.test_muster.Muster.test_one_dated_misprint_does_not_release_original",
+    "tests_land.test_muster.Muster.test_position_ownership_date_and_source_order",
+    "tests_land.test_muster.Muster.test_return_is_not_a_fresh_start",
+    "tests_land.test_muster.Muster.test_row_scoped_exclusion_does_not_remove_direct"
+  ],
+  "files": {
+    "harness/land_muster.py": "1dfbd5ad7ab9e13e154b831d038a2bf120ffb3108e01490a3e5f69a024dda966",
+    "land/eligibility.py": "cf538a9878a9f4bb96d34c6edbf32e3dd8591ad8e7505dc87ebd201394310c63",
+    "land/muster.py": "e9b292325663a2f0c8d60b5ec0bb291f4169d473825e269d26ba073660de5699",
+    "tests_land/test_eligibility.py": "4eb12965728e993411f15e88c230ae3e5cd453a5ada037be9d5c80a833c9abf6",
+    "tests_land/test_muster.py": "77882e4b11c89696b65d77780906adf6ddfe068cfa916d2ce4a37592da2759d1"
+  },
+  "local": {
+    "anchor": "15448a99eb653d150122951e9418c5e96ad431bb6a9d0e58e9a45204d681dcf9",
+    "approvals": 0,
+    "combat": 72,
+    "correction_digest": "45fea054c47b389f91e5f99bacd36ab922f0f3b670a506fb580256a8b43112d3",
+    "dated": 1009,
+    "direct_returns": 12,
+    "explicit_notes": 1,
+    "held": 184,
+    "identities": 1011,
+    "initial": {
+      "AX": 218,
+      "CW": 67
+    },
+    "initial_supported": 259,
+    "named": 2,
+    "overlapping": 2,
+    "periods": 18,
+    "possible": 4,
+    "returns": 21,
+    "scoped": 12
+  },
+  "passing": 344,
+  "previous": "aa2ae32223ddbce7b553616b72452e53dfce988da02ef5775b80826e2fc48b0f",
+  "refs": "P1-R12·R13 H02·H03·H06, Land §§15.55, 17.1, 19~20, 양측 편제표·일정·카운터 재검토",
+  "result": "실물 1,014곳의 기본 개체 1,011개와 별도 표식 3개를 구분했다. 333개 시점에 날짜가 있는 1,009개를 한 번씩 색인했다. 전체 대조 후보 827개, 추가 확인 184개다. GT1/OS1의 285개 중 259개가 근거 검사를 통과했다. 개별·집단 중첩 2건은 중복 생성하지 않았다. 복귀 21건은 첫 등장과 분리했다.",
+  "review": "독립 검토로 사기 귀속이 여단에서 멈추던 문제와 소멸·철수 개체 자격, 중복키·미등록 근거 검사를 보완했다. 실제 예외 ID와 합성 상한·배속으로 전환 18건, 전투 자격 72건을 확인했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-AX",
+  "strict": "BLOCKED",
+  "title": "양측 실물 식별·초기 편제와 시점별 자격 검증",
+  "unresolved": "신원 후보 4건 중 명시적 오기 1건은 표기만 별도로 연결했다. 미확정 언급 14건은 범위 12건과 개별 후보 2건이다. 사단 본부의 독립 복귀, 상한 전환·관계 종료 및 예외 일반화는 보류했다. 편제표 날짜는 실제 시나리오 배치 승인이 아니다."
+}
