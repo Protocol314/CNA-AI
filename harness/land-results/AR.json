@@ -1,0 +1,45 @@
+{
+  "added_tests": [
+    "tests_land.test_berths.BerthsTest.test_commonwealth_regular_special_and_return",
+    "tests_land.test_berths.BerthsTest.test_designated_exemption_keeps_control_and_stack_checks",
+    "tests_land.test_berths.BerthsTest.test_diversion_can_use_a_separate_handling_cost",
+    "tests_land.test_berths.BerthsTest.test_diversion_composition_and_combined_vehicle_limit",
+    "tests_land.test_berths.BerthsTest.test_each_diversion_precondition",
+    "tests_land.test_berths.BerthsTest.test_first_placement_is_free_and_only_destination_debited",
+    "tests_land.test_berths.BerthsTest.test_preapproved_routes_and_host_quantities",
+    "tests_land.test_berths.BerthsTest.test_reject_malformed_records",
+    "tests_land.test_convoys.Arrival.test_cancel_no_reroute",
+    "tests_land.test_convoys.Arrival.test_different_sides_cannot_land_same_counter",
+    "tests_land.test_convoys.Arrival.test_early_order_does_not_leak_later_losses",
+    "tests_land.test_convoys.Arrival.test_fog_and_conservation",
+    "tests_land.test_convoys.Arrival.test_illegal_overbooking",
+    "tests_land.test_convoys.Arrival.test_no_lane_split_or_scheduled_lane",
+    "tests_land.test_convoys.Arrival.test_no_port_capacity_no_disembarkation",
+    "tests_land.test_convoys.Arrival.test_pending_is_not_reinforcement",
+    "tests_land.test_convoys.Arrival.test_planning_once_covers_three_windows",
+    "tests_land.test_convoys.Arrival.test_scheduled_exemption_never_erases_diversion_charge"
+  ],
+  "files": {
+    "harness/land_landings.py": "d4578166b374f6604019b0917c12c47c23e1d4362f607131cf2052e71f45e0c1",
+    "land/berths.py": "ce4a1c44f4691a996102876bcf0dfcd04108fa2c96d345a78ffba139cbe5690b",
+    "land/convoys.py": "15a4b700a93d4059093908509dcf7ba6117bc29d33c8012c16681f893de5d781",
+    "tests_land/test_berths.py": "48f9483c8e9aaeb8b0d42e157be63aec151d88944a8fed33f1da9180a06e00cc",
+    "tests_land/test_convoys.py": "e28b4a3ee467d4e3be29e95494c88bccf4932fe798da40bd86977bc4e21b4a00"
+  },
+  "local": {
+    "anchor": "a4710c5d1d2d0b33530f2a3a28c3b30bbcc9351dd9ad8f8faaa689ecd3d2cc6f",
+    "receipts": 335,
+    "turns": 88,
+    "uncertain": 1
+  },
+  "passing": 245,
+  "previous": "aa5688c400be74f7e2d6b0a76f3298c9975f24c6a186408f67bf47bcd8c3c306",
+  "refs": "Land §§5·20, Air/Logistics §§48·55–57, 공통표 §55.3, P2-AQ",
+  "result": "계획은 턴마다 한 번, 도착은 세 작전 단계별로 분리했다. 실제 시작 ID 중 도착 335건을 해당 88턴에 묶어 합성 항구에 무손실로 배치하고 재생했다. 실물 후보 1건은 제외했다. 선적 톤수와 하역·칸 적재량을 분리했다.",
+  "review": "독립 검토로 우회항 비용 누락, 동일 개체 양측 상륙과 손실에 따른 처리 순서 노출을 수정했다. 예약 중복·선박 용량·항로 변경·목적항 상실도 시험했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-AR",
+  "strict": "BLOCKED",
+  "title": "해상 계획·호송 도착 통지와 항만 배치",
+  "unresolved": "사전 승인한 항로와 도착 결과의 육상 인계다. 실제 목적지·호송 손실·항만별 효율 변동·부분 하역은 검증하지 않았다. 합본 절차, 항공전·군수 및 일정 충돌은 별도다."
+}
