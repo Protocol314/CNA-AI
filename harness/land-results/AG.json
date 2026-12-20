@@ -1,0 +1,44 @@
+{
+  "added_tests": [
+    "tests_land.test_rail.Rail.test_bad_initial_inputs_and_tampered_ledger",
+    "tests_land.test_rail.Rail.test_closed_hostile_zone_break_the_whole_through_run",
+    "tests_land.test_rail.Rail.test_cut_uses_easternmost_combat_position",
+    "tests_land.test_rail.Rail.test_relay_reuses_capacity_not_riders",
+    "tests_land.test_rail.Rail.test_same_direction_can_be_reserved_in_reverse_submission_order",
+    "tests_land.test_rail.Rail.test_start_expenditure_size_and_terminal_limits",
+    "tests_land.test_transit.Transit.test_axis_has_no_rail_window_and_cannot_enter_blocked_site",
+    "tests_land.test_transit.Transit.test_complete_chain",
+    "tests_land.test_transit.Transit.test_completed_group_is_not_rolled_twice",
+    "tests_land.test_transit.Transit.test_convoy_closes_on_budget_and_fuel",
+    "tests_land.test_transit.Transit.test_no_overload_or_double_use",
+    "tests_land.test_transit.Transit.test_rail_reservations_cannot_share_a_truck_manifest",
+    "tests_land.test_transit.Transit.test_resume_checks_identity_and_charges",
+    "tests_land.test_transit.Transit.test_shared_input_objects_are_separate_vehicles",
+    "tests_land.test_transit.Transit.test_stop_loss_and_stranded_freight",
+    "tests_land.test_transit.Transit.test_unassigned_cannot_take_a_unit_or_move_in_g",
+    "tests_land.test_transit.Transit.test_zero_rail_load_requires_special_rules"
+  ],
+  "files": {
+    "harness/land_rail.py": "2b5a697788fbaf1117ac10f6da9404fa9a6e77e92bb81ebbf6e0df4090a4d5dd",
+    "land/kernel.py": "12e86d560f77f52750234c05bb8fd38c98218d3605a0fbb6c68867533de46975",
+    "land/rail.py": "e1fe4ffa9c098093246a64a2fbb78e2dd41b2e9255d951a3390e4c3f55e2bae3",
+    "land/transit.py": "d0c2bc682e3d527b53ef002feca36351e38b8efd0c30e2be5688a86cb410be32",
+    "tests_land/test_rail.py": "e780fecc429391e3d53789b10b365cce35045f7aaa3a5cbc9d44afa46a59a2d7",
+    "tests_land/test_transit.py": "ed625002cf4d4537eb994a4feb2e15be9ef6e1f7dc9e26c01796838fbf2462eb"
+  },
+  "local": {
+    "anchor": "a7fce618e9c7c388ae38d96a6fa889ae42bcc9d5fc0c2beec4755f4b80fd9369",
+    "boundaries": 2560,
+    "replayed": 98
+  },
+  "passing": 77,
+  "previous": "74ea80fe740cc55dee311b3e4e5e6350a798cd509a9e74f9e13c2c31df2087cb",
+  "refs": "Land §§5.2, 6.3, 8.18, 8.71~78, 8.91~99, 20.46, 21.45 및 P2-B 철도 판독",
+  "result": "조직 단계에서 배속 수송과 미배속 이동을 분리하고 정지 시 AF 고장 배분을 연결했다. 동서 각 편성의 중간 승하차와 구간 적재를 검사했다. 로컬 `python -I -B -X utf8 harness/land_rail.py`에서 2,560개 경계를 비교하고 허용된 98개 경로를 재생했다.",
+  "review": "독립 검토로 공유 객체 이중 이동, 복원 시 지출 우회·철도 중복 예약, 적재 후 고립 표식 잔존을 재현하고 수정했다. 영점 적재 부대는 미지원으로 차단한다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-AG",
+  "strict": "BLOCKED",
+  "title": "부대 승하차, 미배속 트럭과 영연방 철도",
+  "unresolved": "동일 운행은 한 명령으로 묶는다. 이동은 짧은 합성 경로에 한정한다. 화물 환산, 강제 초과 시 포획, 철도 회복 효과와 추축 예외는 보류한다."
+}

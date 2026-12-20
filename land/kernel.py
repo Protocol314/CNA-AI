@@ -65,7 +65,9 @@ class Session:
         require(profile == "DEV-LAND", "STRICT_BLOCKED")
         require(integer(seed) and seed < 2**63, "SEED")
         self._lock = RLock()
-        self._domain, self._state, self._seed = domain, deepcopy(initial), seed
+        # JSON has no shared references. Initial state must have exactly the
+        # same aliasing semantics in memory and after a file round trip.
+        self._domain, self._state, self._seed = domain, json.loads(canonical(initial)), seed
         self._events, self._ids, self._index = [], set(), 0
         self._root = self._tip = digest([profile, domain.name, seed, self._state])
         domain.validate(self._state)
