@@ -27,6 +27,7 @@ _MODULES = (
     "coverage",
     "gate",
     "siting",
+    "junctions",
 )
 
 

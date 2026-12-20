@@ -43,7 +43,11 @@ def run():
 
 
 def verify():
-    tests = run()
+    _check_registry(run())
+
+
+def _check_registry(tests):
+    """Compare this run's passing IDs, all stage reports and the checked-out files."""
     last, files, seen = None, {}, set()
     for i, path in enumerate(sorted(EVIDENCE.glob("*.json"))):
         step = code(i)
