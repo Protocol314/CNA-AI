@@ -1,0 +1,49 @@
+{
+  "added_tests": [
+    "tests_land.test_maintenance.IntegratedStop.test_no_damage_no_repair_window",
+    "tests_land.test_maintenance.IntegratedStop.test_premature_column_lock",
+    "tests_land.test_maintenance.IntegratedStop.test_stop_distribution_and_attempts",
+    "tests_land.test_wear.Wear.test_bad_inputs_and_ambiguous_rounding",
+    "tests_land.test_wear.Wear.test_integer_distribution_matches_minimum_squared_error",
+    "tests_land.test_wear.Wear.test_intersection_of_model_and_unit_proportions",
+    "tests_land.test_wear.Wear.test_invalid_count_and_combinatorial_limit",
+    "tests_land.test_wear.Wear.test_mixed_types_and_independent_units",
+    "tests_land.test_wear.Wear.test_stop_is_pure_and_column_recheck_uses_unshifted_bp",
+    "tests_land.test_wear.Wear.test_ties_and_empty_buckets",
+    "tests_land.test_wear.Wear.test_weather_and_ordered_dice",
+    "tests_land.test_workshop.Workshop.test_adjustment_zero_and_prepaid_failure",
+    "tests_land.test_workshop.Workshop.test_bounded_distribution_precedes_roll",
+    "tests_land.test_workshop.Workshop.test_categories_and_custody",
+    "tests_land.test_workshop.Workshop.test_field_options_cannot_count_heavy_as_light",
+    "tests_land.test_workshop.Workshop.test_no_free_repair_or_faked_quantity",
+    "tests_land.test_workshop.Workshop.test_only_marked_cells_trigger_single_exception",
+    "tests_land.test_workshop.Workshop.test_pending_must_match_die_and_quoted_cost",
+    "tests_land.test_workshop.Workshop.test_percentage_boundaries",
+    "tests_land.test_workshop.Workshop.test_table_validation",
+    "tests_land.test_workshop.Workshop.test_tank_field_prepay_and_no_retry",
+    "tests_land.test_workshop.Workshop.test_weather_damage_and_sites"
+  ],
+  "files": {
+    "harness/land_workshop.py": "9f6f416ba3ae298a56572d69f335360cec043c2c95f00b5d009d68912b348d1c",
+    "land/maintenance.py": "350320d7cf741d5c653d1f43753f73acbefeda036a80b70195e67d4ef817797d",
+    "land/wear.py": "1276fa4685e53ba35447aacb169f767dcf941c6cf966ee79bd6ec1b8f2e8df4a",
+    "land/workshop.py": "2f32acaaf6b6dcd5dc5f7f5c261b1fff6edcafa89774f4ba586db05704fd2850",
+    "tests_land/test_maintenance.py": "9e17f0aa7a1ce9d80f84a19c085e8477d7aa4287a79d7aaff011efe53bddd591",
+    "tests_land/test_wear.py": "d788e1039972f5e0c9c8a269a993bea7a4a1b9d1fd8f64a6934ebb93e3701c22",
+    "tests_land/test_workshop.py": "1cc96251ed1f09155be4649a8fdf78702927ef05f411c4304d9924113a7c87b1"
+  },
+  "local": {
+    "anchor": "3638105eeb2e3005384ad604aef42c67f4de6291c531ad01a834564c571f3e97",
+    "comparisons": 3600
+  },
+  "passing": 60,
+  "previous": "c8158bb7ea2095f1d51b7c3c0788bfe8a968165acdea709ec7c7c4de097a68bd",
+  "refs": "Land §§21.11~38, 22.11~38, 22.5, 22.8, 공용표 8쪽 및 SEP-046~048 검토",
+  "result": "24개 시드로 고장부터 배분·수리·가동 재고까지 재생했다. P2-C 고장 판정과 6,411건을 대조했고, 도시 보정 행을 독립 판독해 `python -I -B -X utf8 harness/land_workshop.py`의 시설 수리 3,600건을 검산했다. 영연방은 합산하고 추축은 국적과 노획분을 구분한다.",
+  "review": "판독 후 단일점 예외를 수치에서 각주 위치로 변경했다. 복원 시 수리량·지출·선행 고장점 열을 검사하고 과대 배분은 추첨 전에 차단한다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-AF",
+  "strict": "BLOCKED",
+  "title": "혼합 차량 고장, 기상·시설 피해와 차종별 수리",
+  "unresolved": "중량별 동률 배분, 자주포 선납, 트럭 단일점 예외, 도시 내 임시시설 통제 예외는 개발 한정이다. SEP-048은 미승인이다. 파괴 전차와 이동식 특수 수리대는 제외한다."
+}
