@@ -1,4 +1,4 @@
-"""Rebuild sealed AD-AZ development checks. Private input directory required.
+"""Rebuild sealed AD and later development checks. Private input directory required.
 
 Run from the repository root with python -I -B -X utf8. No network calls,
 extraction or re-saving of inputs. Only validated summary counts are printed.
@@ -19,7 +19,7 @@ _MODULES = (
     "return", "salvage", "workshop", "rail", "terrain", "capacity",
     "initiative", "mixed", "fronts", "morale", "patrol", "affiliation",
     "training", "calendar", "landings", "build", "fields", "raids",
-    "weather", "borders", "muster", "rulings", "scenarios",
+    "weather", "borders", "muster", "rulings", "scenarios", "initial",
 )
 
 
@@ -29,7 +29,7 @@ def verify():
     land_check.verify()
     total = 0
     for i, suffix in enumerate(_MODULES):
-        stage = "A"+chr(ord("D")+i)
+        stage = land_check.code(i)
         report = json.loads((land_check.EVIDENCE / (stage+".json")).read_bytes())
         name = "land_"+suffix
         require("harness/"+name+".py" in report["files"], "LOCAL_RUNNER_"+stage)

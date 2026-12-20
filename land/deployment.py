@@ -51,8 +51,8 @@ def _place(c, units, side, plan):
     return placed
 
 
-def _compile(c):
-    scenarios.validate(c["window"])
+def _compile(c, check_window=scenarios.validate):
+    check_window(c["window"])
     limits = c["limits"]
     require(type(limits) is dict and set(limits) == {"route","companies"}
             and all(integer(k) for k in limits.values()), "AZ_STACK_SETTINGS")
@@ -81,8 +81,8 @@ def _compile(c):
     return units, choices_by_side
 
 
-def _project(c, picks):
-    units, plans = _compile(c)
+def _project(c, picks, check_window=scenarios.validate):
+    units, plans = _compile(c, check_window)
     require(type(picks) is dict and picks.keys() <= plans.keys()
             and all(token(k) and k in plans[side] for side,k in picks.items()), "AZ_SELECTION")
     phase, placed, reason = "SETUP", {}, ""

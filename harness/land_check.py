@@ -18,6 +18,11 @@ def sha(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
+def code(i):
+    check(type(i) is int and 0 <= i < 30, "land stage index")
+    return "A"+chr(ord("D")+i) if i < 23 else "B"+chr(ord("A")+i-23)
+
+
 class Result(unittest.TextTestResult):
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)
@@ -40,7 +45,7 @@ def verify():
     tests = run()
     last, files, seen = None, {}, set()
     for i, path in enumerate(sorted(EVIDENCE.glob("*.json"))):
-        step = "A" + chr(ord("D") + i)
+        step = code(i)
         report = json.loads(path.read_bytes())
         check(path.stem == step and report["stage"] == "P2-" + step, "stage gap")
         check(report["previous"] == last, "evidence chain " + step)
