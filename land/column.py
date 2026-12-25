@@ -144,7 +144,7 @@ def _enter(s, party, edge, way, first):
         require(u["cohesion"] > s["rules"]["collapse"] and
                 (not new or u["combat"]), "ILLEGAL_DISABLED")
         cp, bp = _quote(s, u, edge, way)
-        if first and not s["reaction"] and (u["engaged"] or old):
+        if first and not s["reaction"] and (u["engaged"] or old or u.get("contact")):
             cp += terrain.number(s["rules"]["disengage" if u["engaged"] else "break_contact"])
         amount = terrain.number(u["spent"]) + cp
         require(amount <= terrain.number(u["cp"]), "ILLEGAL_BUDGET")

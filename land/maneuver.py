@@ -21,6 +21,8 @@ def _grid(s):
         units[k] = p | dict(cp=str(max(Fraction(row["spent"]),row["cpa"])),
             spent=row["spent"],defense=s["stats"][k]["defense"],bp="0",
             cohesion=row["cohesion"],engaged=k in s["engaged"],zero_cpa=data[k]["cpa"]==0)
+        if "contact" in s:
+            units[k]["contact"] = any(k in pair for pair in s["contact"])
     return dict(units=units,edges=edges,rules=spec["terrain"],
                 cells={k:v["land"] for k,v in board["cells"].items()})
 
@@ -51,7 +53,17 @@ def _draft(s, uid, *, reaction):
     require(_single(s,uid) and p["kind"] == "line", "UNRESOLVED_BC_PARTY")
     require(not reaction or p["motor"] and uid in s["responsible"], "ILLEGAL_BC_REACTION")
     _,spec = _parts(s)
-    return column.opening(**_grid(s),side=p["side"],movers=[uid],
+    grid = _grid(s)
+    if "own_move" in s and not reaction and not p["motor"]:
+        # The movement cap and the OS debit have separate clocks (§8.17).
+        u = grid["units"][uid]
+        r = spec["terrain"]
+        limit = s["turn"]["units"][uid]["cpa"]
+        if limit <= r.get("nonmotor_max",0):
+            limit *= terrain.number(r["voluntary_factor"])
+        available = max(0,limit-Fraction(s["own_move"][uid]))
+        u["cp"] = str(Fraction(u["spent"])+available)
+    return column.opening(**grid,side=p["side"],movers=[uid],
                           reach=spec["reach"],reaction=reaction,
                           vacated=[] if reaction else s.get("vacated",[]))
 
@@ -96,10 +108,13 @@ def _travel(s, draft, uid, steps, reaction):
         accounts_after = accounts.charge(t["units"],uid,t["rules"],"MOVE",str(cost))
     else:
         require(t["reserve"].get(uid) != "I" or len(steps) == 1, "ILLEGAL_BC_HELD")
-        require(t["cycle"] == 1 or uid in t["released"] or uid in s["fought"],
+        require(t["cycle"] == 1 or uid in t["released"] or uid in s.get("repeat_eligible",s["fought"]),
                 "UNRESOLVED_BC_DISTANCE")
         offer = {uid:{"route":["MOVE",str(cost),stop,False]}}
         accounts_after = orders._post(t | {"offers":offer},uid,"route")
+    if "own_move" in s:
+        require(accounts_after[uid]["cohesion"] > t["rules"]["collapse"],
+                "UNRESOLVED_BU_COLLAPSE")
     require(accounts_after[uid]["spent"] == u["spent"], "BC_DOUBLE_CHARGE")
     if piece["motor"]:
         vehicle = s["vehicles"][uid]
@@ -137,6 +152,8 @@ def choices(s, actor, *, reaction):
 
 
 def release(s, uid):
+    if "contact" in s:
+        s["contact"] = [pair for pair in s["contact"] if uid not in pair]
     s["pairs"] = [pair for pair in s["pairs"] if uid not in pair]
     s["engaged"] = sorted(k for pair in s["pairs"] for k in pair)
 
@@ -145,6 +162,8 @@ def march(s, uid, steps, *, reaction):
     draft = _draft(s,uid,reaction=reaction)
     new,posted,legs,cost,stop,responders = _travel(s,draft,uid,steps,reaction)
     s["positions"][uid] = new
+    if "own_move" in s and not reaction:
+        s["own_move"][uid] = str(Fraction(s["own_move"][uid])+cost)
     s["turn"]["units"] = posted
     s["moved"].append(uid)
     release(s,uid)

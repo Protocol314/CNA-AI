@@ -162,7 +162,7 @@ def validate_initial(s):
     require(canonical(s) == canonical(opening(**s["config"])), "BC_REPLAY_ONLY")
 
 
-def validate(s):
+def validate(s,*,extra_nodes=()):
     c,t = s["config"],s["turn"]
     spec,setup = c["spec"],c["setup"]["config"]
     require(digest(c) == s["seal"] and s["link"] == c["receipt"]["tip"] and
@@ -205,7 +205,8 @@ def validate(s):
             "BC_ENGAGED")
     if s["status"] == "RUNNING":
         require(s["date"] == [t["gt"],t["os"]] and s["node"] in
-                {"I","III.A","III.B","III.F","III.G.1","REACT","III.G.3.f","III.G.4","REPEAT","HANDOFF"},
+                {"I","III.A","III.B","III.F","III.G.1","REACT","III.G.3.f","III.G.4","REPEAT","HANDOFF",
+                 *extra_nodes},
                 "BC_CLOCK")
 
 

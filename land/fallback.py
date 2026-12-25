@@ -28,8 +28,8 @@ def validate_initial(s):
             "BT_REPLAY_ONLY")
 
 
-def validate(s):
-    operations.validate(s)
+def validate(s,*,extra_nodes=()):
+    operations.validate(s,extra_nodes=extra_nodes)
     require(s["failed_duel"] is None or s["status"] == "BLOCKED","BT_STOP")
     sites = s["config"]["setup"]["config"]["board"]["cells"]
     require(digest([s["seal"],s["sinks"]]) == s["directions"] and

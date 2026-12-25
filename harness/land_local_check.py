@@ -39,6 +39,7 @@ _MODULES = (
     "absence",
     "relief",
     "fallback",
+    "disengage",
 )
 
 
