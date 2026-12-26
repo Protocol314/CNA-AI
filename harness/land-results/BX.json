@@ -1,0 +1,62 @@
+{
+  "added_tests": [
+    "tests_land.test_sortie.SortieTests.test_active_close_attacked_both_sides_do_not_skip_by_default",
+    "tests_land.test_sortie.SortieTests.test_anti_exclusion_survives_handoff_even_without_loss",
+    "tests_land.test_sortie.SortieTests.test_close_accounts_only_at_second_handoff",
+    "tests_land.test_sortie.SortieTests.test_collapse_still_binds_when_host_patrol_cutoff_is_lower",
+    "tests_land.test_sortie.SortieTests.test_effective_stores_at_current_origin",
+    "tests_land.test_sortie.SortieTests.test_incomplete_lists_and_bad_table_headers",
+    "tests_land.test_sortie.SortieTests.test_invalid_record_cannot_import_decisions_or_material",
+    "tests_land.test_sortie.SortieTests.test_losses_and_prisoners_are_conserved_before_following_side",
+    "tests_land.test_sortie.SortieTests.test_mandatory_explicit_host_scope",
+    "tests_land.test_sortie.SortieTests.test_no_double_debit_of_a_lost_detachment",
+    "tests_land.test_sortie.SortieTests.test_no_partial_post_across_a_size_boundary",
+    "tests_land.test_sortie.SortieTests.test_no_reusable_points_or_overspending",
+    "tests_land.test_sortie.SortieTests.test_no_survivor_can_take_a_prisoner",
+    "tests_land.test_sortie.SortieTests.test_one_detached_point_per_unit_cannot_be_resold",
+    "tests_land.test_sortie.SortieTests.test_owner_and_reports_are_private",
+    "tests_land.test_sortie.SortieTests.test_pass_and_patrol_are_distinct_edges",
+    "tests_land.test_sortie.SortieTests.test_reports_complete_before_target_and_never_cross_sides",
+    "tests_land.test_sortie.SortieTests.test_role_and_conditions_are_never_chosen_by_a_player",
+    "tests_land.test_sortie.SortieTests.test_survival_overflow_is_a_stopped_trial",
+    "tests_land.test_sortie.SortieTests.test_target_bombardment_and_range_are_host_owned",
+    "tests_land.test_sortie.SortieTests.test_troops_and_projectors_on_approach_to_a_target",
+    "tests_land.test_sortie.SortieTests.test_unconfirmed_reserve_eligibility_excluded"
+  ],
+  "files": {
+    "harness/land_local_check.py": "2107eeebd19abb617aed90f18441b50d73531b46b066ab3917e8ec3ec86fceff",
+    "harness/land_sortie.py": "7d84e7311e360274d101ba04a0e463b7e86235ccaf69eb6c6d20825eff48c4ea",
+    "land/REVIEW.md": "97d293b912ce4f494e9f5316229f60a78d8ca66753b4ec73c79c810f299ffa02",
+    "land/engine.py": "a56f03b77107c8cfd39546f3f06a2f590f8baa72227ca2c4ca8e9d1ca33f7723",
+    "land/operations.py": "78faeb40ab9fa6985f06549469ff8ae39fb430f401c4d8261f5124d8fac04bec",
+    "land/sortie.py": "1dbc1e229410020074320f03c214be8cabcab0dc55f4c1d261a12f31ae37d8fb",
+    "tests_land/test_sortie.py": "7595e01c72c50e3a71b06804f99d18a4093336c3de935471eb582f85f4bff0aa"
+  },
+  "local": {
+    "anchor": "721eea94f854b1d91b2fa340695f6647775f4116be042c33ea9525d725e70519",
+    "blocked": {},
+    "captures": 22,
+    "commands": 684,
+    "controls": 8,
+    "dispatches": 48,
+    "exits": {
+      "PASS": 4,
+      "PATROL": 48,
+      "SKIP": 12
+    },
+    "finished": 32,
+    "losses": 38,
+    "reports": 34,
+    "strict_grants": 0
+  },
+  "passing": 918,
+  "previous": "536f6cdc4487c7678f27b22bf8e35761bd993e6e59bd88281c8d5579bc7a2fa0",
+  "refs": "§§5.2·6.14~16·16, AN·BW 고정 원장과 ADR BX-01",
+  "result": "합성 작전의 실제 파견 48회와 전투 대조군 8건을 포함한 32개 OS에서 명령 684개를 재생했다. 보고 34건과 손실 38점 중 포획 22점을 별도 판독표로 검산했다. 파견·통과·참여 제한을 구별하고 후행 측만 종료 정산했다.",
+  "review": "확대 확인으로 보고 오차 판독을 정정했다. 독립 검토에서 찾은 동일 병력 재파견, 예비·행동불능 자격과 제외 목록 누락을 수정했다. 양측의 물자와 복수 출발지 후보도 대조했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-BX",
+  "strict": "BLOCKED",
+  "title": "순찰 파견과 손실·보고 및 양측 인계",
+  "unresolved": "예비대 및 병종 확대 정오, 구간 누계 해석, 차량 동반 손실, 포로의 후속 경비·수송을 정식 처리로 승인하지 않는다. 다음 단계에서 추가 전환을 명령·회계 근거와 대조한다."
+}

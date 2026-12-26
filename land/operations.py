@@ -16,9 +16,10 @@ _LEDGER = ("bonus_limit","collapse","idle_gain","vacate_gain","static_cpa")
 _UNIT = {"toe","defense","close","ready","cpa","cohesion","transport","training","morale"}
 
 
-def _spec(c, positions):
+def _spec(c, positions, enabled=()):
     require(type(c) is dict and c.keys() == {"counters","terrain","cycles","reserve_dp","reach",
-            "weather","combat","transport","outcome","idle","ratings"} and c["idle"] == sorted(EMPTY)
+            "weather","combat","transport","outcome","idle","ratings"}
+            and enabled in ((),("PATROL",)) and c["idle"] == sorted(EMPTY.difference(enabled))
             and integer(c["reach"],1) and c["reach"] <= 12 and integer(c["cycles"],1)
             and c["cycles"] <= 16 and integer(c["reserve_dp"],1), "UNRESOLVED_BC_SCOPE")
     require(type(c["counters"]) is dict and c["counters"].keys() == positions.keys()
@@ -101,12 +102,12 @@ def _calendar(atmosphere):
                 for start,end in src.get(label,[])), "UNRESOLVED_BC_SEASON")
 
 
-def _create(c, hand, *, profile, date, holder, via):
+def _create(c, hand, *, profile, date, holder, via, enabled=()):
     spec = c["spec"]
     board,limits = hand["board"],hand["limits"]
     require(profile in ("DEV-CAMPAIGN","DEV-SHORT") and
             canonical(board) == canonical(c["setup"]["config"]["board"]), "BC_SETUP")
-    units,stats = _spec(spec,hand["units"])
+    units,stats = _spec(spec,hand["units"],enabled)
     battle_link.validate_tables(spec["combat"])
     r,atmosphere = spec["terrain"],spec["weather"]
     require(type(r) is dict and all(integer(r.get(k)) for k in
@@ -148,12 +149,12 @@ def _create(c, hand, *, profile, date, holder, via):
     return s
 
 
-def opening(*, setup, seed, receipt, spec):
+def opening(*, setup, seed, receipt, spec, enabled=()):
     c = deepcopy(dict(setup=setup,seed=seed,receipt=receipt,spec=spec))
     try:
         hand = initial.handoff(setup,seed,receipt)
         return _create(c,hand,profile=hand["profile"],date=hand["clock"],holder=hand["initiative"],
-                       via=["PRESET_"+hand["initiative"],"NEXT","ACK","ACK","NEXT"])
+                       via=["PRESET_"+hand["initiative"],"NEXT","ACK","ACK","NEXT"],enabled=enabled)
     except (KeyError,TypeError,AttributeError,IndexError) as exc:
         raise ValueError("BC_INPUT") from exc
 
@@ -415,12 +416,16 @@ def _apply(s,actor,op,args,roll):
         s["moved"] = []
         _go(s,"III.G.1","AGAIN","NEXT")
     elif op == "END":
-        _go(s,"HANDOFF","END","ACK",*(["ACK"] if actor == "CW" else []),
-            "NEXT","ACK","ACK","SKIP" if actor in s["participated"] else "PASS")
+        patrol_entry(s,actor)
+        _go(s,"HANDOFF","SKIP" if actor in s["participated"] else "PASS")
     elif op == "HANDOFF":
         _handoff(s,actor)
     else:
         raise ValueError("BC_UNKNOWN")
+
+
+def patrol_entry(s,actor):
+    _go(s,"III.L","END","ACK",*(["ACK"] if actor == "CW" else []),"NEXT","ACK","ACK")
 
 
 def apply(s,actor,op,args,roll):

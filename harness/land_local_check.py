@@ -42,6 +42,7 @@ _MODULES = (
     "disengage",
     "rearguard",
     "exchange",
+    "sortie",
 )
 
 
