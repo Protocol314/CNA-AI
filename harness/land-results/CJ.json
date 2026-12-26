@@ -1,0 +1,61 @@
+{
+  "added_tests": [
+    "tests_land.test_ordinal.Ordinal.test_book_without_required_keys_is_rejected",
+    "tests_land.test_ordinal.Ordinal.test_changed_duty_set_or_dates_rejected",
+    "tests_land.test_ordinal.Ordinal.test_declared_parent_counts_and_covered_set",
+    "tests_land.test_ordinal.Ordinal.test_earlier_and_later_unrelated_losses_remain_unchanged",
+    "tests_land.test_ordinal.Ordinal.test_failed_first_exit_cannot_reappear",
+    "tests_land.test_ordinal.Ordinal.test_missing_or_repeated_line_is_not_unique",
+    "tests_land.test_ordinal.Ordinal.test_named_individual_or_additional_hold_cannot_be_erased",
+    "tests_land.test_ordinal.Ordinal.test_only_one_nonordinal_match_and_no_name_change",
+    "tests_land.test_ordinal.Ordinal.test_projection_replaces_one_slot_without_duplicating_it",
+    "tests_land.test_ordinal.Ordinal.test_scope_must_have_a_documented_number_conflict",
+    "tests_land.test_ordinal.Ordinal.test_shared_dictionaries_are_equivalent_to_json",
+    "tests_land.test_ordinal.Ordinal.test_side_arm_size_and_extra_conflicts_are_not_fuzzy",
+    "tests_land.test_ordinal.Ordinal.test_spliced_service_and_untrusted_checks"
+  ],
+  "files": {
+    "harness/land_local_check.py": "e75b00289da01116d11e679908f3eb06e3e07318cddb15e7b5c91d7a50f684a4",
+    "harness/land_ordinal.py": "d84ee7be52a31c8c8b6fc31b8f05ccf4a9d5cedeaa5722f5366b930831635cba",
+    "land/REVIEW.md": "a9bd4d1664d6176a530e687c6e91ea3469f507eca50a095998cfe39e4d4116e4",
+    "land/ordinal.py": "89f8b74e59d5888483702ff2fe359b04df86ed17d3f6ba19336a851445efaa14",
+    "tests_land/test_ordinal.py": "1d4b348fd1dadf9821a1f4f49a7d75b599a077666669c938255b35730c3f7047"
+  },
+  "local": {
+    "activated": 0,
+    "anchor": "9746ed8254c8616ab2c87902199825162066246376f1bccac866b3d807671c26",
+    "assignments": 216,
+    "baseline": [
+      {
+        "departed": 203,
+        "held": 0,
+        "lost": 0,
+        "returned": 101
+      },
+      {
+        "departed": 199,
+        "held": 0,
+        "lost": 2,
+        "returned": 98
+      }
+    ],
+    "commands": 472,
+    "complete": 0,
+    "exact": 8,
+    "pairs": 9,
+    "retained_holds": 3,
+    "strict_grants": 0,
+    "trials": 8,
+    "unique_without_ordinal": 1
+  },
+  "passing": 1120,
+  "previous": "573cb64edf709feb64bc0b60f0fbe94c190c735966f35ed34a9db994fc845164",
+  "refs": "§§4.43a·19.11~14·19.26~28·20.81~85, 영연방 편제표·일정과 실물, BL·BM, H02, ADR CJ-01",
+  "result": "세 여단의 보병대대 9개 중 8개의 서수가 일치했다. 여단 내 순열 216가지 중 전 항목이 같은 경우는 없고 서수를 빼면 하나만 대응했다. 기준선 2개와 대리 ID의 조건 4개를 교차해 8회·472명령을 재생했다. 기준 소속과 기한·전력 조건을 유지하면 BM의 철수 201회·복귀 100회가 각각 203회·101회가 된다. 대리 ID 외의 판정은 변하지 않았다.",
+  "review": "독립 검토에서 기한·전력 2,916조합을 확인했다. 입력 해시가 같아도 메모리에서 두 사건이 사전을 공유하면 결과가 달라지는 결함과 원장 키 누락을 재현해 수정했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-CJ",
+  "strict": "BLOCKED",
+  "title": "서수 이견 1건의 개체 대응과 세 차례의 이력 대조",
+  "unresolved": "실물 명칭은 정정하지 않았다. 과거 보류 3건과 원본 이력은 그대로 두었다. 대리 ID를 실제 소속·배속, 충원·병력·도착·복귀 승인으로 확대할 수 없다. 다른 여단 각주의 날짜는 별도 검토한다."
+}

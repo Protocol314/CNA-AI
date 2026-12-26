@@ -54,6 +54,7 @@ _MODULES = (
     "corrected",
     "shoreline",
     "corridors",
+    "ordinal",
 )
 
 
