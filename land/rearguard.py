@@ -42,8 +42,9 @@ def validate(s,*,extra_nodes=()):
     disengage.validate(s,extra_nodes=(_ASSIGN,*extra_nodes))
     q = s["contest"]
     if q:
-        require(q["phase"] in ("ORDER","ASSAULT","ROUTES","CASUALTIES") and
-                s["node"] == (_ASSIGN if q["phase"] == "ORDER" else "III.G.3.f")
+        transitions = {"ORDER":_ASSIGN,"ASSIGN":_ASSIGN,"ABSORB":"III.G.3.e"}
+        require(q["phase"] in (*transitions,"ASSAULT","ROUTES","CASUALTIES") and
+                s["node"] == transitions.get(q["phase"],"III.G.3.f")
                 and not s["withdrawal"] and not s["retiring"] and not s["pending"],"BV_CLOCK")
         if q["phase"] != "ORDER":
             require(all(s["positions"][k]["at"] == q["site"] for k in q["defenders"]),
@@ -148,6 +149,14 @@ def _assault(s,roll):
         diff,result = b["differential"],b["result"]
         require(not result["capt_a"] and not result["capt_d"],"UNRESOLVED_BC_CAPTIVES")
         require(type(diff["final"]) is int,"UNRESOLVED_BC_DEFENSE_COST")
+    _report(s,diff,result)
+
+
+def _report(s,diff,result):
+    q = s["contest"]
+    ds = q["defenders"]
+    require(not result["capt_a"] and not result["capt_d"],"UNRESOLVED_BC_CAPTIVES")
+    require(q["automatic"] or type(diff["final"]) is int,"UNRESOLVED_BC_DEFENSE_COST")
     q.update(differential=diff,result=result,phase="ROUTES")
     if result["retreat"]:
         require(next(_plans(s),None) is not None,"UNRESOLVED_BV_PATH")
@@ -208,7 +217,9 @@ def _bill(s,claims):
     rates = s["config"]["spec"]["combat"]["rates"]
     engaged = q["result"]["engaged"]
     losses = {k:claims.get(k,0) for k in ds}
-    losses[a] = (s["stats"][a]["toe"]*q["result"]["loss_a"]+99)//100
+    def committed_toe(k):
+        return q["close_toe"][k] if "close_toe" in q else s["stats"][k]["toe"]
+    losses[a] = (committed_toe(a)*q["result"]["loss_a"]+99)//100
     if q["automatic"]:
         defense = rates["defend"]
         dp_a,dp_d = 0,table["no_defense_dp"]
@@ -220,8 +231,8 @@ def _bill(s,claims):
             require(all(Fraction(t["units"][k]["spent"])+rates["defend"] <=
                         accounts.summary(t["units"],k,t["rules"])["cpa"] for k in ds),
                     "UNRESOLVED_BC_DEFENSE_LOOP")
-        dp_a = encounter.clash["dp"](losses[a],s["stats"][a]["toe"],table)
-        committed = sum(s["stats"][k]["toe"] for k in q["contributors"])
+        dp_a = encounter.clash["dp"](losses[a],committed_toe(a),table)
+        committed = sum(committed_toe(k) for k in q["contributors"])
         dp_d = encounter.clash["dp"](sum(claims.values()),committed,table)
     for k in [a,*ds]:
         charge = rates["attack"] if k == a else defense
@@ -229,6 +240,7 @@ def _bill(s,claims):
         u["toe"] = battle_link.remaining(u["maximum"],u["toe"],losses[k])
         s["losses"][k] += losses[k]
         if k == a or k in q["contributors"]:
+            require(u["ready"] is not None and u["ready"][2] > 0,"UNRESOLVED_BC_AMMO")
             u["ready"][2] -= 1
         t["units"] = accounts.charge(t["units"],k,t["rules"],"ATTACK" if k == a else "DEFEND",
                                      str(charge),penalty=dp_a if k == a else dp_d)

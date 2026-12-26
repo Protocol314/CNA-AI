@@ -11,6 +11,7 @@ from . import (calendar, column, convoys, custody, deployment, encounter, fleet,
                raiders, rail, refit, remount, salvage, short_orders, terrain, theater,
                transit, weather, works, workshop, operations, recommission, campaign, short_game)
 from . import disengage, fallback, rearguard, season_clock, service, site_orders
+from . import exchange
 from .kernel import Session, canonical, digest, replay, require, token
 
 _COMPONENTS = (calendar, column, convoys, custody, deployment, encounter, fleet, initial,
@@ -20,7 +21,7 @@ _COMPONENTS = (calendar, column, convoys, custody, deployment, encounter, fleet,
 _LINKED = (operations, recommission, campaign, short_game)
 _REGISTRY = MappingProxyType({x.name:x for x in _COMPONENTS+_LINKED})
 require(len(_REGISTRY) == len(_COMPONENTS)+len(_LINKED), "DUPLICATE_COMPONENT")
-_REVIEW_GROUP = (site_orders, service, season_clock, fallback, disengage, rearguard)
+_REVIEW_GROUP = (exchange, site_orders, service, season_clock, fallback, disengage, rearguard)
 _REVIEW = MappingProxyType({x.name:x for x in _REVIEW_GROUP})
 require(len(_REVIEW) == len(_REVIEW_GROUP), "DUPLICATE_REVIEW_NAME")
 require(not _REGISTRY.keys() & _REVIEW.keys(), "DUPLICATE_REVIEW")
@@ -70,6 +71,8 @@ class Engine:
             return Disposition("PRE_ASSAULT_REVIEW",self.state["status"])
         if self._domain is rearguard:
             return Disposition("ARRIVAL_REVIEW",self.state["status"])
+        if self._domain is exchange:
+            return Disposition("FIRE_REVIEW",self.state["status"])
         return assess(self._domain.name,self.state)
 
     def observe(self, actor):

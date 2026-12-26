@@ -41,6 +41,7 @@ _MODULES = (
     "fallback",
     "disengage",
     "rearguard",
+    "exchange",
 )
 
 

@@ -1,0 +1,58 @@
+{
+  "added_tests": [
+    "tests_land.test_exchange.ExchangeTests.test_anti_markers_remain_at_original_sites",
+    "tests_land.test_exchange.ExchangeTests.test_armor_hits_before_close_never_debit_twice",
+    "tests_land.test_exchange.ExchangeTests.test_arriving_armor_can_be_hit_without_contributing",
+    "tests_land.test_exchange.ExchangeTests.test_empty_defending_close_due_to_last_hit_is_blocked",
+    "tests_land.test_exchange.ExchangeTests.test_fire_by_both_despite_no_hits",
+    "tests_land.test_exchange.ExchangeTests.test_held_defenders_not_marked_when_attack_is_lost",
+    "tests_land.test_exchange.ExchangeTests.test_incomplete_chart_rejected_before_either_assignment",
+    "tests_land.test_exchange.ExchangeTests.test_incomplete_coverage_and_changed_host_packet",
+    "tests_land.test_exchange.ExchangeTests.test_lost_attack_settles_without_close_rolls",
+    "tests_land.test_exchange.ExchangeTests.test_mixed_arrival_target_uses_separate_slot",
+    "tests_land.test_exchange.ExchangeTests.test_no_duplicate_role_assignments_or_enemy_claims",
+    "tests_land.test_exchange.ExchangeTests.test_no_initial_armored_target_needs_redirect_not_a_free_hit",
+    "tests_land.test_exchange.ExchangeTests.test_one_receipt_for_both_allocations_and_firing_sets",
+    "tests_land.test_exchange.ExchangeTests.test_only_actual_participants_are_marked_by_id",
+    "tests_land.test_exchange.ExchangeTests.test_order_of_sealed_commands_cannot_change_the_dice",
+    "tests_land.test_exchange.ExchangeTests.test_overwhelming_hits_block_whole_invalid_post",
+    "tests_land.test_exchange.ExchangeTests.test_protected_but_not_exposed_no_damage_draw_still_counts",
+    "tests_land.test_exchange.ExchangeTests.test_reply_alone_destroys_last_attacker_no_inferred_charges",
+    "tests_land.test_exchange.ExchangeTests.test_sealed_assignment_never_exposes_opposite_strength"
+  ],
+  "files": {
+    "harness/land_exchange.py": "cd2e634a363290d20578612e0761cdb3be1dd950a8bcc5673cb983585d3f9824",
+    "harness/land_local_check.py": "7e4c50a84dd6ddcdfedefb48db598653940127e59d7dd0f0ec9e2d364e48a0da",
+    "land/REVIEW.md": "0d9923f04a07da63c3776f29437108cf0f5ad5bf8c76de47254f9d665628ce87",
+    "land/encounter.py": "d314cd657b9eb71e06f93d61fb536dde831fec75eaaae54a41cde40f00413eb4",
+    "land/engine.py": "235149d30fe5fa3b5f39d4c135f4eb2dcb3636aa19ba9f762548d9bae84ae4a4",
+    "land/exchange.py": "d84e3b8240185a8cd1550170dc0172ec7c7f9009b71aaecbc77223ab0ae0b4f6",
+    "land/rearguard.py": "eb369e93ca65aac52ec04a43496ac32dea95793ec0d48a6deaaaaccfdc0cf94a",
+    "tests_land/test_exchange.py": "3d004061363bc45916e4fc50889509157ea0217f77f701e3e668d4454f4e0aa0"
+  },
+  "local": {
+    "anchor": "bf4a151e50e4a49789853d0aae0570c26c6d2f0bc75949e62d453f2d120f76bf",
+    "blocked": {},
+    "commands": 704,
+    "draws": 64,
+    "exchanges": {
+      "ACTIVE": 8,
+      "BOTH": 8,
+      "NONE": 8,
+      "OTHER": 8
+    },
+    "finished": 32,
+    "paired": 16,
+    "strict_grants": 0
+  },
+  "passing": 896,
+  "previous": "8ec5fee22efc92ecf23109891975ae4de216632c6fe33115bec59900c51386c6",
+  "refs": "§§5.2, 11.21~27, 13.28, 14, 15.2~8, A·D·E, AK·AL·BU·BV, ADR BW-01",
+  "result": "32건 704개 명령에서 양측 작전을 마쳤다. 현재 활동 측 사격, 상대 측 사격, 양측 사격, 무사격이 각각 8건이다. 제출 순서를 바꾼 16쌍의 상태·경유 결과가 같았다. 유효 대장갑 주사위 64개와 별도 판독본의 피해를 대조했다.",
+  "review": "독립 검토에서 부적합 표의 지연 오류와 대장갑만 사격한 부대·유보자의 개체 표시를 수정했다. 방어 측의 단독 사격만으로 공격 근접전이 취소된 경우 전투비를 확정하지 않는다. 손실 표지의 실제 발생 위치를 보존한다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-BW",
+  "strict": "BLOCKED",
+  "title": "대장갑 배정·사격 진영과 후속 근접전",
+  "unresolved": "합성 보호도와 역할별 시험 탄약 단위를 썼다. §14.23 재배정·방어 배정 소멸 등 미검증 분기는 보류한다. 다음은 누적 참가 이력을 적용한 실제 순찰 및 인계다."
+}

@@ -25,9 +25,13 @@ def foe(side):
 
 
 def opening(units, active, tables):
+    return formation(units,active,tables,arrivals=False)
+
+
+def formation(units,active,tables,*,arrivals):
     s = dict(units=units, active=active, tables=tables, fire={}, assignments={}, pinned=[],
              damage={}, losses={}, claims={}, points={}, no_exposure=[], result={}, reason="", phase="FIRE")
-    validate(s)
+    validate(s,arrivals=arrivals)
     if not any(u["gun"] for u in units.values()):
         s["phase"] = "ASSIGN"
     return s
@@ -38,7 +42,7 @@ def validate_initial(s):
             "AK_USE_REPLAY")
 
 
-def validate(s):
+def validate(s,*,arrivals=False):
     require(s["active"] in SIDES and s["phase"] in ("FIRE", "ASSIGN", "ABSORB", "DONE", "BLOCKED")
             and set(s["tables"]) == {"barrage", "anti", "close"}, "AK_PROFILE")
     for k, u in s["units"].items():
@@ -52,7 +56,9 @@ def validate(s):
                 and (not u["arrived"] or u["side"] != s["active"] and not u["gun"]),
                 "UNRESOLVED_AK_CLASS")
     live = [u for u in s["units"].values() if u["role"] != "rear" and not u["arrived"]]
-    require({u["side"] for u in live} == set(SIDES), "AK_PARTICIPANTS")
+    present = {u["side"] for u in live}
+    require(present == set(SIDES) or (arrivals and present == {s["active"]}
+            and any(u["arrived"] for u in s["units"].values())), "AK_PARTICIPANTS")
     require(len({u["origin"] for u in s["units"].values()
                  if u["side"] != s["active"] and u["role"] != "rear"}) == 1, "AK_TARGET")
     require(len(s["units"]) <= 32, "AK_FIXTURE_BOUND")
@@ -152,8 +158,9 @@ def _exchange(s, roll):
     s.update(phase="ABSORB", damage=damage)
 
 
-def _finish(s, roll):
-    active = s["active"]
+def balance(s):
+    """Account for simultaneous owner claims before deciding if a close roll exists."""
+    require(set(s["claims"]) == set(SIDES),"AK_CLAIMS")
     points = dict.fromkeys(SIDES, 0)
     for side in SIDES:
         losses = Counter()
@@ -166,12 +173,21 @@ def _finish(s, roll):
         side = u["side"]
         points[side] += (n - s["claims"][side].get("1"+k, 0)) * u["close"]
     s["points"] = points
+
+
+def close(s,roll):
+    active,points = s["active"],s["points"]
     require(points[active] > 0 and points[foe(active)] > 0, "UNRESOLVED_AK_EMPTY_CLOSE")
     table = s["tables"]["close"]
     diff = clash["calculate"](points[active], points[foe(active)], "battalion", "battalion", table)
     dice = [tuple(roll(len(table["prisoners"])) for _ in range(2)) for _ in range(2)]
     result = clash["resolve"](diff, *dice, table)
     s.update(result=asdict(result), differential=asdict(diff), phase="DONE")
+
+
+def _finish(s,roll):
+    balance(s)
+    close(s,roll)
 
 
 def apply(s, actor, op, args, roll):
