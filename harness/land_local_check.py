@@ -48,6 +48,7 @@ _MODULES = (
     "patrol_posts",
     "short_dates",
     "strength",
+    "vacancies",
 )
 
 

@@ -1,0 +1,61 @@
+{
+  "added_tests": [
+    "tests_land.test_vacancies.Vacancies.test_breakdown_and_retirement_cannot_convert_to_casualties",
+    "tests_land.test_vacancies.Vacancies.test_frozen_data_and_synthesized_vacancies_are_checked",
+    "tests_land.test_vacancies.Vacancies.test_frozen_denominator_does_not_shrink_with_losses",
+    "tests_land.test_vacancies.Vacancies.test_holds_cannot_be_bypassed_by_substitution_or_close",
+    "tests_land.test_vacancies.Vacancies.test_hq_casualty_severs_all_links_to_it_before_rebuilding",
+    "tests_land.test_vacancies.Vacancies.test_mere_detachment_and_absence_do_not_open_slots",
+    "tests_land.test_vacancies.Vacancies.test_missing_training_site_and_stock_never_debit",
+    "tests_land.test_vacancies.Vacancies.test_missing_verb_never_revives_a_small_casualty",
+    "tests_land.test_vacancies.Vacancies.test_no_replacement_with_other_assignment_or_unknown_attachment",
+    "tests_land.test_vacancies.Vacancies.test_one_survivor_restores_only_the_hq_at_the_threshold",
+    "tests_land.test_vacancies.Vacancies.test_org_refit_may_not_silently_cross_collapse",
+    "tests_land.test_vacancies.Vacancies.test_partial_refit_bills_attached_parent_and_preserves_identity",
+    "tests_land.test_vacancies.Vacancies.test_previously_reassigned_unit_vacates_a_slot",
+    "tests_land.test_vacancies.Vacancies.test_reject_repeated_or_fictitious_assignments_and_physical_ids",
+    "tests_land.test_vacancies.Vacancies.test_retired_hq_wrong_destination_needs_explicit_retarget",
+    "tests_land.test_vacancies.Vacancies.test_survivor_attached_to_another_hq_cannot_back_both",
+    "tests_land.test_vacancies.Vacancies.test_training_collapse_and_fractional_overrun_block_changes",
+    "tests_land.test_vacancies.Vacancies.test_two_slots_require_distinct_substitutes",
+    "tests_land.test_vacancies.Vacancies.test_unknown_loss_order_does_not_change_the_denominator",
+    "tests_land.test_vacancies.Vacancies.test_vacancy_and_actual_reassignment",
+    "tests_land.test_vacancies.Vacancies.test_withdrawal_while_reassigned_needs_a_dated_history"
+  ],
+  "files": {
+    "harness/land_local_check.py": "3f82c8e5d221001f42beb245a0449da7b1d0a93e952e2474f72e64722dc1445a",
+    "harness/land_vacancies.py": "86ccdd68da6910478c805da483cec040c9b534d3f47e189cee7bdae87dd913ac",
+    "land/REVIEW.md": "eaedb494e38cbdf1f6d741cb9d8cdb7d96e2750f2ff8c3a730e4db3bdf4795eb",
+    "land/engine.py": "a49ab614aa5c4984826c1fa54cafeb9f5171bf14193684aa8d0e0e6be4a3121f",
+    "land/vacancies.py": "85e1972cc4dc2dfc18530de6b42b580d72b3b15fb2bb0cb45943131e0b37a417",
+    "tests_land/test_vacancies.py": "4d8bf347af703a6023b3a49a211d3220fbbb8e41cadb01d1703a5785a5531374"
+  },
+  "local": {
+    "actions": {
+      "CLOSE": 68,
+      "REBUILD": 14,
+      "REFIT": 54,
+      "REPLACE": 36,
+      "RETARGET": 18
+    },
+    "anchor": "ed6f42011eb6596ed60a0b5064a08b6dfd8fbd6be3cacfe700c8f73a71f583fe",
+    "commands": 190,
+    "replays": 144,
+    "results": {
+      "DONE": 68,
+      "UNRESOLVED_CD_FRAME": 40,
+      "UNRESOLVED_CD_LOSS": 36
+    },
+    "strict_grants": 0
+  },
+  "passing": 1021,
+  "previous": "f949c7a453a85543bf80c687449b240ca61d2e049d74b0a49ef6df80b12212e0",
+  "refs": "§§19.21~23·19.45·19.61~68 및 부록, ADD-13, AO·AP·BN, ADR CD-01",
+  "result": "실제 명부를 바탕으로 손실 원인과 부대 상태를 구성한 144건을 재생했다. 68건 마감 중 본부 재건 14회, 생존 부대 보충 54회, 공석 대체 36회였다. 고장 36건과 본부 손실 시점의 이력이 불명확한 40건은 진행하지 않았다.",
+  "review": "독립 검토가 확인한 훈련·행동불능 중 대체, 분수 초과 지출과 충원 비용에 따른 붕괴, 철수와 재소속의 중첩을 차단했다. 소멸한 본부와의 관계를 종료하고 자격이 있는 실제 식별자, 각 부대의 CP·응집도, 재고와 대체 이력을 대조했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-CD",
+  "strict": "BLOCKED",
+  "title": "본부 복원과 대대 소속의 공석·충원·대체 처리",
+  "unresolved": "부록에서 생략된 술어, 타 본부 간 실제 이력과 복원 전력은 미확정이다. 합성 손실을 적용한 조직 창은 실제 편제 승인이나 이동·항복·보급 처리를 포함하지 않는다."
+}
