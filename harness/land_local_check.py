@@ -43,6 +43,7 @@ _MODULES = (
     "rearguard",
     "exchange",
     "sortie",
+    "transitions",
 )
 
 

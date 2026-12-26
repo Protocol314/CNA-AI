@@ -1,0 +1,82 @@
+{
+  "added_tests": [
+    "tests_land.test_transition_audit.TransitionTests.test_anti_without_expense_is_unproven",
+    "tests_land.test_transition_audit.TransitionTests.test_defensive_fire_not_credited_to_initiator",
+    "tests_land.test_transition_audit.TransitionTests.test_edges_are_individual_witnesses",
+    "tests_land.test_transition_audit.TransitionTests.test_false_positive_patrol_input",
+    "tests_land.test_transition_audit.TransitionTests.test_malformed_payload_is_an_explicit_rejection",
+    "tests_land.test_transition_audit.TransitionTests.test_manifest_and_frame_fail_closed",
+    "tests_land.test_transition_audit.TransitionTests.test_moved_before_explicit_close",
+    "tests_land.test_transition_audit.TransitionTests.test_no_inference_from_an_empty_pass",
+    "tests_land.test_transition_audit.TransitionTests.test_no_ready_stocks_for_a_silent_arrival",
+    "tests_land.test_transition_audit.TransitionTests.test_one_window_not_one_edge_per_sortie",
+    "tests_land.test_transition_audit.TransitionTests.test_order_identity_is_independent_of_client_ids",
+    "tests_land.test_transition_audit.TransitionTests.test_receipt_cannot_drop_a_window",
+    "tests_land.test_transition_audit.TransitionTests.test_refusal_cannot_represent_a_launch",
+    "tests_land.test_transition_audit.TransitionTests.test_repaired_receipt_tip_does_not_authenticate_forged_randomness",
+    "tests_land.test_transition_audit.TransitionTests.test_same_reading_despite_player_order",
+    "tests_land.test_transition_audit.TransitionTests.test_unearned_retirement_is_rejected",
+    "tests_land.test_transition_audit.TransitionTests.test_volley_must_preserve_non_ammunition_supply"
+  ],
+  "files": {
+    "harness/land_local_check.py": "e8c3e7f2a57667cc04fafd92abcfddceec5a3350564083b9d2520fd49901ab5e",
+    "harness/land_transitions.py": "397c74ddcdeb9a67247efac964c1f399bcfb92ce3b93f763f876023b1a8b11eb",
+    "land/REVIEW.md": "b9431afbb6bdfb1185d7f72d2c33a3b2283ee53d0b35fd551c6b55d70821042b",
+    "land/transition_audit.py": "ccca0240293cf68577eb56e1df93837aa6b6dc5474dd8caba5971133046fc8ad",
+    "tests_land/test_transition_audit.py": "5f398a4d8aa1a15aafb1362c797e3ccf981476fddbbeb396fad547403346014a"
+  },
+  "local": {
+    "accepted": 750,
+    "anchor": "d0f739808475505da32f398a54d0b89663ac3a8aa3e5f18633dca6c039695305",
+    "by_stage": {
+      "BT": 12,
+      "BU": 23,
+      "BV": 22,
+      "BW": 32,
+      "BX": 32
+    },
+    "catalog": 67,
+    "commands": 2282,
+    "controls": 46,
+    "excluding_controls": {
+      "ACTIVE": 4,
+      "BOTH": 4,
+      "OTHER": 4,
+      "PATROL": 48,
+      "RETREAT": 53
+    },
+    "live_dependencies": 0,
+    "missing": 0,
+    "new_edges": 54,
+    "new_transitions": 7628,
+    "ports": 32,
+    "prior": 62,
+    "raw": 758,
+    "reached": 67,
+    "statuses": {
+      "BLOCKED": 2,
+      "OS_COMPLETE": 119
+    },
+    "stopped": {
+      "UNRESOLVED_BT_SUPPLY": 2
+    },
+    "strict_grants": 0,
+    "witnesses": {
+      "ACTIVE": 10,
+      "BOTH": 10,
+      "OTHER": 10,
+      "PATROL": 48,
+      "RETREAT": 63
+    }
+  },
+  "passing": 935,
+  "previous": "13d5af809521d3e53ec153340d0c525eebfa1356fa12babe1f5b6684dffc0f0b",
+  "refs": "§5·§§13~16, A·BG·BT~BX, ADR BY-01",
+  "result": "기록 121건의 명령 2,282개와 난수 758개(채택 750개), 전환 7,628회를 대조했다. 완료 119건, 보급 방향 없는 원표본과 재실행 중단 2건이다. 대조군 46건을 제외해도 후퇴 53회·사격 세 유형 각 4회·순찰 48회가 양측에 걸쳐 관측됐다. 기존 표본과 합친 전환 종류는 62개에서 67개로 늘었다.",
+  "review": "독립 검토로 찾은 비사격 도착자의 빈 탄약 기록, 동일 명령의 ID 변경과 잘못된 초기 상태 처리를 수정했다. 명령 수와 효과 발생 횟수는 경기 수로 환산하지 않는다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-BY",
+  "strict": "BLOCKED",
+  "title": "명령·회계에 따른 전환 67종 대조",
+  "unresolved": "전환 67종은 §5의 관측 범위다. 전술 전체의 독립 구현, §48 실효 처리 및 예외 없는 통과를 뜻하지 않는다. 다음은 누적 전력·순찰 재고의 작전 이월이다."
+}
