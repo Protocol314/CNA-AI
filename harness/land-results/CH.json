@@ -1,0 +1,65 @@
+{
+  "added_tests": [
+    "tests_land.test_shoreline.Shoreline.test_blank_margin_cannot_confirm_an_ocean_hex",
+    "tests_land.test_shoreline.Shoreline.test_composite_direction_uses_same_edge_both_ways",
+    "tests_land.test_shoreline.Shoreline.test_compound_does_not_erase_a_contrary_direction",
+    "tests_land.test_shoreline.Shoreline.test_different_far_end_does_not_remove_near_cost",
+    "tests_land.test_shoreline.Shoreline.test_immutable_evidence_and_only_bj_holds",
+    "tests_land.test_shoreline.Shoreline.test_no_hex_and_missing_name_are_different",
+    "tests_land.test_shoreline.Shoreline.test_old_readings_and_new_directions_both_needed",
+    "tests_land.test_shoreline.Shoreline.test_omitted_even_and_opposite_edge_do_not_participate",
+    "tests_land.test_shoreline.Shoreline.test_one_clear_half_cannot_create_shared_ground",
+    "tests_land.test_shoreline.Shoreline.test_one_outer_sea_cell_excludes_only_its_own_leg",
+    "tests_land.test_shoreline.Shoreline.test_partial_number_has_only_a_cost_comparison",
+    "tests_land.test_shoreline.Shoreline.test_printed_names_and_partial_do_not_grant_movement",
+    "tests_land.test_shoreline.Shoreline.test_rail_never_grants_transport_or_road_upgrade",
+    "tests_land.test_shoreline.Shoreline.test_sea_needs_an_entire_endpoint",
+    "tests_land.test_shoreline.Shoreline.test_water_requires_both_readers_and_prior_support"
+  ],
+  "files": {
+    "harness/land_local_check.py": "8cd231a55dd0fead60f086ba5c7c1feae034569ef2226f3f259280077afa18af",
+    "harness/land_shoreline.py": "c20199e40606c93d70671b646a0961132d8c44e8cf6c2a156c93284ab18c32d7",
+    "land/REVIEW.md": "1a15a575fa2828942e4849b0379ef96f6653e7daea3123a4dcf30d52db8f40a8",
+    "land/shoreline.py": "c30f520442e56200a3cca4c010b0e36810c7612fb64d237d5deb00c9a2b00d82",
+    "tests_land/test_shoreline.py": "5d913811d73d28a60f90b79544dfbe419836230080c6541b6e8e9e2103339c16"
+  },
+  "local": {
+    "anchor": "f13eca5c9755d389738c868b91786208fc69d694c133d3aec0144a6187ff40ba",
+    "basis": {
+      "ABSENT": 2,
+      "HOLD": 6,
+      "PRINT": 1,
+      "SLOT": 33,
+      "WATER": 9
+    },
+    "checks": 584,
+    "differences": 9,
+    "outcomes": {
+      "ILLEGAL_ESCARPMENT": 6,
+      "ILLEGAL_OFF_MAP": 16,
+      "ILLEGAL_SALT": 8,
+      "ILLEGAL_WATER": 72,
+      "UNRESOLVED_CH_OVERLAP": 16,
+      "UNRESOLVED_CH_SURFACE": 32,
+      "UNRESOLVED_SALT_ROAD": 4,
+      "quote": 430
+    },
+    "reasons": {
+      "OVERLAP": 2,
+      "SURFACE": 4
+    },
+    "rows": 33,
+    "sides": 51,
+    "strict_grants": 0
+  },
+  "passing": 1090,
+  "previous": "37aac2ed097ab87664116cdd6a567a330d85019db68e7f79d7a421eb7e62d2bd",
+  "refs": "지도 A~E, §§4.1·8.31~37·8.41~45, H01, BI·BJ, ADR CH-01",
+  "result": "33행 중 9행의 두 판독이 달랐다. 51개 변 중 바다 9개와 칸 부재 2개는 육상 연결에서 제외했다. 번호 전체를 확인한 1개와 일부가 가려진 33개는 비용을 별도 대조했다. 584건 중 430건에 비용을 산출했고 102건은 불가, 52건은 판정을 보류했다.",
+  "review": "독립 검토에서 번호 존재와 부재가 충돌한 경우와 기존 경사 방향이 뒤집힌 복합 판독을 재현해 차단했다. 수정 전후 원본 결과는 같다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-CH",
+  "strict": "BLOCKED",
+  "title": "지도 접합부 잔여 51개 변의 해안·방향·비용 재검증",
+  "unresolved": "지면 미확정 4개 변과 중첩면 충돌 2개 변, 차량 염지 도로 비용 4건을 보류했다. 가려진 번호의 위치 검산은 도엽 통합·이동 승인이 아니다."
+}

@@ -52,6 +52,7 @@ _MODULES = (
     "assault_balance",
     "redirect",
     "corrected",
+    "shoreline",
 )
 
 
