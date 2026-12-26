@@ -51,6 +51,7 @@ _MODULES = (
     "vacancies",
     "assault_balance",
     "redirect",
+    "corrected",
 )
 
 

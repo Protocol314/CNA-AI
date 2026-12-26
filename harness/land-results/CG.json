@@ -1,0 +1,62 @@
+{
+  "added_tests": [
+    "tests_land.test_corrected.Corrected.test_corrupt_interval_prior_upper_bound_or_column",
+    "tests_land.test_corrected.Corrected.test_do_not_leak_approval_or_rejected_dice",
+    "tests_land.test_corrected.Corrected.test_do_not_promote_an_unapplied_entry",
+    "tests_land.test_corrected.Corrected.test_grid_precisely_one_row",
+    "tests_land.test_corrected.Corrected.test_no_replacement_roll_or_new_command",
+    "tests_land.test_corrected.Corrected.test_normal_two_sided_fire_uses_the_same_certificate",
+    "tests_land.test_corrected.Corrected.test_pair_and_sum_preserved",
+    "tests_land.test_corrected.Corrected.test_pinned_column_after_declined_or_accepted_transfer",
+    "tests_land.test_corrected.Corrected.test_pinned_exception_recovers_its_own_column",
+    "tests_land.test_corrected.Corrected.test_skip_nonoverlapping_roll",
+    "tests_land.test_corrected.Corrected.test_state_copy_and_source_are_checked",
+    "tests_land.test_corrected.Corrected.test_unbounded_zero_and_duplicate_retreat_rejected_at_setup",
+    "tests_land.test_corrected.Corrected.test_unrelated_gap_survives_even_with_valid_authority"
+  ],
+  "files": {
+    "harness/land_corrected.py": "2e0abe14d729b24ededcf8022a37b6c9ac4374ef17f17e6cab21eae6e7043710",
+    "harness/land_local_check.py": "93ed66afc4de587b29c55c7d6be23c67e80cd5be59021edecf751e18d5b8e763",
+    "land/REVIEW.md": "7469826cd27c500677953146b860fc8f770887958202a9b8c96c628155ff0dea",
+    "land/corrected.py": "4c50c881631ffdbd5f11a53b5fc2e95eabc23a36bd3049fbeb395f6bf723ff7d",
+    "land/engine.py": "b99fcedacf6a643d80af24595be370d1fe4d74887bcc3f1794958dba7881e8c0",
+    "land/redirect.py": "0d0496f4dc785ea446043aa5f7d973474aee54325155bcf9c9fe1625ea081113",
+    "land/strength.py": "b82bc768f02db0459e8ea05f236c92449392207f4603f05c669b212f450524c6",
+    "tests_land/test_corrected.py": "7517137307b79349b1dc39064dc0da6a0d23771ba3db58117d2d183d6045a638"
+  },
+  "local": {
+    "affected": 2,
+    "affected_seeds": 1,
+    "anchor": "9ef1550bab30ad8056a3d5895aa466e258cb6d979e1e38ec4707811fd2733405",
+    "checks": 23328,
+    "commands": 821,
+    "extra_draws": 0,
+    "missing": 4,
+    "outcomes": {
+      "DONE": 63,
+      "RECHECK": 5,
+      "UNRESOLVED_CE_DEFENSE_LOST": 5,
+      "UNRESOLVED_CE_REAR": 1,
+      "UNRESOLVED_CF_SCALE": 24,
+      "UNRESOLVED_CF_TRANSFER_LOSS": 14
+    },
+    "replays": 112,
+    "retained": 110,
+    "strict_grants": 0,
+    "surface": {
+      "corrected": 216,
+      "gap": 108,
+      "same": 23004
+    }
+  },
+  "passing": 1075,
+  "previous": "43cada3482e8c5cb0086fc371df27e70a5035665ea2b0ceeb511a6d559ca59e3",
+  "refs": "SEP-034-1, §§15.27·15.71~79, P1-R13 H05, AL·BP·CF, ADR CG-01",
+  "result": "CF의 112건·821개 명령에서 단일 시드 2건이 승인된 방어 열의 겹침으로 중단됐음을 확인했다. 명령과 난수 소비를 바꾸지 않고 두 건을 마쳤다. 나머지 110건은 상태와 판정이 같았다. 전 열의 주사위 조합 23,328건 중 216건은 정정 구간, 23,004건은 동일 결과, 108건은 결측 차단이다.",
+  "review": "독립 검토에서 전원 고정 후 전환을 수락하거나 거절한 경우, 0점 열이 없는 표와 후퇴 범위 중복을 재현해 수정했다. 정정 범위와 무관한 결측은 별도 합성 열로 검증했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-CG",
+  "strict": "BLOCKED",
+  "title": "근접전표 승인 구간을 이미 소비한 주사위로 재판정",
+  "unresolved": "근접전 3셀과 사기 1셀은 미해결이다. 전력·손실 배분·후퇴·후속 판정과 strict 승인은 분리한다."
+}

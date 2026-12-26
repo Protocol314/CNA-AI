@@ -101,6 +101,10 @@ def _tables(tables):
         for side in ("attack","defend"):
             encounter.clash["_caps"](row[side],c)
     encounter.clash["_bands"](c["columns"])
+    require(c["columns"][0]["hi"] < 0,"CC_LEFT_BOUND")
+    for row in c["columns"]:
+        moves = [n for band in row["retreat"] for n in band]
+        require(len(moves) == len(set(moves)),"CC_RETREAT")
     require(all(type(x) is list and len(x) == 4 and x[0] in {r["lo"] for r in c["columns"]}
             and x[1] in ("attack","defend") and x[2] in codes and x[3] in codes
             and x[2] <= x[3] for x in c["gaps"]),"CC_GAP")

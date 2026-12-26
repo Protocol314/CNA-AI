@@ -106,21 +106,28 @@ def _reply(s,amount,roll):
     s["phase"] = "RETURN_LOSS"
 
 
-def _settle(s,claim,roll):
-    front = s["front"]
-    b = deepcopy(front["battle"])
+def _balanced(s,claim):
+    """Rebuild the post-return scores on a private copy for CRT comparison."""
+    b = deepcopy(s["front"]["battle"])
     a = b["active"]
     d = encounter.foe(a)
     b.update(phase="ABSORB",reason="",damage={a:s["reply_damage"],d:0},
              claims={a:deepcopy(claim),d:{}})
     encounter.balance(b)
+    if b["points"][a]:
+        b["points"][a] += s["raw_bonus"]
+    return b
+
+
+def _settle(s,claim,roll):
+    front = s["front"]
+    b = _balanced(s,claim)
     s["losses"] = deepcopy(b["losses"])
     # Changing strength never creates a participant. An actual shooting
     # loss leaves the transferred share uncertain, not automatically free.
-    if s["raw_bonus"] and b["points"][a]:
+    if s["raw_bonus"] and b["points"][b["active"]]:
         require(not any(n and k.startswith("0") for k,n in claim.items()),
                 "UNRESOLVED_CF_TRANSFER_LOSS")
-        b["points"][a] += s["raw_bonus"]
     if all(b["points"].values()):
         strength._Review.assault(b)
         encounter.close(b,roll)
