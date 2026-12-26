@@ -127,7 +127,7 @@ def validate(s):
                 and s["stats"].keys() == m["units"].keys(),"BX_UNITS")
         logs.append(m)
     require(len({row["active"] for row in logs}) == len(logs),"BX_DUPLICATE")
-    for site,stock in c["stores"].items():
+    for site,stock in s.get("depot_start",c["stores"]).items():
         points = sum(row["dispatched"].get(site,0) for row in logs)
         expected = [n-points*c["rules"][key] for key,n in zip(("ammo","fuel"),stock,strict=True)]
         require(s["stores"][site] == expected and all(integer(n) for n in expected),"BX_PRICE")

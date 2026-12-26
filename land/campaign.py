@@ -54,16 +54,28 @@ def _offset(at):
     return (at[0]-1)*3+at[1]-1
 
 
-def _validate(s,start,stop):
-    ops.validate(s)
+def _validate(s,start,stop,*,field=False):
+    if field:
+        from . import sortie
+        sortie.validate(s)
+    else:
+        ops.validate(s)
     spec,t = s["config"]["spec"],s["turn"]
     require(integer(t["portion"]) and t["portion"] <= 1 and
             type(s["participated"]) is list and all(k in SIDES for k in s["participated"])
             and s["participated"] == sorted(set(s["participated"])) and type(s["held"]) is bool,
             "BD_PORTION")
     if s["status"] == "RUNNING":
-        require(t["phase"] in _PHASES[s["node"]] and
-                (s["node"] == "III.G.3.f") == bool(s["pending"]), "BD_WINDOW")
+        if field:
+            tactical = {"III.G.3.c":("G",),"III.G.3.d":("G",),"III.G.3.e":("G",),
+                        "III.L":("G","G4")}
+            require(t["phase"] in (_PHASES | tactical)[s["node"]] and not s["pending"]
+                    and (s["node"] == "III.G.3.f") ==
+                    bool(s["contest"] and s["contest"]["phase"] in ("ASSAULT","ROUTES","CASUALTIES")),
+                    "BZ_WINDOW")
+        else:
+            require(t["phase"] in _PHASES[s["node"]] and
+                    (s["node"] == "III.G.3.f") == bool(s["pending"]), "BD_WINDOW")
     if s["held"]:
         require(spec["outcome"] is not None and
                 victory.occupies(spec["outcome"]["config"],ops._picture(s)), "BD_HOLD")
@@ -147,8 +159,10 @@ def choices(s,actor):
 
 def _carry(s):
     # Capture material state without embedding a replay prefix in each event.
-    return digest([s[k] for k in ("positions","stats","parked","vehicles","broken","sites",
-                                  "engaged","pairs","losses")] + [s["turn"]["units"]])
+    fields = ("positions","stats","parked","vehicles","broken","sites","engaged","pairs","losses")
+    if "field_history" in s:
+        fields += ("contact","stores","custody","field_history")
+    return digest([s[k] for k in fields] + [s["turn"]["units"]])
 
 
 def _close(s,first,holder):

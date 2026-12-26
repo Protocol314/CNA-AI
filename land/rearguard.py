@@ -10,7 +10,7 @@ from itertools import product
 from math import prod
 
 from . import accounts, atlas, battle_link, disengage, encounter, fallback, maneuver
-from . import operations as ops, orders
+from . import operations as ops, orders, victory
 from .kernel import canonical, integer, require
 from .loss_pool import allocations
 
@@ -184,6 +184,20 @@ def _fits(s,plan):
     return True
 
 
+def _decisive_step(s,plan):
+    """Check each simultaneous step. No clock or real ledger is advanced."""
+    if "field_history" not in s:
+        return None
+    live = ops._picture(s)
+    config = s["config"]["spec"]["outcome"]["config"]
+    for step,group in enumerate(_walk(plan),1):
+        for k,site in group.items():
+            live[k]["site"] = site
+        if victory.check(config,live,s["date"],held=False,turn_end=False):
+            return step
+    return None
+
+
 def _plans(s):
     q = s["contest"]
     ds = q["defenders"]
@@ -191,7 +205,7 @@ def _plans(s):
     require(prod(map(len,routes)) <= 4096,"UNRESOLVED_BV_OPTIONS")
     for paths in product(*routes):
         plan = dict(zip(ds,paths,strict=True))
-        if _fits(s,plan):
+        if _fits(s,plan) and _decisive_step(s,plan) in (None,max(map(len,paths))):
             yield plan
 
 
@@ -200,7 +214,8 @@ def _claims(s):
     table = _table(s)
     up = not q["automatic"] and q["differential"]["column"] >= table["overrun_start"]
     toe = {k:s["stats"][k]["toe"] for k in q["defenders"]}
-    missed = {k:q["result"]["retreat"]-len(path) for k,path in q["plan"].items()}
+    due = _decisive_step(s,q["plan"]) or q["result"]["retreat"]
+    missed = {k:due-len(path) for k,path in q["plan"].items()}
     yield from allocations(toe,q["result"]["loss_d"],missed,table["refused_percent"],up)
 
 
@@ -264,7 +279,8 @@ def _bill(s,claims):
         require(not s["terminal"] or all(pos[k]["at"] == path[-1] for k,path in q["plan"].items()
                                          if path),"UNRESOLVED_BV_INTERRUPTION")
     remaining = [k for k in ds if pos[k]["at"] == q["site"]]
-    if not remaining:
+    interrupted = "field_history" in s and s["terminal"] is not None
+    if not remaining and not interrupted:
         fallback._recover(s,a)
         s["vacated"].append(q["site"])
     for k in remaining:
@@ -274,7 +290,8 @@ def _bill(s,claims):
     s["participated"] = sorted(set(s["participated"]) | {t["active"]})
     s["arrival_log"].append(q)
     s["contest"] = None
-    ops._after(s,True)
+    if not interrupted:
+        ops._after(s,True)
     if not any(q["plan"].values()):
         ops.probe(s)
 

@@ -1,0 +1,68 @@
+{
+  "added_tests": [
+    "tests_land.test_field_campaign.FieldCampaignTests.test_battle_costs_persist_but_no_permanent_patrol_exclusion",
+    "tests_land.test_field_campaign.FieldCampaignTests.test_blocked_second_portion_cannot_increment_completed_stages",
+    "tests_land.test_field_campaign.FieldCampaignTests.test_decisive_route_stops_before_the_next_phase",
+    "tests_land.test_field_campaign.FieldCampaignTests.test_forced_weather_losses_reuse_the_reduced_balance",
+    "tests_land.test_field_campaign.FieldCampaignTests.test_forged_closure_or_restart_rejected",
+    "tests_land.test_field_campaign.FieldCampaignTests.test_new_clock_requires_a_complete_host_book",
+    "tests_land.test_field_campaign.FieldCampaignTests.test_no_guards_in_a_manifest_stops_captivity_handoff",
+    "tests_land.test_field_campaign.FieldCampaignTests.test_no_retreat_through_first_decisive_site",
+    "tests_land.test_field_campaign.FieldCampaignTests.test_old_report_survives_only_in_owners_last_segment",
+    "tests_land.test_field_campaign.FieldCampaignTests.test_only_os_quota_renews_between_patrol_cycles",
+    "tests_land.test_field_campaign.FieldCampaignTests.test_posted_loss_changes_next_strength_and_does_not_repeat",
+    "tests_land.test_field_campaign.FieldCampaignTests.test_pre_assault_withdrawal_position_crosses_week_boundary",
+    "tests_land.test_field_campaign.FieldCampaignTests.test_prior_closure_cannot_be_replaced_in_the_active_clock",
+    "tests_land.test_field_campaign.FieldCampaignTests.test_regular_movement_spent_is_separate_from_depot_stock",
+    "tests_land.test_field_campaign.FieldCampaignTests.test_resume_during_a_partially_assigned_exchange",
+    "tests_land.test_field_campaign.FieldCampaignTests.test_three_closures_one_election_no_extra_recovery"
+  ],
+  "files": {
+    "harness/land_field_campaign.py": "d0a4d24773de251c094459d1c9c4bb6c13b4cb9280cff786a357fdae93ff7c2e",
+    "harness/land_local_check.py": "e984c10dbd8b6a72ff6fbb72f24465f8f4909ccb4b3e8563171b226823e668bb",
+    "land/REVIEW.md": "6dc886eace835b285045a9408ba43826f53e03713b6b9369b248b3ab9c7d23f4",
+    "land/campaign.py": "7fabf5f9ad5bb4ff607d1bd0f836314f68389cbd999110fafaef371d4261382b",
+    "land/engine.py": "c7ca4f8bedcd29d9bbdd8728951effeb3c9a628776b630f05c6a44f6998a96c6",
+    "land/field_campaign.py": "34ee8b19976b1af62352aaa5d1bfe2b1f3ac7d9cf40579bd2f2990f51cb2cb3a",
+    "land/rearguard.py": "d68be7f88231f44a1cb0294239800dd9669a0d27896a9a4d6c9be5fe88c497a0",
+    "land/sortie.py": "d282ba294796f7d3b9656d2eac088138bc720d24c4642ee0106ac9c877ac8a31",
+    "tests_land/test_field_campaign.py": "8bcdaf1127e1e7ce6586553e39c1f625eab2d1c16f5fd1266e00dfa547624458"
+  },
+  "local": {
+    "accepted": 1419,
+    "anchor": "c52eacc67dee7315d045b6ae01c437e1fdb9388d72e0208e940ac9f717a575b3",
+    "boundaries": {
+      "calendar": "BLOCKED",
+      "next_turn": "TERMINAL",
+      "turn_end": "TERMINAL"
+    },
+    "carried": 14,
+    "commands": 7035,
+    "long_gt": 111,
+    "long_os": 333,
+    "portions": 822,
+    "prefixes": 32,
+    "repeated": 2,
+    "stopped": {
+      "UNRESOLVED_AV_CONFLICT": 1,
+      "UNRESOLVED_BZ_CUSTODY": 18
+    },
+    "strict_grants": 0,
+    "weather": {
+      "hot": 95,
+      "normal": 149,
+      "rain": 48,
+      "sand": 41
+    }
+  },
+  "passing": 951,
+  "previous": "1255bce99b648d6e77b99e48d580d40038966e2535f847f5accc546ffe084178",
+  "refs": "§§5·6·13~16·29·64, BD·BQ·BX·BY, ADR BZ-01",
+  "result": "BX 원장 32개를 같은 명령·시드로 대조했다. 14건은 네 작전 단계를 닫고 18건은 경비 인계에서 멈췄다. 양측의 반복 파견·손실 두 표본, 턴 말과 새 주의 조기 종료, 달력 충돌을 구분했다. 별도 무전투 표본으로 BQ 본문 선택의 기상 333회와 111턴 시계, 정상 종결을 재생했다. 전체 명령 7,035개다.",
+  "review": "회복 시험의 잘못된 양수 기대값을 바로잡고 독립 검토에서 발견한 강제 후퇴 중 최초 종료점 통과와 전투 단계 초과, 턴 말 시계·보류 검증을 수정했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-BZ",
+  "strict": "BLOCKED",
+  "title": "전투·순찰과 연속 작전의 이월 검사",
+  "unresolved": "실제 전역 재고, 다른 기상 판본, 전술 행동이 있는 111턴과 경비 인계를 검증한 결과로 확대하지 않는다. 다음은 순찰로 생긴 포로의 위치·인계와 경비 의무다."
+}

@@ -44,6 +44,7 @@ _MODULES = (
     "exchange",
     "sortie",
     "transitions",
+    "field_campaign",
 )
 
 
