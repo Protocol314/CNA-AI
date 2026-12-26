@@ -57,6 +57,7 @@ _MODULES = (
     "ordinal",
     "availability",
     "realignment",
+    "grade_bounds",
 )
 
 

@@ -1,0 +1,50 @@
+{
+  "added_tests": [
+    "tests_land.test_grade_bounds.GradeBoundsTests.test_assignment_only_never_changes_grade",
+    "tests_land.test_grade_bounds.GradeBoundsTests.test_attach_detach_reattach_inclusive",
+    "tests_land.test_grade_bounds.GradeBoundsTests.test_future_invalid_relationship",
+    "tests_land.test_grade_bounds.GradeBoundsTests.test_integrated_whole_as_opponent_to_division",
+    "tests_land.test_grade_bounds.GradeBoundsTests.test_large_parent_decided_both_ways",
+    "tests_land.test_grade_bounds.GradeBoundsTests.test_largest_root_masks_pending_small_counter",
+    "tests_land.test_grade_bounds.GradeBoundsTests.test_manifest_no_input_mutation_or_override",
+    "tests_land.test_grade_bounds.GradeBoundsTests.test_not_known_and_unverified_pair",
+    "tests_land.test_grade_bounds.GradeBoundsTests.test_not_parties",
+    "tests_land.test_grade_bounds.GradeBoundsTests.test_size_table",
+    "tests_land.test_grade_bounds.GradeBoundsTests.test_two_brigades_of_distinct_value",
+    "tests_land.test_grade_bounds.GradeBoundsTests.test_unknown_partial_keeps_both"
+  ],
+  "files": {
+    "harness/land_grade_bounds.py": "39e9079333e43bc891543cc1e02675c54d4955d80e9ae0958f1c746fb3f5f9a9",
+    "harness/land_local_check.py": "7cac4083c5894277e4336641e0a534bd353f060301adb147dc3baf2069b061e9",
+    "land/REVIEW.md": "2099db11683aed35a163b7480c4ffd3c7745b68599222163dd2c7a93011038c8",
+    "land/grade_bounds.py": "868067b88f102cf44b04dd85d5d238c5db68826a46c0be1e1a1a9ebc7c28c3b7",
+    "tests_land/test_grade_bounds.py": "e1f98a69d0e7943eced84b694d56e77d916f2a34ee5a9b60c9a20385f19e30a3"
+  },
+  "local": {
+    "actual_relationships": 0,
+    "anchor": "9a9b422586c3bdfaf493f79b78a5227350a6248ae9b7ef8d9df3cbcdae9dfb5a",
+    "comparisons": 6480,
+    "counts": {
+      "baseline_detached": 20,
+      "baseline_full": 2,
+      "baseline_pending": 18,
+      "baseline_unknown": 20,
+      "conditional": 1296,
+      "detached": 1944,
+      "intact": 648,
+      "stable": 2592
+    },
+    "histories": 1080,
+    "strict_grants": 0
+  },
+  "passing": 1155,
+  "previous": "9b61082ad6375d13dfb40a6777b1700e41c3b7fdfc7ab7b55dab3e98b0e557ef",
+  "refs": "§§9.21~28·15.52~55·19.1, 추축 편제표·정오표, AO·BO, H06, ADR CM-01",
+  "result": "기존 통합 여단 60건을 재검증했다. 두 편제와 두 실물 표식으로 배속·해제·재배속 이력 1,080개를 구성해 공격 방향을 바꾸며 6,480회 비교했다. 일부 손실 상태에서 직접 배속한 3,888회 중 보정이 일치한 경우는 2,592회, 감편 판정에 따라 달라지는 경우는 1,296회다.",
+  "review": "독립 검토에서 최대 규모 후보 6,561조합, 방향별 보정 34건을 대조하고 입력 변형 1,608건을 검사했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-CM",
+  "strict": "BLOCKED",
+  "title": "배속 이력에 따른 감편 전파와 근접전 규모 보정 범위",
+  "unresolved": "시험용 전력·위치·양측 관계를 실제 전투 이력으로 사용하지 않는다. 일부 손실의 감편 경계, 배속 미확인 20건, 점수 미상의 여단과 사단 비교, 참가 자격과 H06의 정식 승인은 보류한다."
+}
