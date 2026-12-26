@@ -1,0 +1,56 @@
+{
+  "added_tests": [
+    "tests_land.test_redirect.Redirect.test_actor_can_decline_and_cannot_transfer_twice",
+    "tests_land.test_redirect.Redirect.test_ambiguous_mutual_option_does_not_reveal_a_defense_order",
+    "tests_land.test_redirect.Redirect.test_combine_origins_before_rounding",
+    "tests_land.test_redirect.Redirect.test_compare_requires_an_explicit_model",
+    "tests_land.test_redirect.Redirect.test_different_active_role_keeps_the_choice",
+    "tests_land.test_redirect.Redirect.test_different_point_scales_leave_participants_unchanged",
+    "tests_land.test_redirect.Redirect.test_half_of_odd_actual_total_rounds_down",
+    "tests_land.test_redirect.Redirect.test_hidden_armor_does_not_allow_redirection",
+    "tests_land.test_redirect.Redirect.test_infeasible_menu_is_blocked_before_exposure",
+    "tests_land.test_redirect.Redirect.test_no_change_to_sealed_enemy_assignments",
+    "tests_land.test_redirect.Redirect.test_order_and_damage_integrity",
+    "tests_land.test_redirect.Redirect.test_other_target_and_mutual_absence_are_outside_scope",
+    "tests_land.test_redirect.Redirect.test_reply_kills_close_share_first",
+    "tests_land.test_redirect.Redirect.test_reply_outside_profile_precedes_both_allocations_and_all_rolls",
+    "tests_land.test_redirect.Redirect.test_shape_denominator_and_source_hash",
+    "tests_land.test_redirect.Redirect.test_shooting_share_lost_protects_uncertain_conversion",
+    "tests_land.test_redirect.Redirect.test_transfer_does_not_resurrect_attack",
+    "tests_land.test_redirect.Redirect.test_unassigned_attack_cannot_be_manufactured",
+    "tests_land.test_redirect.Redirect.test_undeclared_order_and_illegal_transfer_are_atomic"
+  ],
+  "files": {
+    "harness/land_local_check.py": "76aba921a256c4203be703b902502e8452c1b66211aa07ca8289b8172a15d921",
+    "harness/land_redirect.py": "4753bb8bb57c4d502804e6d1e0f8a3ccdb8dc48f851256bf13afc7c94775e996",
+    "land/REVIEW.md": "fa1d418df9126550d788b74cdf828f97338430ad38c4b161850248ba2a870053",
+    "land/engine.py": "8a5ea71d0a04f6416b1432e67a7cfc9258228e7100dec4aa7e0f734dc29e729f",
+    "land/redirect.py": "edb15d208bf11232a66bc1a5d32ad00220e53a4ad4726abaca304c706ded2757",
+    "tests_land/test_redirect.py": "196eadde6ef086b13ede10676ed82a27f0fd9c43aeabf7f5fc686f80b995bee4"
+  },
+  "local": {
+    "anchor": "082c5d09fdd7ace00f99dbb2f0a2e3eea6db40dbc106bc6780d0e9a9a95c2937",
+    "commands": 821,
+    "comparisons": 24,
+    "controls": 40,
+    "distinct": 16,
+    "outcomes": {
+      "DONE": 32,
+      "UNRESOLVED_CF_SCALE": 24,
+      "UNRESOLVED_CF_TRANSFER_LOSS": 14,
+      "UNRESOLVED_CRT_OVERLAP": 2
+    },
+    "replays": 112,
+    "strict_grants": 0
+  },
+  "passing": 1062,
+  "previous": "d6e80b0707dacc9d5d28a439b2f6346701fbaa5f861806ab2beec6c856fcb972",
+  "refs": "§§11.2~3·14.11~27·14.41~46·15.21·15.28~29·15.51, 부록 §§14.0·14.27, AK·BW·CC·CE, ADR CF-01",
+  "result": "기존 장갑 표적 40건의 판정과 난수 순서를 보존했다. 장갑이 없는 표적의 24쌍 중 16쌍에서 전환량이 갈렸다. 합의 경로 24건은 중단했고 두 비교 경로 48건 중 32건은 판정, 14건은 사격 몫 손실, 2건은 인쇄된 근접전표 구간 중복으로 보류했다.",
+  "review": "독립 검토에서 바꿔 서명한 전환 비율과 반격 표적 부재 시 선행 난수 소비, 결과를 통한 사후 배정 추론을 확인했다. 절반만 허용하고 역방향 전환 가능성은 양측 배정에 앞서 검사했다. 총 112건 821개 명령을 재생했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-CF",
+  "strict": "BLOCKED",
+  "title": "장갑 부재와 사격 유보의 구별, 대장갑 화력 전환",
+  "unresolved": "§14.23의 단위·선택 순서·손실 후 귀속과 탄약은 정식 미해결이다. 전환값은 비교용이며 위조된 배정이나 재굴림을 허용하지 않는다. 인쇄본 중복은 기존 비공개 정정과 대조할 대상이다."
+}

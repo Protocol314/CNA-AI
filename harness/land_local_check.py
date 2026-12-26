@@ -50,6 +50,7 @@ _MODULES = (
     "strength",
     "vacancies",
     "assault_balance",
+    "redirect",
 )
 
 
