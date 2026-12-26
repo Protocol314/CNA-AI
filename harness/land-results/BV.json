@@ -1,0 +1,54 @@
+{
+  "added_tests": [
+    "tests_land.test_rearguard.ArrivalTests.test_automatic_no_roll_no_free_defense",
+    "tests_land.test_rearguard.ArrivalTests.test_equal_cutoff_preserves_owner_ties",
+    "tests_land.test_rearguard.ArrivalTests.test_mixed_loss_pool_does_not_add_the_arrivals_strength",
+    "tests_land.test_rearguard.ArrivalTests.test_mixed_no_retreat_and_new_obligation",
+    "tests_land.test_rearguard.ArrivalTests.test_occupied_arrival_cannot_be_declined_if_mandatory",
+    "tests_land.test_rearguard.ArrivalTests.test_optional_new_target_can_be_declined",
+    "tests_land.test_rearguard.ArrivalTests.test_refused_distance_no_second_penalty_or_recovery",
+    "tests_land.test_rearguard.ArrivalTests.test_reversed_side_owns_the_losses",
+    "tests_land.test_rearguard.ArrivalTests.test_round_aggregate_and_distinguish_ceiling",
+    "tests_land.test_rearguard.ArrivalTests.test_second_cycle_reopens_a_single_stack_without_new_arrivals",
+    "tests_land.test_rearguard.ArrivalTests.test_shared_transit_is_checked_jointly_before_first_debit",
+    "tests_land.test_rearguard.ArrivalTests.test_two_arrivals_take_independent_paths_and_no_double_vacancy",
+    "tests_land.test_rearguard.ArrivalTests.test_unauthorized_restarts_and_costs",
+    "tests_land.test_rearguard.ArrivalTests.test_unencodable_encounter_ids_fail_before_deployment_handoff",
+    "tests_land.test_rearguard.ArrivalTests.test_unsupported_loss_blocks_all_costs_after_selection",
+    "tests_land.test_rearguard.ArrivalTests.test_wrong_plan_or_malformed_claim_cannot_change_any_balance"
+  ],
+  "files": {
+    "harness/land_local_check.py": "872414996037dbc382f42840449084b5bd6c817e635f4ffbd9b756e82e12c739",
+    "harness/land_rearguard.py": "30cd92964b41df028b061c0e6c9530a02682e64e1dd7a43a849fabe6d7165224",
+    "land/REVIEW.md": "148ccf1ef0ea614527d8b3d51ba4499eb1a26bb3760a3b7a9436d3a10fb66c72",
+    "land/engine.py": "0dd27a2dc0cf9eb58e2ad2222784b840e8cf00075342f7c399200adab632b58a",
+    "land/fallback.py": "f8675e3c9d3bc9c4dcb51ffc9275f928c3426e428ff3c0fb83746194006858a5",
+    "land/loss_pool.py": "ec264932a2236b0a8fd295a0cea4ecd0d6afaa29938e890b9bdc3c8f7c7c1ae1",
+    "land/maneuver.py": "e391055a5273fc188ff0a910f02445a2386dae6fe550553e9448b2f815aefcdb",
+    "land/operations.py": "c5ce3f8947226b1eff2a488595f6bb9a625b2fa4cc08fb16c813b48147796821",
+    "land/rearguard.py": "917bcc91c481cc20cc5e87e9c89ce2c6ce5e6296c4c4dd6602b85fab6dc129c0",
+    "tests_land/test_rearguard.py": "9ceb50725577d86753316f518fb43378ccb48ac02b35df7b903fbf31cd559be1"
+  },
+  "local": {
+    "anchor": "5401006a18ce949fe3cc330f0a3070d3f6ed206fc82606ea3406d48be077dd5c",
+    "automatic": 10,
+    "commands": 436,
+    "distributions": 1344,
+    "outcomes": {
+      "OS_COMPLETE": 22
+    },
+    "scenarios": 22,
+    "split": 6,
+    "strict_grants": 0
+  },
+  "passing": 877,
+  "previous": "762f3ea2a5c8531a06ba7ed00758bd62203def31eb118e0f76669cce49fef2e5",
+  "refs": "§§6.24, 9.35, 11.21~27, 13.28, 15.21·29·74~87, S·T·Z, BU, ADR BV-01",
+  "result": "22개 새 표본에서 436개 명령으로 양측 작전 인계까지 마쳤다. 무방어 10건은 전투표 난수 없이 처리했다. 6개 분할 후퇴를 포함한다. 기존 방어자가 있으면 도착자를 근접 전력에서 제외하고 모두를 손실·비용 대상에 넣었다.",
+  "review": "독립 검토와 별도 조합 계산으로 1,344개 배분 집합을 대조했다. 양측의 명부·계정·탄약과 동시 경유 칸 수용량을 검사했다. 최초 시험의 합성 이동 단가와 원본 한도 불일치는 원본 평지 단가를 연결해 해결했다. 독립 검토가 지적한 단일 표적 복수 부대의 후속 재교전 중단을 수정하고 두 번째 배정·손실과 재생을 확인했다. 직렬화한 식별자 길이도 전투 시작 전에 확인한다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-BV",
+  "strict": "BLOCKED",
+  "title": "후퇴 도착 부대의 무방어 판정과 혼합 방어",
+  "unresolved": "동일 유효 사기와 합성 기지, 단일 전선에 한정한다. 감편·소멸·포로와 실제 복합 보급 경로는 미승인이다. 다음은 양측 대장갑 사격과 참여 분류다."
+}

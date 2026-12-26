@@ -40,6 +40,7 @@ _MODULES = (
     "relief",
     "fallback",
     "disengage",
+    "rearguard",
 )
 
 

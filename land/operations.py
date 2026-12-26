@@ -198,7 +198,8 @@ def validate(s,*,extra_nodes=()):
     for group in ("moved","fought","engaged","responsible","pending"):
         keys = s[group]
         require(type(keys) is list and len(keys) == len(set(keys)) and set(keys) <= units.keys(), "BC_FLAGS")
-    require(sorted(k for pair in s["pairs"] for k in pair) == s["engaged"], "BC_PAIR")
+    require(sorted({k for pair in s["pairs"] for k in pair}) == s["engaged"] and
+            len({frozenset(pair) for pair in s["pairs"]}) == len(s["pairs"]), "BC_PAIR")
     for a,d in s["pairs"]:
         require(units[a]["side"] != units[d]["side"] and any(
             edge[:2] == [units[a]["at"],units[d]["at"]] for edge in setup["board"]["edges"]),

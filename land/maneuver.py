@@ -155,7 +155,7 @@ def release(s, uid):
     if "contact" in s:
         s["contact"] = [pair for pair in s["contact"] if uid not in pair]
     s["pairs"] = [pair for pair in s["pairs"] if uid not in pair]
-    s["engaged"] = sorted(k for pair in s["pairs"] for k in pair)
+    s["engaged"] = sorted({k for pair in s["pairs"] for k in pair})
 
 
 def march(s, uid, steps, *, reaction):

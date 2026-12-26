@@ -64,14 +64,18 @@ def distance(a,b):
 
 def _plans(s):
     a,d = s["pending"]
-    side = _owner(s)
+    return paths(s,a,d,s["withdrawal"]["battle"]["result"]["retreat"])
+
+
+def paths(s,a,d,required):
+    """One surviving battalion's prefixes, before simultaneous arrivals."""
+    side = s["positions"][d]["side"]
     origin,target = (s["positions"][k]["at"] for k in (a,d))
     anchors = s["sinks"].get(side)
     require(anchors and not {origin,target}.intersection(anchors),"UNRESOLVED_BT_SUPPLY")
     setup,spec = maneuver._parts(s)
     board,limits = setup["board"],setup["limits"]
     cells,links = atlas._checked(board)
-    required = s["withdrawal"]["battle"]["result"]["retreat"]
     require(integer(required,1) and required <= 3 and
             all(c["land"] == "clear" and not c["west"] for c in cells.values()) and
             not any(any(pair) for pair in links.values()) and
