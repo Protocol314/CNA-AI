@@ -1,0 +1,79 @@
+{
+  "added_tests": [
+    "tests_land.test_end_roster.EndRosterTests.test_automatic_first_without_normal_book",
+    "tests_land.test_end_roster.EndRosterTests.test_failed_duty_may_not_be_retimed_as_a_success",
+    "tests_land.test_end_roster.EndRosterTests.test_held_is_never_live",
+    "tests_land.test_end_roster.EndRosterTests.test_mandatory_cooldown_depends_on_note",
+    "tests_land.test_end_roster.EndRosterTests.test_mandatory_overlap_depends_on_note",
+    "tests_land.test_end_roster.EndRosterTests.test_missing_calendar_or_unsigned_coverage",
+    "tests_land.test_end_roster.EndRosterTests.test_missing_production_does_not_create_score",
+    "tests_land.test_end_roster.EndRosterTests.test_no_ghosts_or_missing_survivors",
+    "tests_land.test_end_roster.EndRosterTests.test_nonpositive_denominator_no_common",
+    "tests_land.test_end_roster.EndRosterTests.test_note_splits_a_group_with_one_other_member",
+    "tests_land.test_end_roster.EndRosterTests.test_output_isolation_and_bound_source",
+    "tests_land.test_end_roster.EndRosterTests.test_partial_week_retains_both_projections",
+    "tests_land.test_end_roster.EndRosterTests.test_removal_due_to_failed_check",
+    "tests_land.test_end_roster.EndRosterTests.test_score_excludes_unreturned_volunteer",
+    "tests_land.test_end_roster.EndRosterTests.test_side_and_role_cannot_launder_identity",
+    "tests_land.test_end_roster.EndRosterTests.test_terminal_match",
+    "tests_land.test_end_roster.EndRosterTests.test_unreturned_volunteer_cannot_occupy"
+  ],
+  "files": {
+    "harness/land_end_roster.py": "9f1cce9d7be2609d225da111b14b0f95d20c42cfd865296e934798d13470ed02",
+    "harness/land_local_check.py": "d730265ff5ded9f58a8bc7957b307fc8238549c85e8f466e6369932b116432ad",
+    "land/REVIEW.md": "03f7d71e4fd2e715db835eafceed4db154ce6a9392ab685f6dd4592ff50284b5",
+    "land/end_roster.py": "14f1b7799239ad1c46ba8a321f85f370fd25a777c7f1964772bcda1147852a80",
+    "land/victory.py": "fa9993f9fde63168c00576fc97c7145fcfbbf39c6a1d882b7319e6227a36ca6c",
+    "tests_land/test_end_roster.py": "a1bccf77b1293d5dca4cd19add40182cea6c70e7a3443a38bc2cee529e591cff"
+  },
+  "local": {
+    "anchor": "113e874d9fdc7224b6df2af45cbe9235078343f4cb5ae9f9614072659aedcfbd",
+    "changed": 25,
+    "locations": 20,
+    "outcomes": [
+      [
+        "BR_OVERLAP",
+        "BR_OVERLAP",
+        10
+      ],
+      [
+        "BR_OVERLAP",
+        "UNRESOLVED_BR_COOLDOWN",
+        5
+      ],
+      [
+        "UNRESOLVED_BR_COOLDOWN",
+        "BR_OVERLAP",
+        20
+      ],
+      [
+        "UNRESOLVED_BR_COOLDOWN",
+        "UNRESOLVED_BR_COOLDOWN",
+        589
+      ]
+    ],
+    "rejected": {
+      "ghost": 1025,
+      "missing": 1095
+    },
+    "starts": 19916,
+    "strict_grants": 0,
+    "terminal": {
+      "conditional": 8,
+      "held": 2
+    },
+    "timing": 624,
+    "trials": 10,
+    "valid": 0
+  },
+  "passing": 1172,
+  "previous": "36ca08dc7f82147ae234bb98c49a4dec1c3c2ab7d8812a29f5bdd451d307d749",
+  "refs": "§§20.8~9·64.71~76, D15~18, H02·H04, BM·BR·CJ·CK, ADR CN-01",
+  "result": "원장 10개에 대해 각 212개 개체를 대조했다. 종료 명단 누락 1,095건과 잘못된 점유 1,025건을 거부하고 양측 지점 점수 20건을 확인했다. 8개는 서수 대조를 채택한 조건부 시험, 2개는 개체 보류로 공통 판정이 없다. 철수일 이견 10개 부대의 직전 복무 구간에서 자발적 복귀 시점 624개를 검산했다. 출발·복귀의 19,916조합을 시점별로 묶으면 대기 기간을 지키며 양쪽 자료 중 한쪽이라도 통과하는 경우는 없다. 25개 시점은 차단 사유만 달랐다.",
+  "review": "복귀 사건 ID와 철수 사건 ID가 같은지 비교하던 오류를 바로잡고, 한 지시 중 일부만 철수일이 달라지는 경우를 별도로 검증했다. 독립 검토에서 333개 날짜의 점수·충돌 판정과 입력 변형 1,458건을 확인했다. 첫 세션의 시간 제한 후 추가 판독에서 결과를 회수했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-CN",
+  "strict": "BLOCKED",
+  "title": "철수·복귀 시점과 최종 점유·종료 점수 원장 대조",
+  "unresolved": "직전 구간의 모든 개체에 시험용 자발 철수 자격을 부여하고 복귀 뒤 대기 기간을 의무 일정에도 대조한 조건이다. 의무와 자발 철수 충돌의 우선순위, 실제 병과·점유·보급·생산 및 H02·H04는 미승인이다."
+}

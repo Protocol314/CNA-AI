@@ -58,6 +58,7 @@ _MODULES = (
     "availability",
     "realignment",
     "grade_bounds",
+    "end_roster",
 )
 
 

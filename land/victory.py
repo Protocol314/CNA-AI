@@ -199,8 +199,8 @@ def _grade(c, tally):
     return winner,"SMASHING"
 
 
-def check(c, units, at, *, held, turn_end, ledger=None):
-    """Return a terminal record or None. Missing necessary evidence raises."""
+def automatic(c, units, at, *, held, turn_end):
+    """Evaluate only the priority predicates at a certified instant."""
     require(_date(at) and type(turn_end) is bool and type(held) is bool
             and (not turn_end or at[1] == 3), "BB_CLOCK")
     occupied,costs = _roster(c,units)
@@ -221,6 +221,14 @@ def check(c, units, at, *, held, turn_end, ledger=None):
     if ax or cw:
         return dict(reason="AUTOMATIC",winner="AX" if ax else "CW",level=None,tally=None,
                     at=at.copy(),strict=False)
+    return None
+
+
+def check(c, units, at, *, held, turn_end, ledger=None):
+    """Return a terminal record or None. Missing necessary evidence raises."""
+    result = automatic(c,units,at,held=held,turn_end=turn_end)
+    if result is not None:
+        return result
     if turn_end and at == [111,3]:
         tally = _tally(c,units,ledger)
         side,level = _grade(c,tally)
