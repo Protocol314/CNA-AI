@@ -1,0 +1,64 @@
+{
+  "added_tests": [
+    "tests_land.test_strength.Strength.test_anti_stop_is_not_a_free_roll",
+    "tests_land.test_strength.Strength.test_close_disagreement_consumes_no_dice",
+    "tests_land.test_strength.Strength.test_compare_actual_damage_and_raw_strength_before_rounding",
+    "tests_land.test_strength.Strength.test_completed_fire_log_cannot_disappear_mid_allocation",
+    "tests_land.test_strength.Strength.test_conditional_low_strength_and_aa",
+    "tests_land.test_strength.Strength.test_do_not_merge_separate_targets_or_pull_a_zero_column",
+    "tests_land.test_strength.Strength.test_fractional_barrage_and_anti_half_in_one_sealed_exchange",
+    "tests_land.test_strength.Strength.test_inclusive_half_and_adjacent_points",
+    "tests_land.test_strength.Strength.test_interleaved_owners_use_the_same_sealed_choices",
+    "tests_land.test_strength.Strength.test_multiple_examples_select_one_operator",
+    "tests_land.test_strength.Strength.test_no_roll_before_operator_agreement",
+    "tests_land.test_strength.Strength.test_out_of_chart_before_either_side_fires",
+    "tests_land.test_strength.Strength.test_pins_never_grant_missing_close_power",
+    "tests_land.test_strength.Strength.test_reject_dice_gaps_and_ragged_columns",
+    "tests_land.test_strength.Strength.test_reject_missing_tables_before_any_order",
+    "tests_land.test_strength.Strength.test_reject_modified_worked_example_even_after_resigning",
+    "tests_land.test_strength.Strength.test_same_target_rounds_only_once",
+    "tests_land.test_strength.Strength.test_table_and_profile_must_be_pinned"
+  ],
+  "files": {
+    "harness/land_local_check.py": "13ce4615f4aa724453bc3c31ebc65c5a300b5ea28793a126b19567d4b02e7788",
+    "harness/land_strength.py": "8a971413f6a1b31cdfca9a487a98d9d29505f0971025154b6aabd897197e8725",
+    "land/REVIEW.md": "263104128c651aa3184391853860d4dfc1491610086edb21fadcc88ad35b4ebf",
+    "land/encounter.py": "99058cc6dde4f9df396ad80cc3301f241279a92fd4f4d0e70c1f53e7eb9f20da",
+    "land/engine.py": "517237d82b2afb98389cb15bd571ab7d3f0fd5a4b84ec1c0a9c39f59c19a8e3e",
+    "land/strength.py": "fe52f7e8623260747f597ac3102556a04634807d6c2aa87c9f697608069fc6eb",
+    "tests_land/test_strength.py": "7de62664f052f6e729e7a1f301fdac5bf20323203a8df37196208f885bc49a05"
+  },
+  "local": {
+    "anchor": "0216b22957ab075884e7d8831ca9d9b11ec4fffd3ff9d3e1b622f8f45d522037",
+    "checks": {
+      "anti": 12528,
+      "barrage": 1440,
+      "close": 441,
+      "prior_half": 72
+    },
+    "commands": 373,
+    "examples": 5,
+    "matches": {
+      "ADD": 0,
+      "DIVIDE": 5,
+      "MULTIPLY": 0
+    },
+    "records": 80,
+    "results": {
+      "DONE": 29,
+      "UNRESOLVED_AK_EMPTY_CLOSE": 11,
+      "UNRESOLVED_CC_OPERATOR": 40
+    },
+    "strict_grants": 0
+  },
+  "passing": 1000,
+  "previous": "a01ab6b1d516045334c81b8442845acc2465018ae68d8e706aca3be8c2f6393e",
+  "refs": "§§11.3~4·12.1~4·14.6·15.28·15.51, SEP-023·028, AK·BP, ADR CC-01",
+  "result": "산식 경계와 예시 5건은 본문 설명을 따른 경우만 모두 일치했다. 포격 1,440건, 대장갑 12,528건, 근접전 441쌍을 비교했다. 합의를 요구한 40건은 난수 소비 전 중단했고 문맥 판정 40건은 29건 완료, 11건 근접 전력 부재로 중단했다.",
+  "review": "독립 검토에서 진행 중 합산 기록의 제거, 손실·청구·차이값 변조와 필수 표 누락을 재현했다. 실제 배정과 굴림으로 전체 상태를 검산하고 표 입력을 개시 전에 검사했다. 시간 한도로 별도 검토 프로세스가 종료 코드 1을 남겨 통합 검증에서 해당 시험을 다시 실행했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-CC",
+  "strict": "BLOCKED",
+  "title": "전투력 산식의 충돌과 표적별 합산·반올림",
+  "unresolved": "정식 기호 정정과 결과표 결측, 미노출 표적 및 근접 배정 소멸의 후속 처리는 승인하지 않았다. 전투력 판정의 개발 비교다."
+}

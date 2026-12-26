@@ -47,6 +47,7 @@ _MODULES = (
     "field_campaign",
     "patrol_posts",
     "short_dates",
+    "strength",
 )
 
 

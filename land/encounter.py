@@ -121,7 +121,7 @@ def observe(s, actor):
                 damage=s["damage"].get(actor), result=s["result"], reason=s["reason"])
 
 
-def _barrage(s, roll):
+def _barrage(s, roll, review=None):
     sums = Counter()
     for k, dst in s["fire"].items():
         if dst:
@@ -129,13 +129,15 @@ def _barrage(s, roll):
             sums[dst] += u["gun"] * u["steps"]
     pins = []
     table = s["tables"]["barrage"]
+    if review:
+        sums = review.barrage(s,sums)
     for dst, value in sorted(sums.items()):
         if gunnery.barrage(table, value, [roll(table["faces"]) for _ in range(2)]) == "PIN":
             pins.append(dst)
     s.update(pinned=pins, phase="ASSIGN")
 
 
-def _exchange(s, roll):
+def _exchange(s, roll, review=None):
     table = s["tables"]["anti"]
     damage = dict.fromkeys(SIDES, 0)
     require(any(sum(shares) and s["units"][k]["side"] == s["active"]
@@ -148,6 +150,8 @@ def _exchange(s, roll):
             require(any(v["armor"] and v["side"] == target for v in s["units"].values()),
                     "UNRESOLVED_AK_REDIRECT")
             if _pool(s, target):
+                if review:
+                    power = review.anti(s,side,power)
                 damage[target] = gunnery.anti(table, power, [roll(table["faces"]) for _ in range(2)],
                                              side == s["active"])
             else:
@@ -185,17 +189,19 @@ def close(s,roll):
     s.update(result=asdict(result), differential=asdict(diff), phase="DONE")
 
 
-def _finish(s,roll):
+def _finish(s,roll,review=None):
     balance(s)
+    if review and all(s["points"].values()):
+        review.assault(s)
     close(s,roll)
 
 
-def apply(s, actor, op, args, roll):
+def apply(s, actor, op, args, roll, *, review=None):
     try:
         if op == "FIRE":
             s["fire"][args[0]] = args[1]
             if not any(_remaining(s, side) for side in SIDES):
-                _barrage(s, roll)
+                _barrage(s, roll, review)
             else:
                 return
         elif op == "ASSIGN":
@@ -203,10 +209,10 @@ def apply(s, actor, op, args, roll):
         elif op == "ABSORB":
             s["claims"][actor] = args[0]
             if len(s["claims"]) == 2:
-                _finish(s, roll)
+                _finish(s, roll, review)
             return
         if not any(_remaining(s, side) for side in SIDES):
-            _exchange(s, roll)
+            _exchange(s, roll, review)
     except ValueError as exc:
         if not str(exc).startswith("UNRESOLVED"):
             raise
