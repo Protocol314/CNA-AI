@@ -1,0 +1,61 @@
+{
+  "added_tests": [
+    "tests_land.test_availability.Availability.test_before_during_and_after",
+    "tests_land.test_availability.Availability.test_excluded_brigade_keeps_its_own_cycle",
+    "tests_land.test_availability.Availability.test_failed_previous_and_missed_final_deadline",
+    "tests_land.test_availability.Availability.test_later_obligations_include_empty_and_simultaneous_scopes",
+    "tests_land.test_availability.Availability.test_members_absent_when_brigade_was_first_called",
+    "tests_land.test_availability.Availability.test_never_invent_return_or_second_departure",
+    "tests_land.test_availability.Availability.test_no_hq_resurrection_or_alias_approval",
+    "tests_land.test_availability.Availability.test_no_optional_month_resolution_by_guessing",
+    "tests_land.test_availability.Availability.test_query_dates_modes_and_fingerprint",
+    "tests_land.test_availability.Availability.test_reject_incomplete_and_unrelated_claims",
+    "tests_land.test_availability.Availability.test_source_map_can_be_reviewed_without_a_date_change"
+  ],
+  "files": {
+    "harness/land_availability.py": "a2ea626db099b891da6a1edb6db5fef591e37a37424a12086e7bf5405a69e386",
+    "harness/land_local_check.py": "a1cf1ebfcc59f93d78a9e9102c4125e5fd29695f7fed351bd96054eaf05007d4",
+    "land/REVIEW.md": "9e10a9ee3abfa21888419132468f775d33787042cab397e4529e48ef69f450a9",
+    "land/availability.py": "e90b3175e20267cc35f065b6b762760071cfb9051560944095e240709ab73500",
+    "tests_land/test_availability.py": "b77e048af1489193d4bc440741b1b983e42dbde93ef793e5a1e2bc1afbd9054e"
+  },
+  "local": {
+    "affected_units": 10,
+    "anchor": "7f14d99a1e8dd025557c8de4938f29c63f4e08ea266bb9e9b28123fdaddefe1b",
+    "baseline": {
+      "AWAY": 17495,
+      "BEFORE": 16830,
+      "HELD": 231,
+      "PRESENT": 36040
+    },
+    "disputed_events": 2,
+    "gap_per_trial": 25,
+    "months_checked": 1,
+    "new_returns": 0,
+    "spans": [
+      [
+        5,
+        1,
+        5
+      ],
+      [
+        5,
+        4,
+        20
+      ]
+    ],
+    "strict_grants": 0,
+    "trials": 10,
+    "unit_windows": 705960
+  },
+  "passing": 1131,
+  "previous": "b7b48fc14d3e764df4233bf3461b44e8155fbde133c1939b15b26b662663cb80",
+  "refs": "§§4.43a·19.11~14·19.24~28·20.81~85, 영연방 편제표 및 일정표, BM·BQ·CJ, H02, ADR CK-01",
+  "result": "명시 일정표를 개발 기준으로 채택했다. 이탈과 복귀를 10개 원장, 각 212개체·333개 OS에서 독립 대조했다. 705,960개 부대별 시점 중 각 원장에서 5개체 1단계와 다른 5개체 4단계만 주석 해석과 달랐다. 새 본부 복귀는 없었다. 별도 두 대대의 소속 변경 주석 시점은 철수한 상태이며 다른 달 단위 기록에는 정확한 OS를 부여하지 않았다.",
+  "review": "독립 검토에서 재철수 날짜 후보 666개와 입력 변형 1,352건을 대조했다. 날짜 변경이 원래 비어 있던 의무와 충돌하는 반례 4건을 추가해 차단했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-CK",
+  "strict": "BLOCKED",
+  "title": "철수·복귀 시점 비교와 부대별 일정 조회",
+  "unresolved": "두 주석의 효력과 유동 소속은 미확정이다. 시점 비교는 같은 전력·기한 충족을 가정한다. 실제 본부 복귀·배치·다른 부대 재소속 권한은 만들지 않았다."
+}

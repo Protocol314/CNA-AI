@@ -55,6 +55,7 @@ _MODULES = (
     "shoreline",
     "corridors",
     "ordinal",
+    "availability",
 )
 
 
