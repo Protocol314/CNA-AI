@@ -1,0 +1,71 @@
+{
+  "added_tests": [
+    "tests_land.test_assault_balance.PostExchange.test_active_and_other_owners_exchange_roles",
+    "tests_land.test_assault_balance.PostExchange.test_active_lost_orders_a_recheck_and_no_second_shot",
+    "tests_land.test_assault_balance.PostExchange.test_arrival_exposure_has_its_own_settlement",
+    "tests_land.test_assault_balance.PostExchange.test_both_lost_no_automatic_defender_charge",
+    "tests_land.test_assault_balance.PostExchange.test_explicit_survivor_comparison_keeps_all_surviving_counters",
+    "tests_land.test_assault_balance.PostExchange.test_initial_all_pins_preempt_failure_to_assign",
+    "tests_land.test_assault_balance.PostExchange.test_last_defender_allocation_may_not_be_backdated",
+    "tests_land.test_assault_balance.PostExchange.test_mixed_site_is_not_an_ordinary_defense",
+    "tests_land.test_assault_balance.PostExchange.test_no_defender_left_is_not_a_retreat",
+    "tests_land.test_assault_balance.PostExchange.test_no_initial_attack_and_no_mandate_are_not_kills",
+    "tests_land.test_assault_balance.PostExchange.test_no_rating_not_equivalent_to_pinning",
+    "tests_land.test_assault_balance.PostExchange.test_no_replacement_roll_for_missing_cell",
+    "tests_land.test_assault_balance.PostExchange.test_only_pins_left_is_a_zero_defense_shift",
+    "tests_land.test_assault_balance.PostExchange.test_orders_remain_sealed_and_tampering_does_not_advance",
+    "tests_land.test_assault_balance.PostExchange.test_original_no_defense_withheld_armor_stays",
+    "tests_land.test_assault_balance.PostExchange.test_outcome_does_not_release_hidden_losses",
+    "tests_land.test_assault_balance.PostExchange.test_pins_cannot_hide_missing_rating",
+    "tests_land.test_assault_balance.PostExchange.test_preserve_ordinary_result_and_damage_payment",
+    "tests_land.test_assault_balance.PostExchange.test_rear_gun_at_the_site_prevents_vacancy",
+    "tests_land.test_assault_balance.PostExchange.test_recompute_obligations_loss_claims_and_ownership",
+    "tests_land.test_assault_balance.PostExchange.test_unpriced_reply_cannot_imply_free_combat",
+    "tests_land.test_assault_balance.PostExchange.test_wrong_mode_wrong_rate_and_invalid_hash"
+  ],
+  "files": {
+    "harness/land_assault_balance.py": "62e9571251b46de6fb87c13b3bcefb4ab7a3612ae613d9204a735e0849b19de0",
+    "harness/land_local_check.py": "0d4fced574149fe7acde9abded23cddc83f9b59304841e8fe7b481423458b17b",
+    "land/REVIEW.md": "fb323f0a1d0fae54a9fe913383aa01917af8df84fd2217e1407f67eb91853f3b",
+    "land/assault_balance.py": "2ac07636e17f77e71cea56130cc0f9e3c70714476b8cc7066769403773923c73",
+    "land/engine.py": "74289a449e25886b03fa9811ed36dee52ea300259e206e9328aa16ecb83d339b",
+    "tests_land/test_assault_balance.py": "80cc5770fb9c90aed623911f855e96d9a1d0b0c04cde06044089366dceccc2ba"
+  },
+  "local": {
+    "ab_checks": 120,
+    "anchor": "1d55a5fbd2ad632bea0b82567cdd4f803da658013594cfc84db85f4c5ffa8eb2",
+    "archive": 80,
+    "assessed": 11,
+    "cases": {
+      "ALL_PINNED": 1,
+      "ATTACK_LOST": 5,
+      "DEFENSE_LOST": 5
+    },
+    "commands": 448,
+    "comparison": {
+      "DONE": 1,
+      "RECHECK": 5,
+      "RETREAT_DUE": 5
+    },
+    "extra": 4,
+    "original": {
+      "DONE": 29,
+      "RECHECK": 5,
+      "UNRESOLVED_CC_OPERATOR": 40,
+      "UNRESOLVED_CE_DEFENSE_LOST": 5,
+      "UNRESOLVED_CE_REAR": 1
+    },
+    "replays": 91,
+    "strict_grants": 0
+  },
+  "passing": 1043,
+  "previous": "05ec98d1aa18a0890666f03cdcc2eaa8d1f289eb150ab84702529d6ff1af85dc",
+  "refs": "§§10.31~36·11.21~27·12.44·14.11~48·15.12~16·15.28~29·15.51~56, AB·AL·BW·CC, ADR CE-01",
+  "result": "CC 80건의 명령과 기존 굴림을 유지했다. 중단 11건 중 공격 배정 소멸 5건은 의무 재확인으로 넘겼다. 합의 경로에서 방어 배정 소멸 5건과 후방 포대가 있는 전원 고정 후보 1건은 보류했다. 별도 생존자 비교 경로는 각각 후퇴 의무 5건과 전원 고정 판정 1건으로 이어졌다.",
+  "review": "AB와 0점 방어 120개 전력을 대조하고 91회 재생에서 명령 448개를 검증했다. 독립 검토에서 도착 부대의 손실, 무등급과 고정의 중첩, 양측 혼합 위치와 반격만 한 비용 반례를 추가했다. 해당 입력을 거부하거나 미정 비용으로 분리했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-CE",
+  "strict": "BLOCKED",
+  "title": "대장갑 손실 뒤의 공격 소멸, 방어 재판정과 전원 고정",
+  "unresolved": "SEP-033-1의 정식 효력과 후방 포대 포함 여부, 이미 소멸한 몫에 대한 무배정 적용, 대장갑 화력 전환은 미승인이다. 후퇴 의무 및 비용 견적을 실제 이동·청구로 간주하지 않는다."
+}

@@ -49,6 +49,7 @@ _MODULES = (
     "short_dates",
     "strength",
     "vacancies",
+    "assault_balance",
 )
 
 
