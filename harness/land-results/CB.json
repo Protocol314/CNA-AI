@@ -1,0 +1,48 @@
+{
+  "added_tests": [
+    "tests_land.test_short_dates.Deadlines.test_conflict_never_defaults_to_later_endpoint",
+    "tests_land.test_short_dates.Deadlines.test_duration_and_track_support_one_of_two_printed_dates",
+    "tests_land.test_short_dates.Deadlines.test_equal_data_has_one_end_but_keeps_provenance",
+    "tests_land.test_short_dates.Deadlines.test_event_boundaries_and_initial_allocations_are_observable",
+    "tests_land.test_short_dates.Deadlines.test_first_week_holder_and_initiative_carry_cannot_be_forged",
+    "tests_land.test_short_dates.Deadlines.test_full_prefix_is_compared_even_when_final_carry_matches",
+    "tests_land.test_short_dates.Deadlines.test_incomplete_or_different_execution_invalidates_pair",
+    "tests_land.test_short_dates.Deadlines.test_no_changing_source_hash_or_derived_window",
+    "tests_land.test_short_dates.Deadlines.test_one_extra_operation_does_not_add_the_whole_final_turn",
+    "tests_land.test_short_dates.Deadlines.test_pair_pin_includes_the_unshared_tail_and_common_winner",
+    "tests_land.test_short_dates.Deadlines.test_reject_duplicate_missing_or_reversed_weeks",
+    "tests_land.test_short_dates.Deadlines.test_reject_incomplete_or_noncoincident_calendar",
+    "tests_land.test_short_dates.Deadlines.test_track_crosses_year_non_civil_four_week_months"
+  ],
+  "files": {
+    "harness/land_local_check.py": "7c775057ab61dd1891611a0f9afd21c9c27b5056818984fbb77a658c45a73803",
+    "harness/land_short_dates.py": "516cd1df0a96c2e7c5cc3f29cb8a49514c8a45fb24ad05d22d03eda70ce6a4aa",
+    "land/REVIEW.md": "bae3a475456a01e49a6bee6a2a12608788539ecaa2ebc482e313e77cb01a877d",
+    "land/short_dates.py": "e3b448a73d5da375043db8769cc09826df8298649655fb0d98687711344cf8aa",
+    "tests_land/test_short_dates.py": "af2b3eba87a42f56e01bac65e376eaf82f93724a8565b9f542ee9bf91f0f4c64"
+  },
+  "local": {
+    "anchor": "fb968adb7aefcebf3f2f053767689c08593d10678c676bccd00aaaa9b71ed4ec",
+    "blocked": {
+      "UNRESOLVED_BE_INVENTORY": 10
+    },
+    "commands": 2559,
+    "common": 108,
+    "different": 4,
+    "executed": 10,
+    "originals": 6,
+    "pairs": 4,
+    "stages": 226,
+    "strict_grants": 0
+  },
+  "passing": 982,
+  "previous": "b9ef64935310ff5a3f6d86432e0932bba52f3978ecf935a1be1463cea89c6898",
+  "refs": "§§63.1~2·63.6·63.9·64.2, 지도 달력, AZ·BE·BQ, ADR CB-01",
+  "result": "두 단축판에서 시작·종료와 주도권을 다시 읽었다. 첫 단축판은 기간 설명과 지도 주석에 맞는 종료를 개발용으로 선택했다. 나머지의 두 종료 후보는 같은 초기 배치와 시드로 교차 실행했다. 기존 6건과 추가 4건의 총 226개 OS 중 4쌍 각각 27개 OS에서 명령·난수·마감 원장이 일치했다. 지도 쪽만 한 OS를 더 진행했다.",
+  "review": "독립 검토에서 두 실행에 다른 배치 명령이 있거나 명령별 난수 소비와 연장 구간만 다를 때 누락될 수 있음을 확인했다. 이전 기록에서 양측 배치·명령별 난수와 연장분을 포함한 비교 지문을 별도 산출해 검증했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-CB",
+  "strict": "BLOCKED",
+  "title": "단축 종료일 충돌과 같은 시드의 종료 경계 검산",
+  "unresolved": "§63.92의 종료일은 충돌을 보존하고 두 개발 선택을 분리한다. 전수 편제가 없는 10건은 미채점이며 전체 캠페인 기록에 합산하지 않는다."
+}
