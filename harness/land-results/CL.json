@@ -1,0 +1,58 @@
+{
+  "added_tests": [
+    "tests_land.test_realignment.Realignment.test_destroyed_hq_releases_only_surviving_assigned",
+    "tests_land.test_realignment.Realignment.test_dissolution_has_no_invented_independent_or_real_cost",
+    "tests_land.test_realignment.Realignment.test_earlier_limit_can_bind_different_class",
+    "tests_land.test_realignment.Realignment.test_formation_changes_before_table_date",
+    "tests_land.test_realignment.Realignment.test_minimum_covers_both_class_and_total",
+    "tests_land.test_realignment.Realignment.test_missing_rates_fail_before_trial",
+    "tests_land.test_realignment.Realignment.test_no_change_needed_and_no_cost_forgery",
+    "tests_land.test_realignment.Realignment.test_no_extra_cost_for_assigned_slots_in_capacity",
+    "tests_land.test_realignment.Realignment.test_no_phantom_elimination_or_stale_attachment",
+    "tests_land.test_realignment.Realignment.test_org_prices_both_participants_and_replays",
+    "tests_land.test_realignment.Realignment.test_outside_parents_are_preserved",
+    "tests_land.test_realignment.Realignment.test_unauthenticated_projection_does_not_create_orders"
+  ],
+  "files": {
+    "harness/land_local_check.py": "13d52f352703b40a5f9d56ce43d724800ca11c65ca68074f51547ccc969e0be8",
+    "harness/land_realignment.py": "06166642feaeb490e50a31c03abc62f20baccc64e1659652dec318e95d1b4646",
+    "land/REVIEW.md": "714382a9501d62f5238a14e9a4b2406fc30e4b23804dcc00f9399dfa377fb151",
+    "land/realignment.py": "19a82a193dc51f6a6e884f16cc5161180360ace1646bbdd41ef7a492c434175e",
+    "tests_land/test_realignment.py": "a561d3e0bfb2536236e874270d2b9d719735a395e04a2941ac56ad2d06631c1c"
+  },
+  "local": {
+    "adjusted": 108,
+    "anchor": "9adb8ddb835548c2d178f440872519f9760a8856631670e6f122dc48f3cabb80",
+    "boundaries": 4,
+    "cohorts": 2,
+    "combinations": 792,
+    "commands": 334,
+    "counts": {
+      "EXCESS": 632,
+      "UNRESOLVED": 128,
+      "WITHIN": 32
+    },
+    "elimination_trials": 32,
+    "prior_excess": 20,
+    "sizes": {
+      "1": 45,
+      "2": 30,
+      "3": 19,
+      "4": 9,
+      "5": 4,
+      "6": 1
+    },
+    "strict_grants": 0,
+    "unconfirmed": 2
+  },
+  "passing": 1143,
+  "previous": "7208bf126e793c7d312f73a45b124a3aad32ca5cbff6889df5f43c8317a6c1bc",
+  "refs": "§§19.11~14·19.21~28·19.41~47·19.5, 영연방 편제표·공용표·정정, D07·BN·CK, H03, ADR CL-01",
+  "result": "편제표의 전환일을 개발 기준으로 두고 공용표 날짜와 대조했다. 792개 대대 조합 중 128개에서 한도가 갈렸다. 기존 한도 안에서 사전 조정 가능한 108개는 직전 재편성 창에 1~6개씩 최소 해제하고 양쪽 비용을 대조했다. 나머지 20개는 기존 한도를 이미 초과한다. 전환기 4개 창, 334개 명령, 해체 후 두 대대의 별도 철수·복귀와 전투 소멸 32조합을 확인했다.",
+  "review": "독립 검토에서 해제 명단별 최소치 252건을 확인하고 비용표 누락을 차단했다. 최초 검산의 열 수 불일치를 고쳐 별도 상한이 없는 기타 병과도 총량에 포함했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-CL",
+  "strict": "BLOCKED",
+  "title": "특수 본부 전환과 최소 배속 해제·본부 해체·전투 소멸 비교",
+  "unresolved": "두 한도의 적용 시점은 정식 미확정이다. 계정과 병과 조합은 시험 조건이다. 해체 후 소속 이력 2건, 강제 해제 비용 및 중대 환산을 보류한다. 전투 소멸의 독립 자격은 해체로 확장하지 않는다."
+}

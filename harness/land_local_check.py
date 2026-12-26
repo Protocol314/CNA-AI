@@ -56,6 +56,7 @@ _MODULES = (
     "corridors",
     "ordinal",
     "availability",
+    "realignment",
 )
 
 
