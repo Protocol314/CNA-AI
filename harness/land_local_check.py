@@ -53,6 +53,7 @@ _MODULES = (
     "redirect",
     "corrected",
     "shoreline",
+    "corridors",
 )
 
 

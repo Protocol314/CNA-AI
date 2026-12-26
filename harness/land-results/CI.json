@@ -1,0 +1,68 @@
+{
+  "added_tests": [
+    "tests_land.test_corridors.Corridors.test_actor_and_costs_cannot_be_forged",
+    "tests_land.test_corridors.Corridors.test_bad_road_does_not_remove_non_salt_restriction",
+    "tests_land.test_corridors.Corridors.test_both_physical_sides_charge_only_once",
+    "tests_land.test_corridors.Corridors.test_changed_evidence_conflicting_modes_and_bad_limit",
+    "tests_land.test_corridors.Corridors.test_cliff_track_is_directional_across_both_prints",
+    "tests_land.test_corridors.Corridors.test_denial_and_disagreement_are_separate",
+    "tests_land.test_corridors.Corridors.test_even_row_has_no_middle_and_no_road_assumption",
+    "tests_land.test_corridors.Corridors.test_exempt_and_foot_modes_agree",
+    "tests_land.test_corridors.Corridors.test_fresh_reading_can_block_earlier_far_edge",
+    "tests_land.test_corridors.Corridors.test_missing_later_tariff_prevents_initial_choice",
+    "tests_land.test_corridors.Corridors.test_no_phantom_strip_or_third_side",
+    "tests_land.test_corridors.Corridors.test_not_built_becomes_track_for_this_leg_only",
+    "tests_land.test_corridors.Corridors.test_ordinary_row_is_bounded_without_details",
+    "tests_land.test_corridors.Corridors.test_reverse_uses_new_arrival_and_order",
+    "tests_land.test_corridors.Corridors.test_schema_precedes_computation",
+    "tests_land.test_corridors.Corridors.test_slot_requires_opt_in_water_and_gaps_cannot_open",
+    "tests_land.test_corridors.Corridors.test_text_only_applies_to_selected_road"
+  ],
+  "files": {
+    "harness/land_corridors.py": "e7299635dccebca6e9679f147145bf83fa6deb028d12a11b73b40b47834f49af",
+    "harness/land_local_check.py": "f2d3cd03926d8893c0e2d6dcaecc6ee1307658db7aed0afd1a5fb8de35fa751a",
+    "land/REVIEW.md": "3f0c948c5379ae7987da4ed164cd3d865115940baf248e6b6570be383234ba1c",
+    "land/corridors.py": "d2aee9b2573d5f74f272c7ab0b4a866df575615ba13ea6a2fce079b8b39df921",
+    "land/engine.py": "42767db3a4fd631dbcc8e0fa4cf71be25fe2d403a3ba19c25b708813172dc4ce",
+    "tests_land/test_corridors.py": "b989e5a658ee0f9f87fb69b07bc1dd06dbf1b62a3392785d2c4616649a10c7c7"
+  },
+  "local": {
+    "anchor": "129e0102329d9eac36ec10c5b7f2679364b4fdef3841c283517bfd096e6f715f",
+    "commands": 2588,
+    "outcomes": {
+      "BLOCKED": 76,
+      "DONE": 1648,
+      "NEXT": 4
+    },
+    "rejected": {
+      "ILLEGAL_ESCARPMENT": 20,
+      "ILLEGAL_SALT": 52,
+      "UNRESOLVED_SALT_ROAD": 8
+    },
+    "rows": 240,
+    "salt_pairs": 8,
+    "scopes": {
+      "ABSENT": 2,
+      "BI": 115,
+      "BJ": 35,
+      "HOLD": 4,
+      "OUTSIDE": 57,
+      "PRINT": 1,
+      "SLOT": 21,
+      "WATER": 5
+    },
+    "strict_grants": 0,
+    "through": 172,
+    "trials": 1728
+  },
+  "passing": 1107,
+  "previous": "ece6c60161c90380bc5f5a20cca43209a5904a8d977936b6217fc8d101e812a3",
+  "refs": "§§4.1·8.32~37·8.41~47, 지도 A 각주 2·6·8·9, D10, BI·BJ·CH, ADR CI-01",
+  "result": "240행 중 기존 150행과 추가 22행에서 연속 비용을 검산했다. 이 중 21행은 번호 가림이 있는 위치 비교다. 1,728건에서 2,588개 명령을 처리해 1,648건이 종점에 도달했고 76건은 차단, 4건은 다른 선택이 남았다. 염지 도로 8개 경로 선택에서 본문과 각주를 분리해 대조했다.",
+  "review": "지도 밖 기록과 실행 거부를 구분해 시험을 바로잡았다. 독립 검토에서 상태 키 누락, 과거 단일 변과 새 관측의 충돌, 다음 변의 요금 누락을 재현하고 최초 명령 전 검증했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-CI",
+  "strict": "BLOCKED",
+  "title": "접합부 연속 통과와 염지 도로 두 판본의 비용",
+  "unresolved": "도엽 밖 57행, 바다·칸 부재 7행과 충돌 4행에서 횡단을 열지 않았다. 연결·한도·완공은 개발 조건이다. 염지·번호 가림·대각선·점유·배치·고장·보급은 정식 판정에 사용할 수 없다."
+}
