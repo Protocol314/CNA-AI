@@ -78,7 +78,7 @@ def _digest(s):
 def apply(s,actor,op,args,roll):
     first,holder = s["turn"]["first"],s["turn"]["winner"]
     s["actions"] += 1
-    if op == "HANDOFF" and s["custody"]:
+    if op == "HANDOFF" and s["custody"] and "detention" not in s:
         s.update(via=[],status="BLOCKED",reason="UNRESOLVED_BZ_CUSTODY")
         return
     sortie.apply(s,actor,op,args,roll)
@@ -87,6 +87,9 @@ def apply(s,actor,op,args,roll):
     if s["status"] == "OS_COMPLETE":
         require(op == "HANDOFF" and first != actor and not s["contest"] and not s["patrolling"]
                 and not s["allocation"] and not s["retiring"] and not s["withdrawal"],"BZ_PENDING")
+        if "detention" in s:
+            from .patrol_posts import close_posts
+            close_posts(s)
         _digest(s)
         campaign._close(s,first,holder)
         try:

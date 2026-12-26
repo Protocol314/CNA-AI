@@ -162,6 +162,8 @@ def _carry(s):
     fields = ("positions","stats","parked","vehicles","broken","sites","engaged","pairs","losses")
     if "field_history" in s:
         fields += ("contact","stores","custody","field_history")
+    if "detention" in s:
+        fields += ("watch","interned","booked","camps","subsistence","meals")
     return digest([s[k] for k in fields] + [s["turn"]["units"]])
 
 

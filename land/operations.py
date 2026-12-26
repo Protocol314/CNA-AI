@@ -179,6 +179,10 @@ def validate(s,*,extra_nodes=()):
             t["units"].keys() == setup["pieces"].keys(), "BC_INVENTORY")
     l = setup["limits"]
     atlas.placement(setup["board"],units,l["route"],l["companies"])
+    if "watch" in s:
+        require("detention" in s and "post_pin" in s and "field_history" in s
+                and type(s["watch"]) is dict and s["watch"].keys() <= units.keys(),
+                "BC_WATCH_CONTEXT")
     for k,p in units.items():
         stats,posted = s["stats"][k],t["units"][k]
         source = setup["pieces"][k]
@@ -186,7 +190,8 @@ def validate(s,*,extra_nodes=()):
                 and p["side"] == setup["catalog"][k]["side"] and posted["parent"] == (p["parent"] or None)
                 and posted["size"] == source["stack"] == p["stack"]
                 and integer(stats["toe"],1) and integer(s["losses"][k])
-                and stats["toe"] + s["losses"][k] == stats["maximum"] == spec["counters"][k]["toe"],
+                and stats["toe"] + s["losses"][k] + int(k in s.get("watch",{}))
+                == stats["maximum"] == spec["counters"][k]["toe"],
                 "BC_BALANCE")
     require(s["vehicles"].keys() == spec["transport"]["lots"].keys() == s["broken"].keys()
             and set(s["parked"]) == set(spec["transport"]["park"]), "BC_MATERIAL")
