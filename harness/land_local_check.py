@@ -60,6 +60,7 @@ _MODULES = (
     "grade_bounds",
     "end_roster",
     "infrastructure",
+    "breaching",
 )
 
 

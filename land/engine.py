@@ -22,6 +22,7 @@ from . import redirect
 from . import corrected
 from . import corridors
 from . import infrastructure
+from . import breaching
 from .kernel import Session, canonical, digest, replay, require, token
 
 _COMPONENTS = (calendar, column, convoys, custody, deployment, encounter, fleet, initial,
@@ -32,6 +33,7 @@ _LINKED = (operations, recommission, campaign, short_game)
 _REGISTRY = MappingProxyType({x.name:x for x in _COMPONENTS+_LINKED})
 require(len(_REGISTRY) == len(_COMPONENTS)+len(_LINKED), "DUPLICATE_COMPONENT")
 _REVIEW_GROUP = (
+    breaching,
     infrastructure,
     corridors,
     corrected,
@@ -110,6 +112,8 @@ class Engine:
             return Disposition("CORRIDOR_REVIEW",self.state["phase"])
         if self._domain is infrastructure:
             return Disposition("CONSTRUCTION_REVIEW",self.state["phase"])
+        if self._domain is breaching:
+            return Disposition("BREACH_REVIEW",self.state["phase"])
         return assess(self._domain.name,self.state)
 
     def observe(self, actor):
