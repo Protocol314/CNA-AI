@@ -72,6 +72,7 @@ _MODULES = (
     "naval",
     "landing",
     "offmap",
+    "decoys",
 )
 
 

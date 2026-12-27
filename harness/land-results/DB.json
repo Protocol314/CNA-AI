@@ -1,0 +1,76 @@
+{
+  "added_tests": [
+    "tests_land.test_decoys.Screens.test_abandoned_screen_cannot_hide_or_obstruct_another_patrol",
+    "tests_land.test_decoys.Screens.test_build_cost_stack_and_ownership",
+    "tests_land.test_decoys.Screens.test_close_eliminates_screen_with_real_armor_intact",
+    "tests_land.test_decoys.Screens.test_corrected_only_types_require_explicit_selection",
+    "tests_land.test_decoys.Screens.test_earlier_assault_allocation_does_not_mean_completion",
+    "tests_land.test_decoys.Screens.test_empty_active_fire_without_decoy",
+    "tests_land.test_decoys.Screens.test_exclusions_cover_duplicate_names",
+    "tests_land.test_decoys.Screens.test_firing_on_screen_prevents_redirect",
+    "tests_land.test_decoys.Screens.test_invalid_draw_fails_before_partial_payment",
+    "tests_land.test_decoys.Screens.test_limits_and_single_site",
+    "tests_land.test_decoys.Screens.test_loss_of_entire_patrol_does_not_cancel_objective",
+    "tests_land.test_decoys.Screens.test_lost_last_armor_precedes_close",
+    "tests_land.test_decoys.Screens.test_malformed_claims_and_invented_tokens",
+    "tests_land.test_decoys.Screens.test_marker_never_takes_a_real_loss",
+    "tests_land.test_decoys.Screens.test_mixed_forces_cannot_use_italian_builder",
+    "tests_land.test_decoys.Screens.test_no_dummy_preserves_owner_transfer_choice",
+    "tests_land.test_decoys.Screens.test_non_boolean_cannot_override_conversion",
+    "tests_land.test_decoys.Screens.test_overloss_blocks_after_payment",
+    "tests_land.test_decoys.Screens.test_owner_only_reports_selected_cover",
+    "tests_land.test_decoys.Screens.test_participation_checks_motor_status_before_visibility",
+    "tests_land.test_decoys.Screens.test_previous_marker_or_pass_gives_same_public_construction",
+    "tests_land.test_decoys.Screens.test_real_tank_and_screen_report_are_identical",
+    "tests_land.test_decoys.Screens.test_replay_and_invalidation",
+    "tests_land.test_decoys.Screens.test_replay_only_nested_sessions_and_fixed_fixtures",
+    "tests_land.test_decoys.Screens.test_report_priority_preserved",
+    "tests_land.test_decoys.Screens.test_restricted_observation_copy",
+    "tests_land.test_decoys.Screens.test_reuse_of_same_personnel_with_remaining_supply",
+    "tests_land.test_decoys.Screens.test_same_counter_name_is_not_identity",
+    "tests_land.test_decoys.Screens.test_supplemented_scouting_overflow_rejects_before_build",
+    "tests_land.test_decoys.Screens.test_weather_fire_and_distance_still_apply",
+    "tests_land.test_decoys.Screens.test_zero_redirect_does_not_repeat_enemy_roll"
+  ],
+  "files": {
+    "harness/land_decoys.py": "60fb33ca82d334a4c497984b736d7c53f080f8a0744ffa647c2499d4efbd550b",
+    "harness/land_local_check.py": "255cca90bc231e609a84f9177c71cb1d6e80b481a57d236f83990b2609434320",
+    "land/REVIEW.md": "c1278de50891833aad5ce6d13345eedeeb7a98707d8f81ffcb7b9cee4f730742",
+    "land/decoys.py": "57ef60e0be257e5283f245a16fbaf7d66657e5137efd36a4b860200617fd9c4d",
+    "land/engine.py": "66e7996c1e560fbd2cca677ee72680dca954a71b73ac32b5ac3d17434938b7cf",
+    "land/redirect.py": "23bfd86e25c853761ceef15bdfd590119bcb0ae7479c163df554071fddba90f0",
+    "tests_land/test_decoys.py": "1f9d164ded42968dcb9228261be40b068c0848a8eae992db29e527ed8a874d53"
+  },
+  "local": {
+    "anchor": "f720be1d4a6187d109be6f9e4f1c04cbf8945724eab1d2026fc32cca1e31faf2",
+    "commands": 2426,
+    "contact": {
+      "CLOSE": 6,
+      "DEPLETED": 6,
+      "UNARMORED": 12
+    },
+    "draws": 1392,
+    "outcomes": {
+      "NO_REPORT": 65,
+      "REPORT": 145,
+      "UNRESOLVED": 6
+    },
+    "pairs": 216,
+    "strict_grants": 0,
+    "supplement": {
+      "BODY": 0,
+      "COMMON": 0,
+      "ERRATA": 6
+    }
+  },
+  "passing": 1542,
+  "previous": "ac706b461ec3b369daba7c034900f0aded24d7b803a97579c7eb2a09e65be0e0",
+  "refs": "§§3.6·16.11~55·16.6~8, SEP-036-1·ADD-03~05·ADD-12, AN·BX·CF, ADR DB-01",
+  "result": "두 원문 판독과 AN·BX의 세 표를 대조했다. 실제 전차와 위장 전차의 정찰 216쌍에서 각 명령 전후의 정찰 측 관측과 선택지가 일치했다. 보고 145쌍, 정보 없음 65쌍, 과다 손실 보류 6쌍이다. 교전 24건에서 전환 금지 12건, 마지막 장갑 손실 6건, 근접전 6건을 구별했다. 명령 2,426건과 난수 소비 1,392건을 재생했다.",
+  "review": "합성 대조군의 환산 기대값을 고정된 CC 입력으로 바로잡았다. 독립 검토에서 위장 표식이 실제 수비대 소멸 뒤 비전투 부대 정찰이나 다음 목표의 통행을 막는 반례 5건을 재현했다. 건설 원장을 유지하고 정찰 경로에서 사용하지 않도록 수정했다. 차량화 여부가 맞지 않는 경전차·차량화 보병도 차단했다. 건설 한도 120건, 관측·선택지 360건, 반격 24건·장갑 교전 40건을 검산했다. 정정안의 명령 한도 초과와 잘못된 표식 인자·추첨값의 지연 검사를 재현해 수정했다. 독립 재검토에서 4,095개 후보와 종료 명령을 확인하고 잘못된 인자 80건, 추첨값 60건과 원장 변조 60건을 거절했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-DB",
+  "strict": "BLOCKED",
+  "title": "위장 전차 건설·정찰 보고와 실제 대장갑 사격의 처리",
+  "unresolved": "정오표의 추가 자격은 시험안에서만 6건을 허용했다. 순찰원 한 명에 두 종류의 손실이 동시에 발생하는 경우의 우선순위와 단독 표식의 배치·이후 이동은 미승인이다. 기존 위장 명부와 건설 재고는 호스트의 개발 입력이다."
+}

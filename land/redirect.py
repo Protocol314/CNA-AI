@@ -21,12 +21,17 @@ def _armor(b,side):
     return any(u["side"] == side and u["armor"] for u in b["units"].values())
 
 
-def _offer(b,mode,ratio):
+def _offer(b,mode,ratio,*,screened=False):
+    require(type(screened) is bool,"CF_SCREEN")
     a = b["active"]
     d = encounter.foe(a)
     raw,reply = _power(b,a),_power(b,d)
     require(raw and not _armor(b,d),"UNRESOLVED_CF_OTHER_TARGET")
     require(not reply or _armor(b,a),"UNRESOLVED_CF_BOTH")
+    # DB §16.46 settles the reply without a discretionary conversion.
+    # No scale choice or rounding is required for a forbidden transfer.
+    if screened:
+        return dict(power=0,cap=0,raw=raw,reply=reply,unit=1)
     require(mode != "AGREED","UNRESOLVED_CF_SCALE")
     factor = b["reading"]["factor"]
     power = strength.strength("ANTI",raw,factor,policy=b["policy"]) if mode == "ACTUAL" else raw
@@ -35,7 +40,8 @@ def _offer(b,mode,ratio):
     return dict(power=power,cap=cap,raw=raw,reply=reply,unit=factor if mode=="ACTUAL" else 1)
 
 
-def _derive(front,mode,ratio,proof):
+def _derive(front,mode,ratio,proof,*,screened=False):
+    require(type(screened) is bool,"CF_SCREEN")
     require(mode in _MODES and type(ratio) is list and len(ratio) == 2
             and all(integer(v,1) for v in ratio) and 2*ratio[0] == ratio[1]
             and proof == digest(ratio),"CF_READING")
@@ -57,7 +63,7 @@ def _derive(front,mode,ratio,proof):
     if front["reason"] != "UNRESOLVED_AK_REDIRECT":
         return s
     try:
-        quote = _offer(b,mode,ratio)
+        quote = _offer(b,mode,ratio,screened=screened)
         s.update(phase="REDIRECT",reason="",offer=quote)
     except ValueError as exc:
         if not str(exc).startswith("UNRESOLVED_"):
@@ -137,10 +143,11 @@ def _settle(s,claim,roll):
     s.update(phase=phase,reason=reason,report=r)
 
 
-def apply(s,actor,op,args,roll):
+def apply(s,actor,op,args,roll,*,screened=False):
+    require(type(screened) is bool,"CF_SCREEN")
     if s["phase"] in ("FIRE","ASSIGN","ABSORB"):
         ce.apply(s["front"],actor,op,args,roll)
-        s.update(_derive(s["front"],s["mode"],s["ratio"],s["proof"]))
+        s.update(_derive(s["front"],s["mode"],s["ratio"],s["proof"],screened=screened))
         return
     require(any(canonical([op,args]) == canonical([x,y]) for x,y in choices(s,actor)),
             "CF_ORDER")
