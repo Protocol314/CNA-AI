@@ -40,6 +40,7 @@ from . import modernization
 from . import axis_pool
 from . import cw_pool
 from . import rail_service
+from . import rolling_stock
 from .kernel import Session, canonical, digest, replay, require, token
 
 _COMPONENTS = (calendar, column, convoys, custody, deployment, encounter, fleet, initial,
@@ -50,6 +51,7 @@ _LINKED = (operations, recommission, campaign, short_game)
 _REGISTRY = MappingProxyType({x.name:x for x in _COMPONENTS+_LINKED})
 require(len(_REGISTRY) == len(_COMPONENTS)+len(_LINKED), "DUPLICATE_COMPONENT")
 _REVIEW_GROUP = (
+    rolling_stock,
     rail_service,
     cw_pool,
     axis_pool,
@@ -182,6 +184,8 @@ class Engine:
             return Disposition("COMMONWEALTH_POOL_REVIEW",self.state["phase"])
         if self._domain is rail_service:
             return Disposition("RAIL_REVIEW",self.state["phase"])
+        if self._domain is rolling_stock:
+            return Disposition("RAIL_AUTHORITY_REVIEW",self.state["phase"])
         return assess(self._domain.name,self.state)
 
     def observe(self, actor):

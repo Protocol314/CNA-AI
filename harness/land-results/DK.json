@@ -1,0 +1,79 @@
+{
+  "added_tests": [
+    "tests_land.test_rolling_stock.Capacity.test_combat_occupant_and_last_passage_must_agree",
+    "tests_land.test_rolling_stock.Capacity.test_control_disruption_in_empty_span",
+    "tests_land.test_rolling_stock.Capacity.test_convert_before_including_any_personnel",
+    "tests_land.test_rolling_stock.Capacity.test_count_only_connected_capacity",
+    "tests_land.test_rolling_stock.Capacity.test_enemy_cut_variants_never_leak_units",
+    "tests_land.test_rolling_stock.Capacity.test_monthly_closure_and_date_rollover",
+    "tests_land.test_rolling_stock.Capacity.test_one_or_both_directions",
+    "tests_land.test_rolling_stock.Evidence.test_ineligible_and_partial_batches",
+    "tests_land.test_rolling_stock.Evidence.test_no_double_spend_or_bypassed_authority",
+    "tests_land.test_rolling_stock.Evidence.test_replay_and_ledger_substitution",
+    "tests_land.test_rolling_stock.Evidence.test_snapshot_and_future_receipts_are_private",
+    "tests_land.test_rolling_stock.Evidence.test_unexecutable_host_events_fail_before_commands",
+    "tests_land.test_rolling_stock.Life.test_damage_breaks_operation_but_not_control",
+    "tests_land.test_rolling_stock.Life.test_import_on_broken_or_uncontrolled_site",
+    "tests_land.test_rolling_stock.Life.test_nonoperating_line_and_wrong_edition",
+    "tests_land.test_rolling_stock.Life.test_one_cut_destroys_before_recapture",
+    "tests_land.test_rolling_stock.Life.test_renewal_requires_new_arrival",
+    "tests_land.test_rolling_stock.Life.test_repair_requires_control_and_never_builds",
+    "tests_land.test_rolling_stock.Life.test_split_is_not_an_invented_transfer",
+    "tests_land.test_rolling_stock.Life.test_support_passage_does_not_control_rail",
+    "tests_land.test_rolling_stock.Life.test_three_stages_and_a_permanent_debit"
+  ],
+  "files": {
+    "harness/land_local_check.py": "95604bc82c9efe508848dc68a70f8c45c42c7f87a89f1b41115ec31635895bc0",
+    "harness/land_rolling_stock.py": "ef40465007729b81151870435134147c373e2afcc0303f4ae12a801c53529e03",
+    "land/REVIEW.md": "348535ad9f4ce19905f9a23c3a0bc31fba39bdca19a6b5b503edfe5099ae73f0",
+    "land/engine.py": "e18967f9e7db6484ad96c58b9d0dd367af5e5dd7b03be77a0d41ad064220cb40",
+    "land/rolling_stock.py": "dc59b5e925b947e3b076308de793d0704d934152ca06ba01c363afc00625ba58",
+    "tests_land/test_rolling_stock.py": "f00f746d9580c8a642aa7a633c8fb6fff36712dd8b98426ff700953051169cd3"
+  },
+  "local": {
+    "actual_shipments": 0,
+    "anchor": "5ee895e6bfa93a74290287f6cc083564cb76c9bc363ccbbf7f3cf867e43e4be9",
+    "commands": 666,
+    "cuts": {
+      "HOLD": 393,
+      "LOSS": 1079
+    },
+    "demand": {
+      "DENIED": 6356,
+      "OK": 421,
+      "UNRESOLVED_DK_DIRECTION": 57,
+      "UNRESOLVED_DK_DIRECTION+UNRESOLVED_DK_EDITION": 57,
+      "UNRESOLVED_DK_DIRECTION+UNRESOLVED_DK_EDITION+UNRESOLVED_DK_TONS": 24,
+      "UNRESOLVED_DK_DIRECTION+UNRESOLVED_DK_TONS": 24,
+      "UNRESOLVED_DK_EDITION": 421,
+      "UNRESOLVED_DK_EDITION+UNRESOLVED_DK_TONS": 100,
+      "UNRESOLVED_DK_TONS": 100
+    },
+    "individual": {
+      "HOLD": 681,
+      "LOSS": 5911,
+      "RETAIN": 2228
+    },
+    "losses": 28,
+    "outages": 29,
+    "patterns": 2048,
+    "reservations": 304,
+    "routes": {
+      "DENIED": 217982,
+      "OK": 7298
+    },
+    "shipments": 29,
+    "stages": 333,
+    "strict_grants": 0
+  },
+  "passing": 1776,
+  "previous": "446d34a2b211b8312337b633bf3def5ccdec35caa96fda43260f944ee9ea3758",
+  "refs": "§§8.71~78·24.61~67·48·54.31~46, SEP-016-1, BQ·DJ, ADR DK-01",
+  "result": "통제 배열 2,048개에서 경로 225,280건을 비교했다. 차량이 한 지점에만 있는 8,820건 중 5,911건은 소멸, 2,228건은 유지, 681건은 분리로 보류했다. 용량 경계 7,560건 중 허용 421건, 거부 6,356건, 해석 보류 783건을 대조했다. GT1~111의 333개 창에서 명령 666건과 휴지 29회, 예약 304건을 재생했다. 가상 인도 29건 중 28건은 소멸했다.",
+  "review": "지출 식별자 집합의 초기화 오류를 고쳤다. 잘못된 후속 파손·복구와 통제 불일치로 진행할 수 없는 명령을 제시하는 문제를 재현하고 최초 인계 시 검사했다. 독립적으로 통제 51,033건, 선로 연결 122,880건, 용량 10,368건과 재점령·복구·분리 및 기록 변조를 대조했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-DK",
+  "strict": "BLOCKED",
+  "title": "추축군 철도 운행 자격과 통제 상실",
+  "unresolved": "차량을 분리된 운행망으로 이전할 수 있는지, 수송 상한·운행 방향·동서 제한을 어떻게 준용할지와 정오표 승인은 미확정이다. 비공개 판독의 환산값과 합성 선로·인도 증거로 검증했다. 실제 군수 차감과 작전 중 운행을 뜻하지 않는다."
+}

@@ -81,6 +81,7 @@ _MODULES = (
     "cw_pool",
     "settlement",
     "rail_service",
+    "rolling_stock",
 )
 
 
