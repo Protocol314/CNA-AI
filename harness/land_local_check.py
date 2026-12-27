@@ -88,6 +88,7 @@ _MODULES = (
     "weapon_profiles",
     "loadout",
     "counter_sizes",
+    "opening_links",
 )
 
 

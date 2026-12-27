@@ -1,0 +1,103 @@
+{
+  "added_tests": [
+    "tests_land.test_opening_links.Opening.test_can_split_for_accounting_with_quantity",
+    "tests_land.test_opening_links.Opening.test_cannot_inject_one_invalid_nominal_parent",
+    "tests_land.test_opening_links.Opening.test_cover_exact_and_order_independent",
+    "tests_land.test_opening_links.Opening.test_cross_hex_direct_attachment_is_rejected",
+    "tests_land.test_opening_links.Opening.test_detachment_overrides_colocation",
+    "tests_land.test_opening_links.Opening.test_excluded_review_trail",
+    "tests_land.test_opening_links.Opening.test_explicit_detach_survives_two_local_nominal_options",
+    "tests_land.test_opening_links.Opening.test_invalid_alias_does_not_become_new_reference",
+    "tests_land.test_opening_links.Opening.test_nested_snapshot",
+    "tests_land.test_opening_links.Opening.test_no_multiple_company_conversion",
+    "tests_land.test_opening_links.Opening.test_nominal_parent_must_be_higher_and_real",
+    "tests_land.test_opening_links.Opening.test_nonland_special_no_tree",
+    "tests_land.test_opening_links.Opening.test_opposed_or_duplicate_explicit_orders",
+    "tests_land.test_opening_links.Opening.test_parent_at_another_hex",
+    "tests_land.test_opening_links.Opening.test_physical_collision",
+    "tests_land.test_opening_links.Opening.test_prior_trees_touched_by_uncertain_parent",
+    "tests_land.test_opening_links.Opening.test_prior_unknown_kept_separately_from_tree",
+    "tests_land.test_opening_links.Opening.test_proof_and_reader_identity",
+    "tests_land.test_opening_links.Opening.test_side_and_colocation",
+    "tests_land.test_opening_links.Opening.test_single_counter_cannot_host",
+    "tests_land.test_opening_links.Opening.test_single_writer_contract",
+    "tests_land.test_opening_links.Opening.test_split_locality_and_arithmetic",
+    "tests_land.test_opening_links.Opening.test_unquantified_company_not_a_second_copy",
+    "tests_land.test_opening_links.Opening.test_unread_assignment_does_not_erase_explicit_attachment",
+    "tests_land.test_opening_links.Opening.test_with_and_without_assignment"
+  ],
+  "files": {
+    "harness/land_local_check.py": "49e438dc800304cf25709a824f40c9cd903dd2d114f51427ec8cd6676d90a8fb",
+    "harness/land_opening_links.py": "59515d5c6aa40134e74af6666f64e3b69212ef50527021a7033a531c42a5b071",
+    "land/REVIEW.md": "9746f1811c97eb0b2eca4206302363184884d6352af3e635089207dc0bcfa934",
+    "land/opening_links.py": "5b71cef378a58dc748180acb03593c712baf654920bdeb0077a36940e08899a5",
+    "tests_land/test_opening_links.py": "80023e4738ed328e862a474cf7d16f110687a10c1151f0c79f2a2720046121c5"
+  },
+  "local": {
+    "activated": 0,
+    "aliases": 5,
+    "anchor": "d5fe763ce7c90d7cb7dc1bc6d97ced2b9cbd31145f178b4954e0774591c16f3f",
+    "excluded": 1,
+    "ordinary": 180,
+    "roster": 285,
+    "split": 1,
+    "strict_grants": 0,
+    "supplement": 1,
+    "variants": {
+      "0A": {
+        "assigned": 180,
+        "attached": 174,
+        "detached": 0,
+        "other": 8,
+        "pending": 25,
+        "pieces": 111,
+        "remote": 14,
+        "sites": 39,
+        "special": 3
+      },
+      "0B": {
+        "assigned": 182,
+        "attached": 176,
+        "detached": 0,
+        "other": 8,
+        "pending": 23,
+        "pieces": 109,
+        "remote": 14,
+        "sites": 39,
+        "special": 5
+      },
+      "1A": {
+        "assigned": 180,
+        "attached": 174,
+        "detached": 0,
+        "other": 8,
+        "pending": 25,
+        "pieces": 111,
+        "remote": 14,
+        "sites": 38,
+        "special": 3
+      },
+      "1B": {
+        "assigned": 182,
+        "attached": 176,
+        "detached": 0,
+        "other": 8,
+        "pending": 23,
+        "pieces": 109,
+        "remote": 14,
+        "sites": 38,
+        "special": 5
+      }
+    }
+  },
+  "passing": 1969,
+  "previous": "addbe290495e7f0a628a74e2d5c61070e1bb6931d655921bf66fe6c49f16e265",
+  "refs": "§§4.25·4.44·19.11~19.14·19.27·19.41~19.46·60.31·60.41·64, BH·BK·BN·DQ",
+  "result": "초기 후보 285건 중 함정 1건을 사유와 함께 따로 남기고 특수 본부 1개를 보완했다. 32개 표 51개 본부의 직속 소속 180건과 원소속과 다른 명시 배속 8건을 대조했다. 재기재 5건은 전력 증가 0. 두 위치 표본에서 원소속과 떨어진 14건은 유지하고 특수 정정 전후 가정별로 배속 174·176건, 최상위 표식 111·109개가 적재도 엔진과 일치했다.",
+  "review": "처음 모듈이 없었고 일반표 별칭에는 정오표용 정보가 없었다. 원행·동일 실물·배속 사건으로 결합했다. 별도 합성 검토 2,501건 후 두 소속 후보와 명시적 분리의 동시 처리, 집계 제외 사유 보존, 단일 중대 파견 범위를 회귀 시험으로 고정했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-DR",
+  "strict": "BLOCKED",
+  "title": "초기 소속과 배속·파견 표식의 전수 대조",
+  "unresolved": "구조·교육·실물 판독 관련 대표 표식 25·23개 보류. 기존 배치 증거의 제한은 별도 유지한다. 파견 중대의 수량과 잔여 편제점, 특수 소속 정정과 자동 배속의 병용, 배치 정원·위치 적법성은 확정하지 않았다."
+}
