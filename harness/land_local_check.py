@@ -63,6 +63,7 @@ _MODULES = (
     "breaching",
     "strongpoints",
     "secondary",
+    "commando",
 )
 
 
