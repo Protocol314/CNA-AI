@@ -74,6 +74,7 @@ _MODULES = (
     "offmap",
     "decoys",
     "leadership",
+    "academy",
 )
 
 
