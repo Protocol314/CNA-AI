@@ -62,6 +62,7 @@ _MODULES = (
     "infrastructure",
     "breaching",
     "strongpoints",
+    "secondary",
 )
 
 
