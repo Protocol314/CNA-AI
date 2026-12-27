@@ -1,0 +1,61 @@
+{
+  "added_tests": [
+    "tests_land.test_formation_chart.FormationChart.test_alternatives_must_not_be_pooled",
+    "tests_land.test_formation_chart.FormationChart.test_ambiguous_role_is_carried_only_when_possible",
+    "tests_land.test_formation_chart.FormationChart.test_apply_specific_period_when_profiles_change",
+    "tests_land.test_formation_chart.FormationChart.test_bad_head_or_rule",
+    "tests_land.test_formation_chart.FormationChart.test_bad_periods_even_in_unused_profiles",
+    "tests_land.test_formation_chart.FormationChart.test_chart_and_clock_pinned",
+    "tests_land.test_formation_chart.FormationChart.test_clock_and_gap",
+    "tests_land.test_formation_chart.FormationChart.test_company_and_battalion_are_not_interchangeable",
+    "tests_land.test_formation_chart.FormationChart.test_distant_assignments_still_block",
+    "tests_land.test_formation_chart.FormationChart.test_empty_opening_has_no_ghost_assignments",
+    "tests_land.test_formation_chart.FormationChart.test_greedy_walk_fails_but_complete_match_exists",
+    "tests_land.test_formation_chart.FormationChart.test_independent_all_injective_allocations",
+    "tests_land.test_formation_chart.FormationChart.test_mixed_slot_occupied_by_company_has_no_spare",
+    "tests_land.test_formation_chart.FormationChart.test_nested_nominal_and_actual_host",
+    "tests_land.test_formation_chart.FormationChart.test_ordinary_exception_no_default",
+    "tests_land.test_formation_chart.FormationChart.test_permutation_and_output_isolation",
+    "tests_land.test_formation_chart.FormationChart.test_possible_spare_is_not_a_grant",
+    "tests_land.test_formation_chart.FormationChart.test_two_possible_complements_can_change_denominator",
+    "tests_land.test_formation_chart.FormationChart.test_unassigned_non_head_not_a_host",
+    "tests_land.test_formation_chart.FormationChart.test_unknown_parent_or_wrong_side",
+    "tests_land.test_formation_chart.FormationChart.test_unusable_slots",
+    "tests_land.test_formation_chart.FormationChart.test_zero_is_not_a_combat_divisor"
+  ],
+  "files": {
+    "harness/land_formation_chart.py": "7aafd034bbf220b55cb88c675e25a104e89b087e5cbeb6914bf554390efd39db",
+    "harness/land_local_check.py": "7b02bbc58fab44b3680c188e2aae902888a95c97059ff9ac9a37f0f4c7618d9f",
+    "land/REVIEW.md": "5acd5cce68bed50d1cf0a35770c97b6602e3401907b64b9e8b3e94dd1241050a",
+    "land/formation_chart.py": "1f64db1f14b47801bb43515ad9996f2e0ec9627bdfdabbd098d0ddec82055c1e",
+    "tests_land/test_formation_chart.py": "384791e5a80d064325d738124f0ee0969d21520ecdd0c4b02cc5522f2b5332ea"
+  },
+  "local": {
+    "activated": 0,
+    "alternatives": 1,
+    "anchor": "7b82d0a85ad827dc44919277328abf7f5f2c09edf8836548c812c6a39cb4cb13",
+    "charts": 37,
+    "checks": 1420,
+    "heads": 52,
+    "layouts": 4,
+    "nested": 1,
+    "profiles": 13,
+    "strict_grants": 0,
+    "totals": {
+      "EXCEPTION": 4,
+      "MATCH": 200,
+      "UNREAD": 4
+    },
+    "varying": 0
+  },
+  "passing": 1991,
+  "previous": "4aa4b85d1cb39c40220476d0638d1901260ab8b3a194ffa2ab8309ab24970e82",
+  "refs": "§§4.44b·9.21~9.28·19.2~19.5, 정오표 p2, DR",
+  "result": "일반표 37행의 차하위 편제 수를 대조해 중간 연대가 있는 예외 1행은 단일 숫자로 쓰지 않았다. 개전 적용 13개 유형으로 4개 배치·소속 가정별 52개 본부를 검사했다. 각각 50개는 정규 자리와 구조상 양립하고 1개는 훈련 전 병종 판독에 의존하며 1개는 별도 본부다. 배정과 공석 가능성을 부분집합 기반으로 1,420건 교차 검산했다.",
+  "review": "처음 모듈이 없어 실패했다. 합성 648개 조합의 전체 배정 대조와 독립 검산 35,027건 후 공용 자리의 잔여 정원과 차하위 허용 수, 분모가 0인 경우를 분리했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-DS",
+  "strict": "BLOCKED",
+  "title": "정규 편성표의 기간·선택 자리와 초기 직속 소속 대조",
+  "unresolved": "원래 연대 자리와 대체 포병대대 자리 수가 다른 본부 1개는 감편 분모를 두 가지로 유지한다. 사용하지 않은 유형의 세부 병종과 추후 변경, 추가 배속, 원본 전력 및 위치 적법성은 이 결과만으로 승인하지 않는다."
+}

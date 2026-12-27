@@ -89,6 +89,7 @@ _MODULES = (
     "loadout",
     "counter_sizes",
     "opening_links",
+    "formation_chart",
 )
 
 
