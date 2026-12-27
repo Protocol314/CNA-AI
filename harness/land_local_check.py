@@ -75,6 +75,7 @@ _MODULES = (
     "decoys",
     "leadership",
     "academy",
+    "detachments",
 )
 
 

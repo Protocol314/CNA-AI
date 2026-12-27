@@ -1,0 +1,85 @@
+{
+  "added_tests": [
+    "tests_land.test_detachments.AugmentationTests.test_arm_does_not_retroactively_overdraw",
+    "tests_land.test_detachments.AugmentationTests.test_assigned_lineage_not_temporary_attachment",
+    "tests_land.test_detachments.AugmentationTests.test_axis_capture_and_no_untrained_equipment",
+    "tests_land.test_detachments.AugmentationTests.test_axis_code_and_early_date",
+    "tests_land.test_detachments.AugmentationTests.test_axis_individual_threshold_includes_boxes",
+    "tests_land.test_detachments.AugmentationTests.test_british_date_parent_and_mobility",
+    "tests_land.test_detachments.AugmentationTests.test_carry_base_allowance_across_windows",
+    "tests_land.test_detachments.AugmentationTests.test_complete_census_and_permission_both_required",
+    "tests_land.test_detachments.AugmentationTests.test_cw_footnote_mismatch_and_shell",
+    "tests_land.test_detachments.AugmentationTests.test_eliminated_armed_battalion_debits_stock_once",
+    "tests_land.test_detachments.AugmentationTests.test_inactivity_precedes_disputed_terms",
+    "tests_land.test_detachments.AugmentationTests.test_italian_last_loss_ends_in_explicit_hold",
+    "tests_land.test_detachments.AugmentationTests.test_italian_timing_uses_own_table",
+    "tests_land.test_detachments.AugmentationTests.test_new_type_only_after_complete_loss",
+    "tests_land.test_detachments.AugmentationTests.test_odd_cost_has_explicit_profiles",
+    "tests_land.test_detachments.AugmentationTests.test_rejected_duplicate_types_and_illegal_initial_census",
+    "tests_land.test_detachments.AugmentationTests.test_single_type_and_remaining_stock",
+    "tests_land.test_detachments.AugmentationTests.test_unsealed_roster_or_mutation",
+    "tests_land.test_detachments.AugmentationTests.test_unspent_stock_loses_dead_destination",
+    "tests_land.test_detachments.GroupTests.test_artillery_exception_and_effective_date",
+    "tests_land.test_detachments.GroupTests.test_battle_group_cannot_become_a_division_assignment",
+    "tests_land.test_detachments.GroupTests.test_cross_site_and_blocked_participant",
+    "tests_land.test_detachments.GroupTests.test_direct_change_only_detachment_price",
+    "tests_land.test_detachments.GroupTests.test_distinct_artillery_command",
+    "tests_land.test_detachments.GroupTests.test_form_then_add_foreign",
+    "tests_land.test_detachments.GroupTests.test_global_foreign_and_no_transfer_to_empty",
+    "tests_land.test_detachments.GroupTests.test_inactive_headquarters_cannot_receive_guns",
+    "tests_land.test_detachments.GroupTests.test_italian_slots_and_two_free_companies",
+    "tests_land.test_detachments.GroupTests.test_last_german_detached_returns_all",
+    "tests_land.test_detachments.GroupTests.test_last_lost_in_combat_is_different",
+    "tests_land.test_detachments.GroupTests.test_national_and_armor_limits",
+    "tests_land.test_detachments.GroupTests.test_overcapacity_after_automatic_release",
+    "tests_land.test_detachments.GroupTests.test_recipe_exhaustion_and_secret_offers",
+    "tests_land.test_detachments.GroupTests.test_shell_changes_do_not_create_capacity",
+    "tests_land.test_detachments.GroupTests.test_shell_company_cannot_bypass_number_limits"
+  ],
+  "files": {
+    "harness/land_detachments.py": "5344e2b80da207699ddb35c21fc3903e8e6cb6049c3c2a7b1ab8dcd47991408d",
+    "harness/land_local_check.py": "3a95f4ff0773dc5aa5f9071a0610c7d8550610d822ccecd2d3bbe55e7b21f765",
+    "land/REVIEW.md": "e59e6720dfc59f7b28e0f545eefc21eff52753a2964193468d19db21ec5906d5",
+    "land/detachments.py": "2bb9cca08e40e8ec729d0fbba64a96b61440d12fb3cc9412ae3ec5eee15bb525",
+    "land/engine.py": "e8bcf8cc45577da866253dd0500cc2ac3967fdf07861e31386c4c100eaeb11bb",
+    "tests_land/test_detachments.py": "5efebcf8eabbcce4cbcdd4968d95702f11a6afbd596a1093ada32f8438ef939c"
+  },
+  "local": {
+    "anchor": "3927a54becf134f45919f3310fed76cb166dec32b13a55db5b690c12b88ffae8",
+    "calendar": {
+      "ALLOW": 370,
+      "DENY": 148,
+      "UNRESOLVED_DE_AUTHORITY": 148
+    },
+    "code_rows": 9,
+    "codes": {
+      "ALLOW": 58,
+      "DENY": 424,
+      "UNRESOLVED_DE_AUTHORITY": 4
+    },
+    "commands": 116,
+    "disagreements": 2,
+    "identified": 3,
+    "limits": {
+      "ALLOW": 66,
+      "DENY": 38,
+      "UNRESOLVED_DE_COMPANIES": 4
+    },
+    "runs": 35,
+    "strict_grants": 0,
+    "threshold": {
+      "ALLOW": 330,
+      "DENY": 660
+    }
+  },
+  "passing": 1632,
+  "previous": "c066445e495b770290ba5c69c6453f39e0d16cc5dad1b94bbe852aff949fd1fd",
+  "refs": "§§19.4~5·19.68·19.71~98·20.3, 양측 편제·특성표, 공통표, SEP-040-1, AO·AP, ADR DE-01",
+  "result": "세 본부의 실물·도착·편제 기록을 연결했다. 합성 편성 108건은 허용 66건, 거부 38건, 보류 4건이다. 전력비 990건, 추축 날짜 666건과 영연방 특성 486건을 대조하고 명령 116건을 35회 재생했다.",
+  "review": "첫 판독의 영연방 한 행 누락을 정정하고 9개 행을 재대조했다. 독립 제출 733건 중 무장 이탈리아 전투단의 종료 오류 2건을 고쳤다. 전멸 부대에 남은 배정과 최초 CPA 인계, 비활성 부대 검사를 보완했다. 재검토 107개 상태의 명령 730건이 모두 실행됐다. 이탈과 종료 96건 중 57건은 변경 없이 보류했고 3개 창 연계 216건과 영연방 잔량 60건을 별도 검산했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-DE",
+  "strict": "BLOCKED",
+  "title": "전투단 배속·포병 본부·대전차포 증강과 이탈 후 재고 인계",
+  "unresolved": "날짜 148건과 특성 4건, 감편·추가 중대의 허용 차이와 무장 이탈리아 전투단의 최종 이탈, 홀수 흡수 비용은 공통안에서 보류한다. 실제 포 재고·전투·재훈련 및 정오표 적용은 승인하지 않았다."
+}
