@@ -83,6 +83,7 @@ _MODULES = (
     "rail_service",
     "rolling_stock",
     "rail_operation",
+    "arrival_strength",
 )
 
 
