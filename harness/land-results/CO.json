@@ -1,0 +1,51 @@
+{
+  "added_tests": [
+    "tests_land.test_infrastructure.InfrastructureTests.test_break_or_spoofed_head",
+    "tests_land.test_infrastructure.InfrastructureTests.test_city_requires_restoration",
+    "tests_land.test_infrastructure.InfrastructureTests.test_combined_road_once_per_cell_and_replay",
+    "tests_land.test_infrastructure.InfrastructureTests.test_corrupt_host_state_rejected_at_engine_boundary",
+    "tests_land.test_infrastructure.InfrastructureTests.test_crew_limits_and_joint_work",
+    "tests_land.test_infrastructure.InfrastructureTests.test_facility_dismantle_disabled_until_completion",
+    "tests_land.test_infrastructure.InfrastructureTests.test_hidden_windows_and_weather_boundary",
+    "tests_land.test_infrastructure.InfrastructureTests.test_missing_remote_occupation_is_not_vacant",
+    "tests_land.test_infrastructure.InfrastructureTests.test_new_track_first_gap_only_and_advance",
+    "tests_land.test_infrastructure.InfrastructureTests.test_no_partial_funding",
+    "tests_land.test_infrastructure.InfrastructureTests.test_one_project_claim_per_road_cell",
+    "tests_land.test_infrastructure.InfrastructureTests.test_private_host_metadata_is_not_a_seat_field",
+    "tests_land.test_infrastructure.InfrastructureTests.test_rail_repair_not_extension",
+    "tests_land.test_infrastructure.InfrastructureTests.test_rail_split_and_joint",
+    "tests_land.test_infrastructure.InfrastructureTests.test_remote_claim_atomic",
+    "tests_land.test_infrastructure.InfrastructureTests.test_source_and_custody",
+    "tests_land.test_infrastructure.InfrastructureTests.test_target_is_direct_not_a_chain",
+    "tests_land.test_infrastructure.InfrastructureTests.test_temporary_quota_and_duration"
+  ],
+  "files": {
+    "harness/land_infrastructure.py": "a98b3e34e2160a540112737f312e13e107acfa5f15fc9252060195b99a7de1b1",
+    "harness/land_local_check.py": "a1324dcdda9f447d375472e2bf5026605fdcc7195a01157a91a9bb7ec2eaac75",
+    "land/REVIEW.md": "e56f507f65a88935ae807f2d07d449db2ba26b6601a363bf884a9b19d19fdae3",
+    "land/engine.py": "5338bcf4faf5c373a394aae9c67492ee9651e53295d737d67868be78a80b799c",
+    "land/infrastructure.py": "a7f9345c11959db58228b4e77fe99722ca786108994fc6b6fcbe4d6b8978bae0",
+    "tests_land/test_infrastructure.py": "dc3811f572b891db3eb29dc4ce72ea1903bc3687776410816c08fecac701dcc2"
+  },
+  "local": {
+    "anchor": "cacc0ec154034be93f8bc276c2ed0c7dee5c16bc27b0cdde46f6db66b1014701",
+    "commands": 1098,
+    "multiple": 60,
+    "status": {
+      "BUILT": 168,
+      "HOLD": 30
+    },
+    "strict_grants": 0,
+    "trials": 198
+  },
+  "passing": 1190,
+  "previous": "1c8c4919819ad5ca9f445c8a874b8cb8c957937439df794c5a4c77c8b942c2ee",
+  "refs": "§§23.11~26·24.11~24·24.51~67·24.81~88, 공용표 §§24.17~18, AS, ADR CO-01",
+  "result": "두 판독과 기상·지출·고정 조건을 조합한 198건에서 1,098개 명령을 대조했다. 완공 168건 가운데 복수 칸은 60건이다. 기간·연료가 불일치하거나 복수 칸의 고온 부담이 불명확한 30건은 착수 전 보류했다.",
+  "review": "첫 검토가 사용량 제한으로 중단돼 재개 후 독립 검토했다. 도로·철도 1,152개 조합과 56개 재생을 대조했다. 합성 반례로 확인한 임의 관측 필드, 미입력 점유 상태와 손상된 초기 상태의 예외 처리를 수정했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-CO",
+  "strict": "BLOCKED",
+  "title": "여러 칸의 도로·철도 공사와 수리시설의 신설·복구·철거",
+  "unresolved": "작업자 위치를 첫 미완성 칸으로 두는 가정, 단독 철도 기간, 시설 신설·복구 비용, 고온의 복수 사업, 실제 지도 근거와 시설의 정식 사용 자격은 보류한다."
+}

@@ -59,6 +59,7 @@ _MODULES = (
     "realignment",
     "grade_bounds",
     "end_roster",
+    "infrastructure",
 )
 
 
