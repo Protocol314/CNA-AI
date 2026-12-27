@@ -1,0 +1,70 @@
+{
+  "added_tests": [
+    "tests_land.test_axis_pool.Calendar.test_campaign_ceiling_after_period_reset",
+    "tests_land.test_axis_pool.Calendar.test_cumulative_initial_and_carryover",
+    "tests_land.test_axis_pool.Calendar.test_delayed_lot_uses_single_tranche_at_the_delivery_date",
+    "tests_land.test_axis_pool.Calendar.test_first_and_last_dates",
+    "tests_land.test_axis_pool.Calendar.test_half_month_does_not_follow_first_issue",
+    "tests_land.test_axis_pool.Calendar.test_initial_reservation_precedes_shipping",
+    "tests_land.test_axis_pool.Calendar.test_long_lead_and_conflicting_windows",
+    "tests_land.test_axis_pool.Calendar.test_month_plan_vs_arrival",
+    "tests_land.test_axis_pool.Calendar.test_no_delivery_window_beyond_final_tranche",
+    "tests_land.test_axis_pool.Calendar.test_one_arrival_week_cannot_have_two_period_types",
+    "tests_land.test_axis_pool.Calendar.test_quota_for_all_three_stages_together",
+    "tests_land.test_axis_pool.Calendar.test_unconfirmed_type_limit_never_implied",
+    "tests_land.test_axis_pool.Protocol.test_no_overflow_malformed_or_duplicate_lots",
+    "tests_land.test_axis_pool.Protocol.test_ordered_nonoverlapping_tranches",
+    "tests_land.test_axis_pool.Protocol.test_private_capacity_and_forecast",
+    "tests_land.test_axis_pool.Protocol.test_replay_and_seal",
+    "tests_land.test_axis_pool.Protocol.test_wrong_seat_clock_and_values",
+    "tests_land.test_axis_pool.Shipping.test_combined_order_prioritizes_points_before_other_supplies",
+    "tests_land.test_axis_pool.Shipping.test_later_plans_do_not_bypass_weekly_arrival_limits",
+    "tests_land.test_axis_pool.Shipping.test_local_release_avoids_only_sea_capacity",
+    "tests_land.test_axis_pool.Shipping.test_not_every_loss_means_unused",
+    "tests_land.test_axis_pool.Shipping.test_revelation_after_order_and_before_eligible_arrival",
+    "tests_land.test_axis_pool.Shipping.test_shortage_never_silently_drops_reservations",
+    "tests_land.test_axis_pool.Shipping.test_skip_does_not_activate_conditional_findings",
+    "tests_land.test_axis_pool.Shipping.test_truck_loss_has_no_score_effect",
+    "tests_land.test_axis_pool.Shipping.test_unconfirmed_batch_cannot_partially_unload"
+  ],
+  "files": {
+    "harness/land_axis_pool.py": "0e0fa96526462384cfc79fd5cb0f002043a4574aa6d24bce1336c42263b5b483",
+    "harness/land_local_check.py": "897ac52206da23569058d1f45a49b1e64182847c3fb62af74a1b5840cc7089f5",
+    "land/REVIEW.md": "506df28202db7fc6f9822da7b68f0773d1d260d7ab1ecbd7b5c086184cbebeb8",
+    "land/axis_pool.py": "36e240770b7ce0bd884dc61c2cb77e50a92167c9eceb0f51b72c5d2eb8da8d62",
+    "land/engine.py": "f0ad23b76e9715d4d5ce1198720353f64149ad0562970c055616f7dda7272824",
+    "tests_land/test_axis_pool.py": "3faa6168867c5bcc4b1df6f22e5056ec43973f27131633b41ce8eb27de5e0f6e"
+  },
+  "local": {
+    "anchor": "f5ee6f4a01032e5ace3758ca1393fe2c2a20da2cbda7b7679c9fac259f3dd60a",
+    "blocked": 5,
+    "boundaries": {
+      "ALLOW": 14106,
+      "DENY": 15318
+    },
+    "commands": 207,
+    "full_quota": 92,
+    "intervals": 60,
+    "items": 46,
+    "periods": {
+      "ALLOW": 402,
+      "DENY": 1203,
+      "UNRESOLVED_DG_PERIOD": 267
+    },
+    "real_deliveries": 0,
+    "runs": 67,
+    "schedules": 92,
+    "strict_grants": 0,
+    "usage_pending": 1
+  },
+  "passing": 1687,
+  "previous": "f282184b99f8c11947dcf4b7782a6ca62ccdb8bda67f7071aa5e0e42dd84cbaa",
+  "refs": "§§20.2·20.61~67·54.5·55.3·56.21~28·64.74, 추축표 p33, ADD-14·SEP-042-1·SEP-043-1, BQ·BB, ADR DG-01",
+  "result": "46품목 60구간을 이중 판독했다. 신청 경계 29,424건에서 허용 14,106건과 거부 15,318건, 기간별 1,872건에서 허용 402건과 거부 1,203건, 보류 267건을 확인했다. 품목별로 운송 제약을 제외한 두 기준의 92개 원장에서 각각 총량을 소진했다. 명령 207건을 67회 재생했다.",
+  "review": "현지 조달 시험에서 해상 확인을 제거하고 상대 관측의 공용 버전 필드를 별도로 대조했다. 독립 검토에서 발견한 장기 예약의 서로 다른 한도 중복과 만료된 한도 적용을 바로잡았다. 인도 시점의 기간 전환 81건과 지연 조합 58,320건이 일치했다. 도착일의 표 구간이 빠진 경우 보류한다. 독립 합성 대조 86,113건에 111턴 두 원장의 사건 662건, 최종 구간 360건과 변조 150건을 포함했다. 각 원장 예약 220점은 인도 199점과 손실 21점으로 보존됐다. 실제 표의 해상 구간 58건에서 신청 전 선복량에 따른 관측·후보 차이가 없었다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-DG",
+  "strict": "BLOCKED",
+  "title": "추축군 보충점의 월별 한도와 선복 예약 및 도착 확인",
+  "unresolved": "선복·도착 및 출처 관련 5건이 중단됐고 손실의 사용량 해석이 갈린 1건에서 미사용 점수를 보류했다. §20.67의 별도 표, 부록·차종 정정 승인과 실제 선복·도착·손실·배분은 미확인이다."
+}

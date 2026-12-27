@@ -77,6 +77,7 @@ _MODULES = (
     "academy",
     "detachments",
     "modernization",
+    "axis_pool",
 )
 
 
