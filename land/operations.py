@@ -19,7 +19,7 @@ _UNIT = {"toe","defense","close","ready","cpa","cohesion","transport","training"
 def _spec(c, positions, enabled=()):
     require(type(c) is dict and c.keys() == {"counters","terrain","cycles","reserve_dp","reach",
             "weather","combat","transport","outcome","idle","ratings"}
-            and enabled in ((),("PATROL",)) and c["idle"] == sorted(EMPTY.difference(enabled))
+            and enabled in ((),("PATROL",),("RAIL",)) and c["idle"] == sorted(EMPTY.difference(enabled))
             and integer(c["reach"],1) and c["reach"] <= 12 and integer(c["cycles"],1)
             and c["cycles"] <= 16 and integer(c["reserve_dp"],1), "UNRESOLVED_BC_SCOPE")
     require(type(c["counters"]) is dict and c["counters"].keys() == positions.keys()

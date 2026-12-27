@@ -31,6 +31,10 @@ def _begin(s):
 
 def opening(*, setup, seed, receipt, spec):
     s = ops.opening(setup=setup,seed=seed,receipt=receipt,spec=spec)
+    return _full(s)
+
+
+def _full(s):
     c = s["config"]["spec"]
     require(s["profile"] == "DEV-CAMPAIGN" and s["date"] == [1,1] and
             set(c["ratings"]) == {str(i) for i in range(1,112)}
@@ -54,12 +58,12 @@ def _offset(at):
     return (at[0]-1)*3+at[1]-1
 
 
-def _validate(s,start,stop,*,field=False):
+def _validate(s,start,stop,*,field=False,rail=False):
     if field:
         from . import sortie
         sortie.validate(s)
     else:
-        ops.validate(s)
+        ops.validate(s,extra_nodes=("III.J",) if rail else ())
     spec,t = s["config"]["spec"],s["turn"]
     require(integer(t["portion"]) and t["portion"] <= 1 and
             type(s["participated"]) is list and all(k in SIDES for k in s["participated"])
@@ -74,7 +78,8 @@ def _validate(s,start,stop,*,field=False):
                     bool(s["contest"] and s["contest"]["phase"] in ("ASSAULT","ROUTES","CASUALTIES")),
                     "BZ_WINDOW")
         else:
-            require(t["phase"] in _PHASES[s["node"]] and
+            phases = ("G","G4") if rail and s["node"]=="III.J" else _PHASES[s["node"]]
+            require(t["phase"] in phases and
                     (s["node"] == "III.G.3.f") == bool(s["pending"]), "BD_WINDOW")
     if s["held"]:
         require(spec["outcome"] is not None and
@@ -164,6 +169,8 @@ def _carry(s):
         fields += ("contact","stores","custody","field_history")
     if "detention" in s:
         fields += ("watch","interned","booked","camps","subsistence","meals")
+    if "rail_history" in s:
+        fields += ("rail_history","origins")
     return digest([s[k] for k in fields] + [s["turn"]["units"]])
 
 
@@ -204,7 +211,7 @@ def _next(s):
     require(_carry(s) == s["last"]["carry"], "BD_CARRY")
 
 
-def _execute(s,actor,op,args,roll,between):
+def _execute(s,actor,op,args,roll,between,*,settle=None):
     first,holder = s["turn"]["first"],s["turn"]["winner"]
     s["actions"] += 1
     ops.apply(s,actor,op,args,roll)
@@ -212,6 +219,8 @@ def _execute(s,actor,op,args,roll,between):
         s["portions"] += 1
     if s["status"] == "OS_COMPLETE":
         require(op == "HANDOFF" and first != actor, "BD_HANDOFF")
+        if settle is not None:
+            settle(s)
         _close(s,first,holder)
         try:
             between(s)
