@@ -63,6 +63,28 @@ def _tables(tables):
     require(integer(f,2) and f <= 9 and integer(b.get("faces")) and b["faces"] == f
             and type(c.get("prisoners")) is list and len(c["prisoners"]) == f
             and all(integer(n) and n <= 100 for n in c["prisoners"]),"CC_DICE")
+    for kind,table in tables.items():
+        validate_table(kind,table)
+
+
+def validate_table(kind,table):
+    """Validate a complete reading before any single-column lookup."""
+    require(type(table) is dict,"CC_TABLE")
+    try:
+        _reading(kind,table)
+    except (AttributeError,TypeError,KeyError,IndexError) as exc:
+        raise ValueError("CC_TABLE") from exc
+
+
+def _reading(kind,table):
+    require(kind in ("barrage","anti","close") and integer(table.get("divisor"),1),"CC_TABLE")
+    if kind=="close":
+        rates = table.get("prisoners")
+        require(type(rates) is list and all(integer(n) and n<=100 for n in rates),"CC_DICE")
+        f = len(rates)
+    else:
+        f = table.get("faces")
+    require(integer(f,2) and f<=9,"CC_DICE")
     codes = {10*x+y for x in range(1,f+1) for y in range(1,f+1)}
 
     def cover(rows):
@@ -73,29 +95,41 @@ def _tables(tables):
             seen.update(n for n in codes if lo <= n <= hi)
         require(seen == codes,"CC_CELLS")
 
-    cover(a.get("rows"))
-    width = a["rows"][0][2]
-    require(type(width) is list and width and type(a.get("phasing_shift")) is int
-            and a["phasing_shift"] <= 0 and all(type(row) is list and len(row) == len(width)
-                and all(integer(n) for n in row) for _,_,row in a["rows"]),"CC_ANTI")
-    require(b.get("target","line") == "line" and b.get("dice","LARGE_DIE_FIRST") == "LARGE_DIE_FIRST",
-            "CC_ROLE")
-    gunnery._band(b.get("columns"),1,"CC_RANGE")
-    for _,_,rows in b["columns"]:
-        cover(rows)
-        require(all(k in ("PIN","NONE") for _,_,k in rows),"CC_FIRE")
+    if kind=="anti":
+        a = table
+        require(integer(a.get("zero_raw_max")),"CC_ANTI")
+        cover(a.get("rows"))
+        width = a["rows"][0][2]
+        require(type(width) is list and width and type(a.get("phasing_shift")) is int
+                and a["phasing_shift"] <= 0 and all(type(row) is list and len(row) == len(width)
+                    and all(integer(n) for n in row) for _,_,row in a["rows"]),"CC_ANTI")
+        return
+    if kind=="barrage":
+        b = table
+        require(b.get("target","line") == "line" and b.get("dice","LARGE_DIE_FIRST") == "LARGE_DIE_FIRST",
+                "CC_ROLE")
+        gunnery._band(b.get("columns"),1,"CC_RANGE")
+        for _,_,rows in b["columns"]:
+            cover(rows)
+            require(all(k in ("PIN","NONE") for _,_,k in rows),"CC_FIRE")
+        return
+    c = table
     require(integer(c.get("ratio"),2) and integer(c.get("shift"),1) and type(c.get("sizes")) is list
             and type(c.get("columns")) is list and c["columns"] and type(c.get("loss")) is list
-            and all(integer(x) and x <= 100 for x in c["loss"]) and type(c.get("gaps")) is list,
+            and c["loss"] and all(integer(x) and x <= 100 for x in c["loss"]) and type(c.get("gaps")) is list,
             "CC_CLOSE_TABLE")
     z = c.get("correction")
     require(type(z) is dict and type(z.get("column")) is int and token(z.get("id"))
             and z.get("printed") in codes and z.get("corrected") in codes
             and z["printed"] < z["corrected"],"CC_CORRECTION")
+    require(len(set(c["loss"]))==len(c["loss"]) and
+            all(type(entry) is list and len(entry)==3 and token(entry[0]) and token(entry[1])
+                and integer(entry[2],1) for entry in c["sizes"]),"CC_RATES")
     for row in c["columns"]:
         require(type(row) is dict and {"attack","defend","lo","hi","capt_a","capt_d","engage",
                "retreat"} <= row.keys() and type(row["retreat"]) is list and len(row["retreat"]) == 3
                and all(type(a) is list and all(integer(n,2) and n <= 2*f for n in a)
+                       and len(a)==len(set(a))
                        for a in (row["capt_a"],row["capt_d"],row["engage"],*row["retreat"])),
                "CC_COLUMN")
         for side in ("attack","defend"):
@@ -105,9 +139,15 @@ def _tables(tables):
     for row in c["columns"]:
         moves = [n for band in row["retreat"] for n in band]
         require(len(moves) == len(set(moves)),"CC_RETREAT")
-    require(all(type(x) is list and len(x) == 4 and x[0] in {r["lo"] for r in c["columns"]}
-            and x[1] in ("attack","defend") and x[2] in codes and x[3] in codes
-            and x[2] <= x[3] for x in c["gaps"]),"CC_GAP")
+    labels = {r["lo"] for r in c["columns"]}
+    missing = set()
+    for gap in c["gaps"]:
+        require(type(gap) is list and len(gap)==4 and type(gap[0]) is int and gap[0] in labels
+                and gap[1] in ("attack","defend") and integer(gap[2]) and integer(gap[3])
+                and gap[2] in codes and gap[3] in codes and gap[2]<=gap[3],"CC_GAP")
+        cells = {(gap[0],gap[1],n) for n in codes if gap[2]<=n<=gap[3]}
+        require(missing.isdisjoint(cells),"CC_GAP")
+        missing.update(cells)
 
 
 def opening(*,units,active,tables,reading,expected,policy):

@@ -61,6 +61,7 @@ _MODULES = (
     "end_roster",
     "infrastructure",
     "breaching",
+    "strongpoints",
 )
 
 
