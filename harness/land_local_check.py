@@ -87,6 +87,7 @@ _MODULES = (
     "characteristics",
     "weapon_profiles",
     "loadout",
+    "counter_sizes",
 )
 
 

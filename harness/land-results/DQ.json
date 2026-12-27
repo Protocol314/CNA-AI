@@ -1,0 +1,77 @@
+{
+  "added_tests": [
+    "tests_land.test_counter_sizes.Counters.test_active_empty_and_shell_hq",
+    "tests_land.test_counter_sizes.Counters.test_auxiliary_fractions",
+    "tests_land.test_counter_sizes.Counters.test_basic_foot",
+    "tests_land.test_counter_sizes.Counters.test_battalion_mismatch",
+    "tests_land.test_counter_sizes.Counters.test_cannot_reuse_readers_or_grow_index",
+    "tests_land.test_counter_sizes.Counters.test_company_no_lower_grade",
+    "tests_land.test_counter_sizes.Counters.test_division_printed_as_company",
+    "tests_land.test_counter_sizes.Counters.test_division_with_multiple_marks",
+    "tests_land.test_counter_sizes.Counters.test_engineer_mark_unclear",
+    "tests_land.test_counter_sizes.Counters.test_face_and_roster_bijection",
+    "tests_land.test_counter_sizes.Counters.test_inconsistent_readers",
+    "tests_land.test_counter_sizes.Counters.test_invalid_coordinates",
+    "tests_land.test_counter_sizes.Counters.test_malformed_tokens",
+    "tests_land.test_counter_sizes.Counters.test_misleading_regiment_and_battalion",
+    "tests_land.test_counter_sizes.Counters.test_missing_fields",
+    "tests_land.test_counter_sizes.Counters.test_no_impact_without_required_information",
+    "tests_land.test_counter_sizes.Counters.test_nonmonotone_lookup",
+    "tests_land.test_counter_sizes.Counters.test_only_noncombat_special_can_be_blank",
+    "tests_land.test_counter_sizes.Counters.test_regiment_not_automatically_headquarters",
+    "tests_land.test_counter_sizes.Counters.test_replay_seals",
+    "tests_land.test_counter_sizes.Counters.test_resealing_cannot_remove_status",
+    "tests_land.test_counter_sizes.Counters.test_shared_locators",
+    "tests_land.test_counter_sizes.Counters.test_two_brigade_ratings_one_level",
+    "tests_land.test_counter_sizes.Counters.test_unknown_score",
+    "tests_land.test_counter_sizes.Counters.test_unlabelled_size_not_the_same_as_unknown",
+    "tests_land.test_counter_sizes.Counters.test_unparenthesized_brigade",
+    "tests_land.test_counter_sizes.Counters.test_unresolved_prior_retained"
+  ],
+  "files": {
+    "harness/land_counter_sizes.py": "a5e0e92ca3a26d81af375f432d1c407fa99b878009389ee42cee14cc488a2277",
+    "harness/land_local_check.py": "47838525574dc35a0c76c7e7a807a5a5165410307758c63d5c9ace7ec0f6f15d",
+    "land/REVIEW.md": "552c554175919a0cd41b2cc21cd63245f369b91c8c1cc7a73b63f0963e602a1a",
+    "land/counter_sizes.py": "23ca12ea1b0ea4b7956d4c6190dbe3058d13ddd47a5408e22cc9f114ac7be13f",
+    "tests_land/test_counter_sizes.py": "60a61cfa4ac8d0fcffa90d3738750bfdc70d91e5dd96346e47e8168d05bd08ed"
+  },
+  "local": {
+    "activated": 0,
+    "anchor": "4e03cb5f5428db9166ffd5a3c4743bdb8fe6368d8674a82e100f20acc4cc9341",
+    "aux": 10201,
+    "candidates": 6,
+    "disputed": 0,
+    "faces": 285,
+    "issues": {
+      "BLANK": 1,
+      "ENGINEER": 1,
+      "ENTRY_REVIEW": 17,
+      "IDENTITY": 4,
+      "NO_ROLE": 1,
+      "NO_SYMBOL": 1
+    },
+    "levels": {
+      "battalion": 206,
+      "brigade": 39,
+      "company": 25,
+      "division": 14
+    },
+    "marks": {
+      "engineer": 8,
+      "garrison": 54,
+      "hq": 51
+    },
+    "strict_grants": 0,
+    "weights": 602
+  },
+  "passing": 1944,
+  "previous": "b557175b458b0a5a93be091ba3bf86b05cf78212eb3f919b0c8fc40cb69544ff",
+  "refs": "§§3.31~3.33·4.21~4.25·9.11~9.29, 공통표 §9.4, P1·BO·DM~DP",
+  "result": "초기 실물 285개에서 사단 14, 여단 39, 대대 206, 중대 25개 상당을 대조하고 해상 표식 1개를 분리했다. 본부 51개, 수비대 54개와 공병 가능 표식 8개를 확인했다. 정원·감편 점수 602건, 수송·보충 경계 10,201건을 대조했다.",
+  "review": "신규 모듈 부재 후 구현했으며 독립 검산 6,454건과 별도 반례에 따라 원행과의 위치 공유를 차단하고 외부 검토 해시를 요구했다. 불명확한 공병 문자는 규모 판정과 분리했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-DQ",
+  "strict": "BLOCKED",
+  "title": "실물 카운터의 규모·스태킹·본부·수비대 표식",
+  "unresolved": "실물 식별 재검토 4개와 기존 이력 등 17개는 중복 가능하다. 조직 기호 미인쇄 1개, 공병 1개와 해상 항목은 개별 보류다. 실제 배속·수비지·감편 이력과 정식 적재 승인은 검증 대상이다."
+}
