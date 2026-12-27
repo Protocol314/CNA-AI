@@ -223,14 +223,21 @@ def _position(s):
         u = s["ships"][uid]
         if hit["stage"] != s["stage"] or u["at"] != hit["at"] or not u["gun"]:
             continue
-        loss = min(u["gun"], hit["damage"])
-        u["gun"] -= loss
-        if 2 * u["gun"] < u["maximum"]:
-            u["locked"] = True
-        if not u["gun"]:
-            u["progress"] = 0
-            del s["orders"][uid]
-        s["losses"].append(dict(stage=s["stage"], ship=uid, kind=hit["kind"], loss=loss))
+        _damage(s,uid,hit["kind"],hit["damage"])
+
+
+def _damage(s,uid,kind,amount):
+    """Assigned exposure and a player-allocated loss share one sinking rule."""
+    u = s["ships"][uid]
+    require(uid in s["orders"] and u["gun"] and integer(amount),"AV_DAMAGE")
+    loss = min(u["gun"],amount)
+    u["gun"] -= loss
+    if 2*u["gun"]<u["maximum"]:
+        u["locked"] = True
+    if not u["gun"]:
+        u["progress"] = 0
+        del s["orders"][uid]
+    s["losses"].append(dict(stage=s["stage"],ship=uid,kind=kind,loss=loss))
 
 
 def apply(s, actor, op, args, roll):

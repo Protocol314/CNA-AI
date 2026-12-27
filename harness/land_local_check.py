@@ -69,6 +69,7 @@ _MODULES = (
     "armor_loss",
     "wreckage",
     "sealift",
+    "naval",
 )
 
 
