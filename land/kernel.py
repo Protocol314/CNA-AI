@@ -76,6 +76,11 @@ class Session:
         # A continuation of a clocked slice must use replay, with all receipts.
         if hasattr(domain, "validate_initial"):
             domain.validate_initial(self._state)
+        # Only a domain with a verified parent may continue its dice stream.
+        # The parent commitment is included in the hashed starting state.
+        if hasattr(domain, "initial_cursor"):
+            self._index = domain.initial_cursor(self._state,seed)
+            require(integer(self._index), "DICE_CURSOR")
 
     @property
     def version(self):

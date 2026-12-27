@@ -70,6 +70,7 @@ _MODULES = (
     "wreckage",
     "sealift",
     "naval",
+    "landing",
 )
 
 

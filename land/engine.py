@@ -30,6 +30,7 @@ from . import armor_loss
 from . import wreckage
 from . import sealift
 from . import naval
+from . import landing
 from .kernel import Session, canonical, digest, replay, require, token
 
 _COMPONENTS = (calendar, column, convoys, custody, deployment, encounter, fleet, initial,
@@ -40,6 +41,7 @@ _LINKED = (operations, recommission, campaign, short_game)
 _REGISTRY = MappingProxyType({x.name:x for x in _COMPONENTS+_LINKED})
 require(len(_REGISTRY) == len(_COMPONENTS)+len(_LINKED), "DUPLICATE_COMPONENT")
 _REVIEW_GROUP = (
+    landing,
     naval,
     sealift,
     wreckage,
@@ -142,6 +144,8 @@ class Engine:
             return Disposition("SEALIFT_REVIEW",self.state["phase"])
         if self._domain is naval:
             return Disposition("NAVAL_REVIEW",self.state["phase"])
+        if self._domain is landing:
+            return Disposition("LANDING_REVIEW",self.state["phase"])
         return assess(self._domain.name,self.state)
 
     def observe(self, actor):
