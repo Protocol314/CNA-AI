@@ -1,0 +1,71 @@
+{
+  "added_tests": [
+    "tests_land.test_settlement.Counting.test_closed_group_and_held_counter_in_batch",
+    "tests_land.test_settlement.Counting.test_closed_volunteer_and_final_location",
+    "tests_land.test_settlement.Counting.test_loss_can_change_totals_without_changing_winner",
+    "tests_land.test_settlement.Counting.test_loss_of_exempt_truck_does_not_change_points",
+    "tests_land.test_settlement.Counting.test_nonpositive_denominator_has_no_common_result",
+    "tests_land.test_settlement.Counting.test_partial_weeks_withdrawal_disagreement",
+    "tests_land.test_settlement.Counting.test_same_key_both_sides_and_no_free_credit",
+    "tests_land.test_settlement.Counting.test_scheduled_conflict_is_preserved",
+    "tests_land.test_settlement.Coverage.test_all_instant_labels_must_agree",
+    "tests_land.test_settlement.Coverage.test_automatic_has_priority_even_without_balances",
+    "tests_land.test_settlement.Coverage.test_automatic_may_be_held_by_roster",
+    "tests_land.test_settlement.Coverage.test_census_rejects_invalid_occupancy_latch",
+    "tests_land.test_settlement.Coverage.test_forged_participants_and_crossed_certificates",
+    "tests_land.test_settlement.Coverage.test_incomplete_and_conflicting_records_are_both_reported",
+    "tests_land.test_settlement.Coverage.test_no_missing_subjects_or_extra_credit",
+    "tests_land.test_settlement.Coverage.test_partial_account_discloses_all_independent_conflicts",
+    "tests_land.test_settlement.Coverage.test_partial_and_stopped_sessions",
+    "tests_land.test_settlement.Coverage.test_simultaneous_dispute_keeps_other_trials",
+    "tests_land.test_settlement.Coverage.test_source_proof_covers_all_branches",
+    "tests_land.test_settlement.Coverage.test_sparse_production_schedule_does_not_certify_full_score",
+    "tests_land.test_settlement.Coverage.test_uncertain_locations_and_unknown_stores_are_local_to_case",
+    "tests_land.test_settlement.Coverage.test_unfinished_books_never_hide_bad_census"
+  ],
+  "files": {
+    "harness/land_local_check.py": "8f06fa33c751e4d3cf87e2c2bffb5b9d765878066a0a0f1c19704910797c82f5",
+    "harness/land_settlement.py": "14ba2260eda46b64ad7478cd6b1675b5a3281413442952693cb2dd7faa23c7b1",
+    "land/REVIEW.md": "ab41cc1384315fd9b0cecdd4bab99d6b2d403559c8b9f581d9ff4d4e4847129d",
+    "land/absence.py": "640a27978a8a9174c96cf50eb72b028948c5da3885223ee826c48d8a2534e2c9",
+    "land/end_roster.py": "d53dc6828cd697d246fc621554cfd1f34a110418f44401275a30724152c1a6a4",
+    "land/settlement.py": "b70f23c7967d0fc4103d5dcc06988a94088872af4e411d50f74996a066215a9c",
+    "tests_land/test_settlement.py": "9ece612a2117a9fe46b49c1579c0362ee8deab82193fea7d8c4f1bcb35260d99"
+  },
+  "local": {
+    "actual_campaigns": 0,
+    "anchor": "a11ffe5682c74f23f2d89e85302b678e21bcc78ee2a000dcffd94255774e631c",
+    "classes": 2,
+    "pairs": 238,
+    "partial": 7,
+    "reasons": {
+      "UNRESOLVED_DG_ARRIVAL": 32,
+      "UNRESOLVED_DG_CAPACITY": 32,
+      "UNRESOLVED_DG_SPACE": 32,
+      "UNRESOLVED_DG_TYPES": 32,
+      "UNRESOLVED_DG_USAGE": 32,
+      "UNRESOLVED_DG_WINDOW": 32,
+      "UNRESOLVED_DI_ROSTER": 14,
+      "UNRESOLVED_DI_WEEKS": 7
+    },
+    "rosters": 34,
+    "schedules": 7,
+    "status": {
+      "AUTOMATIC": 14,
+      "CONDITIONAL": 29,
+      "UNRESOLVED": 195
+    },
+    "strict_grants": 0,
+    "tallies": 512
+  },
+  "passing": 1732,
+  "previous": "9c59d297b5294d7637bbb9507183cd635cc5be1b1810b09e4cc47901e05c0e6e",
+  "refs": "§§20.6~9·64.71~76, D15~18, H02·H04, BB·BR·CK·CN·DG·DH, ADR DI-01",
+  "result": "종료 명단 10개에 양측 점유 조건 20개, 철수와 자동 승리 조건 4개를 더해 운송 원장 7개와 총 238건을 조합했다. 조건부 점수 합의 29건, 자동 승리 조건 14건, 보류 195건이다. 완결된 생산 입력에서 손실·일정·주수를 바꾼 점수 512건이 명령별 잔량 합산과 독립 분수 계산에 일치했다.",
+  "review": "독립 검토로 발견한 미완료 장부의 명단 검사 누락과 동시 자동 승리의 전체 중단을 재현하고 고쳤다. 점유 지속 표식이 부정확하면 거부하고 점유 충돌과 보급량 미확인은 해당 조합만 차단한다. 독립 합성 대조 1,277건 이후 추가로 드러난 보류 사유 누락도 재현했다. 사용 가능한 한쪽 원장과 독립적인 철수 차이를 함께 표시한다. 기존 검증기가 첫 보류 사유만 기대하던 오류를 수정하고 누락 원장 7건에서 복수 사유를 확인했다. BR·CN의 원래 기록 17개가 바이트 단위로 일치했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-DI",
+  "strict": "BLOCKED",
+  "title": "양측 생산·철수 원장의 종료 점수 인계",
+  "unresolved": "선복·인도·종류·시기·손실 해석 등의 보류 사유는 중복될 수 있다. 같은 승자로 계산된 점수도 발송·도착 기준이 다르면 보류했다. 실제 생산·수송·점유·보급을 단일 작전에서 입증하지 않았으므로 모두 개발 시험이다."
+}

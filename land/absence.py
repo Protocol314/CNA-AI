@@ -91,6 +91,22 @@ def grade(c,totals):
     return dict(basis="D17",winner=winner,level="SMASHING" if winner else "DRAW")
 
 
+def _credits(c,dates,orders):
+    earned,returns = {},0
+    price,cap,penalty = c["rules"]["half"]
+    for row in orders:
+        start,back = row["start"],row["back"]
+        left = victory._ordinal(start)
+        right = victory._ordinal(back) if back else len(dates)*3
+        weeks = [(right-left)//3,max(0,right//3-(left+2)//3)]
+        pair = earned.setdefault(row["id"],[0,0])
+        for i,w in enumerate(weeks):
+            pair[i] = min(cap,pair[i]+w*price)
+        returns += int(back is not None)
+    values = [sum(p[i] for p in earned.values())-returns*penalty for i in (0,1)]
+    return earned,returns,values
+
+
 def project(v, *, expected, policy):
     require(digest(v) == expected and type(v) is dict and set(v) == {"proof","config","calendar",
             "roster","mandatory","orders","units","production","complete"} and token(v["proof"])
@@ -108,18 +124,7 @@ def project(v, *, expected, policy):
     elapsed = victory._tally(c,v["units"],ledger)
     require({r[0] for r in v["production"].values()} == set(SIDES),"BR_MISSING_PRODUCTION")
     _join(v,orders)
-    earned,returns = {},0
-    price,cap,penalty = c["rules"]["half"]
-    for row in orders:
-        start,back = row["start"],row["back"]
-        left = victory._ordinal(start)
-        right = victory._ordinal(back) if back else len(dates)*3
-        weeks = [(right-left)//3,max(0,right//3-(left+2)//3)]
-        pair = earned.setdefault(row["id"],[0,0])
-        for i,w in enumerate(weeks):
-            pair[i] = min(cap,pair[i]+w*price)
-        returns += int(back is not None)
-    values = [sum(p[i] for p in earned.values())-returns*penalty for i in (0,1)]
+    earned,returns,values = _credits(c,dates,orders)
     require(elapsed["withdrawal_half"] == values[0],"BR_MISMATCH")
     whole = deepcopy(elapsed)
     whole["withdrawal_half"] = values[1]

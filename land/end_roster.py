@@ -67,7 +67,7 @@ def _roster(v,windows):
 def _case(v,windows,policy,roster,automatic):
     mandatory = _intervals(windows,policy,v["book"]["events"])
     data = dict(roster=roster,mandatory=mandatory,complete=True,
-                **{k:v[k] for k in ("proof","orders","calendar","config","units","production")})
+                **{k:v[k] for k in ("proof","orders","calendar","config","units")})
     try:
         absence._join(data,v["orders"])
     except ValueError as exc:
@@ -76,26 +76,44 @@ def _case(v,windows,policy,roster,automatic):
         return dict(blocked=str(exc))
     if automatic is not None:
         return dict(automatic=deepcopy(automatic))
+    if "production" not in v:
+        return dict(checked=True)
+    data["production"] = v["production"]
     result = absence.project(data,expected=digest(data),policy="COMMON")
     return {k:result[k] for k in ("elapsed","whole","common")}
 
 
-def compare(v, *, expected):
+def _prepare(v,expected,fields):
     require(digest(v) == expected,"CN_MANIFEST")
-    require(type(v) is dict and set(v) == _FIELDS and token(v["proof"])
+    require(type(v) is dict and set(v) == fields and token(v["proof"])
             and re.fullmatch("[0-9a-f]{64}",v["proof"]) and type(v["orders"]) is list,"CN_INPUT")
     dates = v["calendar"]
     victory._calendar(dates)
     require(dates and all(w<=4 for _,w in dates),"CN_CALENDAR")
     source = dict(book=v["book"],changes=v["changes"])
     windows = availability.compare(source,expected=digest(source))
-    automatic = victory.automatic(v["config"],v["units"],_END,held=v["held"],turn_end=True)
+    occupied,_ = victory._roster(v["config"],v["units"])
+    require(type(v["held"]) is bool and (not v["held"] or occupied),"CN_LATCH")
     result = _roster(v,windows)
     roster = {k:dict(first=u["first"],physical=u["faces"])
               for k,u in v["book"]["units"].items() if not u["hold"]}
     # Validate the voluntary records even when a location triggers an automatic win.
     claims = [dict(o,scheduled=False) for o in v["orders"]]
     victory._withdraw(v["config"],dict(calendar=dates,withdrawals=claims),v["units"])
+    return result,windows,roster
+
+
+def census(v, *, expected):
+    """Check terminal identities and absence intervals even without accounts."""
+    result,windows,roster = _prepare(v,expected,_FIELDS-{"production"})
+    for policy in ("SCHEDULE","NOTE"):
+        result[policy] = _case(v,windows,policy,roster,None)
+    return dict(result,common=None,approved=False,manifest=expected)
+
+
+def compare(v, *, expected):
+    result,windows,roster = _prepare(v,expected,_FIELDS)
+    automatic = victory.automatic(v["config"],v["units"],_END,held=v["held"],turn_end=True)
     for policy in ("SCHEDULE","NOTE"):
         result[policy] = _case(v,windows,policy,roster,automatic)
     a,b = result["SCHEDULE"],result["NOTE"]

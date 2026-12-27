@@ -79,6 +79,7 @@ _MODULES = (
     "modernization",
     "axis_pool",
     "cw_pool",
+    "settlement",
 )
 
 
