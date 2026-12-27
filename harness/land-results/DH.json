@@ -1,0 +1,78 @@
+{
+  "added_tests": [
+    "tests_land.test_cw_pool.Allocation.test_combined_balancing_and_destination",
+    "tests_land.test_cw_pool.Allocation.test_direct_manifest_validation_mixed_types_allowed",
+    "tests_land.test_cw_pool.Allocation.test_exact_fraction_across_all_truck_classes",
+    "tests_land.test_cw_pool.Allocation.test_extra_schedule_does_not_count_as_production",
+    "tests_land.test_cw_pool.Allocation.test_sealed_manifest_may_concentrate_types_after_production",
+    "tests_land.test_cw_pool.Allocation.test_separate_weeks_and_same_week_boundaries",
+    "tests_land.test_cw_pool.Allocation.test_unknown_allocation_holds_without_an_extra_draw",
+    "tests_land.test_cw_pool.Production.test_advance_and_arrival",
+    "tests_land.test_cw_pool.Production.test_common_needs_same_outcome_not_same_row",
+    "tests_land.test_cw_pool.Production.test_corrected_or_arrival_date_profiles",
+    "tests_land.test_cw_pool.Production.test_dash_is_not_free_extra_capacity",
+    "tests_land.test_cw_pool.Production.test_die_order_follows_sealed_sequence",
+    "tests_land.test_cw_pool.Production.test_exhausted_campaign_total",
+    "tests_land.test_cw_pool.Production.test_first_and_last_planning_weeks",
+    "tests_land.test_cw_pool.Production.test_months_use_real_week_labels",
+    "tests_land.test_cw_pool.Production.test_none_is_an_observed_result",
+    "tests_land.test_cw_pool.Production.test_three_independent_rolls_before_infantry",
+    "tests_land.test_cw_pool.Production.test_uncovered_arrival_at_end_is_not_zero",
+    "tests_land.test_cw_pool.Security.test_equal_results_never_authenticate_a_roll",
+    "tests_land.test_cw_pool.Security.test_forecast_hidden_until_roll_and_private_after",
+    "tests_land.test_cw_pool.Security.test_invalid_manifest",
+    "tests_land.test_cw_pool.Security.test_noncontiguous_and_malformed_bands",
+    "tests_land.test_cw_pool.Security.test_seed_and_record_tampering"
+  ],
+  "files": {
+    "harness/land_cw_pool.py": "257b7b39ae54c2adef797bd2e80e832523bec0f7b6e8e6c130703414b74e2349",
+    "harness/land_local_check.py": "8d95af923442363e9928e144a09235b5a9fda5cf0ea2421d1dafa63861e1d9de",
+    "land/REVIEW.md": "d7cebc20a31ea5e6765e543215c2060b36205ebada90d5a3436b1d1c0162229a",
+    "land/cw_pool.py": "d5b99cb425cece0cb5d39ddb25e7be6c896342a205cdba6a80612b4eb9f100e0",
+    "land/engine.py": "57778839db940440272d13b12b934f57d81e37cd3c34d976e4c7bdbcdad7bad9",
+    "tests_land/test_cw_pool.py": "44f03d8a18a2ce10f8c7e87678c84941159efa0e89bc3b45e473b59a457e592e"
+  },
+  "local": {
+    "accepted": 531,
+    "actual_campaigns": 0,
+    "additional": 1,
+    "anchor": "b9e7da9b94bbee577e5cc459c1176b9537a084f5dffdab69736474a44847e686",
+    "cells": 80,
+    "commands": 321,
+    "dates": {
+      "UNRESOLVED_DH_DATE": 93312,
+      "UNRESOLVED_DH_DRAW": 2,
+      "UNRESOLVED_DH_TABLE": 4
+    },
+    "denied_ports": 316,
+    "destinations": 948,
+    "edits": 1,
+    "end": 111,
+    "items": 24,
+    "limits": {
+      "ALLOW": 1920,
+      "DENY": 2568,
+      "UNRESOLVED_DH_RATE": 18
+    },
+    "orders": 107,
+    "outcomes": 31320,
+    "periods": {
+      "ALLOW": 601,
+      "DENY": 452
+    },
+    "rejected": 17,
+    "stages": 321,
+    "strict_grants": 0,
+    "turns": 18
+  },
+  "passing": 1710,
+  "previous": "267fece5b99e117cdb8b76d48f329028559fec68d2c66557f3e851b7192a12f0",
+  "refs": "§§20.14·20.21~24·20.71~78·64.74, 영연방표 pp3·30, SEP-044-1, BQ·BB, ADR DH-01",
+  "result": "고정 24품목과 무작위 80칸을 재검토했다. 한도 4,506건에서 허용 1,920건, 거부 2,568건, 보류 18건을 확인했다. 기간 이월 1,053건과 표 구간별 31,320개 굴림 조합이 독립 계산과 일치했다. 차종별 수량 316조합에 도착지 배분안 948건을 대조해 한도 초과 316건을 거부했다. GT111까지 107회 생산과 321개 OS 분량, 추가 선단 1건을 검산했다. 명령 321건에 채택된 주사위 531개와 기각된 난수 17개가 재현됐다.",
+  "review": "첫 판독의 월별 각주 누락 1건을 확대 판독과 독립 대조로 바로잡았다. 모듈 누락 및 직접 분배안의 거부를 재현한 뒤 자동·직접 분배를 같은 조건으로 검사했다. 검증기의 집계 객체와 최종 상태 해시 참조 오류를 고쳤다. 같은 생산량을 내는 주사위 조작도 외부 증거에 묶인 체크포인트 재생에서 거부했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-DH",
+  "strict": "BLOCKED",
+  "title": "영연방 생산 주사위와 단계별 분배·별도 선단 대조",
+  "unresolved": "계획일과 도착일이 다른 표 구간에 걸친 18주 중 12주는 93,312개 굴림 조합이 모두 달랐다. 두 주는 보병 굴림 여부, 네 주는 표 범위가 달라 공통안을 중단했다. 계획일 기준과 주별 주문·굴림 순서는 개발 가정이다. 실제 배치·배속·보급과 합동 작전, 정식 승인은 미검증이다."
+}

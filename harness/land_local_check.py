@@ -78,6 +78,7 @@ _MODULES = (
     "detachments",
     "modernization",
     "axis_pool",
+    "cw_pool",
 )
 
 
