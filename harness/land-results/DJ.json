@@ -1,0 +1,80 @@
+{
+  "added_tests": [
+    "tests_land.test_rail_service.Commissioning.test_completed_construction_and_handback",
+    "tests_land.test_rail_service.Commissioning.test_invalid_source",
+    "tests_land.test_rail_service.Commissioning.test_new_origin_differs_from_repair",
+    "tests_land.test_rail_service.Commissioning.test_opened_track_list_cannot_be_rewritten",
+    "tests_land.test_rail_service.Commissioning.test_other_passengers_cannot_remain_at_enemy_station",
+    "tests_land.test_rail_service.Commissioning.test_repair_snapshot_cannot_hide_part_of_the_corridor",
+    "tests_land.test_rail_service.Commissioning.test_replayed_evidence_and_stale_submissions",
+    "tests_land.test_rail_service.Commissioning.test_shared_worker_must_survive_and_match_the_linked_window",
+    "tests_land.test_rail_service.Commissioning.test_shifted_clock_line_and_track_are_not_host_overrides",
+    "tests_land.test_rail_service.Commissioning.test_static_mobility_is_not_implied_by_a_free_ticket",
+    "tests_land.test_rail_service.Conduct.test_later_spending_must_be_checked_and_stays_secret",
+    "tests_land.test_rail_service.Conduct.test_nonrider_not_recovered_or_billed",
+    "tests_land.test_rail_service.Conduct.test_origin_cp_eligibility_and_parent_tasks",
+    "tests_land.test_rail_service.Conduct.test_pass_does_not_make_an_unresolved_trip",
+    "tests_land.test_rail_service.Conduct.test_reorganization_depends_on_actual_result",
+    "tests_land.test_rail_service.DirectionTests.test_aggregate_capacity_dispute_blocks_before_transport",
+    "tests_land.test_rail_service.DirectionTests.test_cut_excludes_the_west_even_without_crossing",
+    "tests_land.test_rail_service.DirectionTests.test_directional_capacity_is_not_shared",
+    "tests_land.test_rail_service.DirectionTests.test_gaps_damage_hostile_zoc_and_historical_route",
+    "tests_land.test_rail_service.DirectionTests.test_loss_of_one_os_per_calendar_month",
+    "tests_land.test_rail_service.DirectionTests.test_one_through_train_cannot_skip_an_empty_broken_leg",
+    "tests_land.test_rail_service.DirectionTests.test_terminal_swap_uses_final_station_occupancy",
+    "tests_land.test_rail_service.DirectionTests.test_two_directions_and_midway_relay"
+  ],
+  "files": {
+    "harness/land_local_check.py": "baf4a3b0361883f5592855f95e2a569940b5525b5d8a13f4f1815cd69997d3b6",
+    "harness/land_rail_service.py": "96393ab68e71c9515c22a1731309c9939846ecfa5227a2b0b61bd38b3e25db51",
+    "land/REVIEW.md": "6ee178d4aebfb07487a9d2b6941fde78fe46c3b305e5a7b8e9bb4a530057de85",
+    "land/engine.py": "3108dbb548c2f6e0dcdfdf185b7ae1c0225deb014d0e31726707d993f2770a49",
+    "land/rail_service.py": "136906c526a94b8c5968d96d1fe378db2d6c50b36723a1d0b1747ccb3acfe1f7",
+    "tests_land/test_rail_service.py": "5edf7db3a0dd0fef85b3f2c2087bf9edc147980325246cbc52b4ed93b933f56f"
+  },
+  "local": {
+    "anchor": "98b37474398ceede5f41e0e032feea05a3793b53f9c0b3ec192327d59b62d500",
+    "bad_worker": 78,
+    "commands": 816,
+    "months": {
+      "ALLOW": 3600,
+      "DENY": 333,
+      "DIFFERENT_MONTH": 4878
+    },
+    "prior": 90,
+    "real_trips": 0,
+    "recovery": {
+      "RELEASED": 83,
+      "UNRESOLVED_DJ_LATER": 216,
+      "UNRESOLVED_DJ_RECOVERY": 25
+    },
+    "runs": 432,
+    "sections": {
+      "ALLOW": 1548,
+      "DENY": 153972
+    },
+    "strict_grants": 0,
+    "traffic": {
+      "ALLOW": 3180,
+      "DENY": 7440,
+      "UNRESOLVED_DJ_THROUGH": 180
+    },
+    "works": {
+      "CUT": 18,
+      "NEW_END": 30,
+      "NEW_START": 30,
+      "NOT_OPENED": 12,
+      "REPAIRED": 30
+    }
+  },
+  "passing": 1755,
+  "previous": "eaf58723376d1d893c981a039bc2dcb7dc110de4bff03c2a6e9825dc48d4334b",
+  "refs": "§§5.2·6.24·8.71~78·9.14·9.31~32·24.61~67·48·54.31~35, SEP-016-1·SEP-017-1, AG·AJ·BQ·CO, ADR DJ-01",
+  "result": "선로 차단 155,520건, 양방향 적재 10,800건 및 월별 사용 중단 8,811건을 대조했다. CO 공사 90건 중 미개통 12건을 제외한 78건에서 신설 구간 도착 30건과 복구 구간 이동 30건을 확인했다. 미복구 18건은 운행하지 않았다. 명령 816건의 기록 432개를 재생했다.",
+  "review": "검증 입력의 튜플 직렬화 오류를 고쳤다. 신설 구간 변조·복구 구간 생략과 서로 다른 역에서 공사자가 재등장하는 문제를 차단했다. 독립 합성 검토 193,782건과 수정 후 37건을 대조하고 소멸·이탈 부대 재활용과 동일 창의 모순 6건을 재검사했다. 원장과 다른 작업자 위치 78건을 거부했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-DJ",
+  "strict": "BLOCKED",
+  "title": "공사 완료와 영연방 철도 운행·회복 판단",
+  "unresolved": "신설 시점 30건, 적재 해석 180건, 무지출 회복 25건, 후속 지출·근거 누락 216건이 보류됐다. 기본 이동력 0, 실제 노선과 점유·후속 행동 및 정오표의 정식 적용은 미확정이다."
+}

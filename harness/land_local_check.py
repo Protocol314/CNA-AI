@@ -80,6 +80,7 @@ _MODULES = (
     "axis_pool",
     "cw_pool",
     "settlement",
+    "rail_service",
 )
 
 
