@@ -18,12 +18,17 @@ _PINS={
 }
 
 
-def chart():
+def readings():
     data={"readers":list(_PINS.values())}
     for name,pin in _PINS.items():
         raw=_read("p2-do/"+name,pin)
         require(raw["reader"]==name,"DO_READER")
         data[name]=raw["values"]
+    return data
+
+
+def chart():
+    data=readings()
     t=m.catalog(data,expected=digest(data))
     require({k:len(r) for k,r in t["index"].items()}=={"CW":32,"IT":21,"DE":28},"DO_ALL")
     return t

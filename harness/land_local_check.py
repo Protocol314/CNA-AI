@@ -86,6 +86,7 @@ _MODULES = (
     "arrival_strength",
     "characteristics",
     "weapon_profiles",
+    "loadout",
 )
 
 

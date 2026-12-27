@@ -23,7 +23,7 @@ _PINS = {
 }
 
 
-def chart():
+def readings():
     values = {}
     for name,pin in _PINS.items():
         value = _read("p2-dn/"+name,pin)
@@ -43,6 +43,11 @@ def chart():
         a[k][i],b[k][i] = row.copy(),row.copy()
     readers = [digest([_PINS[k],_PINS["confirm"]]) for k in ("first","second")]
     v = dict(readers=readers,first=a,second=b)
+    return v,x,corrections
+
+
+def chart():
+    v,x,corrections = readings()
     table = m.catalog(v,expected=digest(v))
     require({n:len(rows) for n,rows in table["index"].items()}=={"CW":43,"IT":50,"DE":31},
             "DN_COUNT")
