@@ -73,6 +73,7 @@ _MODULES = (
     "landing",
     "offmap",
     "decoys",
+    "leadership",
 )
 
 
