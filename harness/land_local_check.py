@@ -67,6 +67,7 @@ _MODULES = (
     "interception",
     "fire_lanes",
     "armor_loss",
+    "wreckage",
 )
 
 
