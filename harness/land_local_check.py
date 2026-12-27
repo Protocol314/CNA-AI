@@ -76,6 +76,7 @@ _MODULES = (
     "leadership",
     "academy",
     "detachments",
+    "modernization",
 )
 
 

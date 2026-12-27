@@ -1,0 +1,84 @@
+{
+  "added_tests": [
+    "tests_land.test_modernization.ArmoredEquipment.test_branch_conflict_not_permission_for_engineers",
+    "tests_land.test_modernization.ArmoredEquipment.test_charge_immediate_attachment_only",
+    "tests_land.test_modernization.ArmoredEquipment.test_date_inclusive_and_arrival",
+    "tests_land.test_modernization.ArmoredEquipment.test_fractional_penalty_holds_the_whole_batch",
+    "tests_land.test_modernization.ArmoredEquipment.test_infantry_division_or_special_brigade",
+    "tests_land.test_modernization.ArmoredEquipment.test_national_models_and_local_stock",
+    "tests_land.test_modernization.ArmoredEquipment.test_one_step_missing_or_already_full",
+    "tests_land.test_modernization.ArmoredEquipment.test_original_zero_and_no_second_upgrade",
+    "tests_land.test_modernization.ArmoredEquipment.test_parent_chain_and_unknown",
+    "tests_land.test_modernization.ArmoredEquipment.test_recon_point_conversion_per_subtype",
+    "tests_land.test_modernization.ArmoredEquipment.test_rounding_must_be_explicit",
+    "tests_land.test_modernization.ArmoredEquipment.test_unlisted_offensive_value",
+    "tests_land.test_modernization.ConsecutiveWindows.test_consumed_lot_cannot_be_reintroduced",
+    "tests_land.test_modernization.ConsecutiveWindows.test_followup_seals_new_points_against_the_right_receipt",
+    "tests_land.test_modernization.ConsecutiveWindows.test_quiet_transfer_does_not_revive_an_exhausted_lot",
+    "tests_land.test_modernization.ConsecutiveWindows.test_refuse_substitution_skips_and_end_of_campaign",
+    "tests_land.test_modernization.ConsecutiveWindows.test_retirement_persists_across_gt_rollover",
+    "tests_land.test_modernization.FootEquipment.test_followup_requires_trained_general_points_and_room",
+    "tests_land.test_modernization.FootEquipment.test_no_mixing_of_beneficiaries",
+    "tests_land.test_modernization.FootEquipment.test_nonunit_conversion_cost",
+    "tests_land.test_modernization.FootEquipment.test_ordinary_delivery_after_upgrade",
+    "tests_land.test_modernization.FootEquipment.test_simultaneous_all_current_strength_and_no_gain",
+    "tests_land.test_modernization.FootEquipment.test_split_delivery_spends_both_or_neither",
+    "tests_land.test_modernization.FootEquipment.test_upgrade_earliest_and_codes",
+    "tests_land.test_modernization.Protocol.test_bad_input",
+    "tests_land.test_modernization.Protocol.test_checkpoint_and_mutation",
+    "tests_land.test_modernization.Protocol.test_illegal_requests_are_atomic",
+    "tests_land.test_modernization.Protocol.test_misspelt_conversion_code_cannot_lower_cost",
+    "tests_land.test_modernization.Protocol.test_no_mutation_on_unresolved"
+  ],
+  "files": {
+    "harness/land_local_check.py": "f103dd13691aaada816d3e57c3b556caa42f7ae094ca31dc0b43d09ae78ad01c",
+    "harness/land_modernization.py": "5ca1112234566ae22b60b582e19e502b3aa5dc96dac5fc15bd1a0ea0f1fd6aec",
+    "land/REVIEW.md": "c1ef6313bab81173b9b440ad2fe91b4d952501f02c061f6c9873a9364644c114",
+    "land/engine.py": "edfbb727d5b94167e3b63f0f87c1065c6a610a8939f8657170072bc47844625f",
+    "land/modernization.py": "89cec99dc1bcb3279c3066984c6dd0a92f0c22aed045b57d3ae129d6eb86ba2f",
+    "tests_land/test_modernization.py": "14b500bb4363e807a7de18d61846a0b22d4c477c75cc20851012e0fdcaa3c754"
+  },
+  "local": {
+    "anchor": "983532068c0ca724093145056bad7b3ca2099de41bba1a26ad7b1b466e4e1feb",
+    "commands": 173,
+    "dates": {
+      "ALLOW": 684,
+      "DENY": 1834,
+      "UNRESOLVED_DF_ATTACK": 73,
+      "UNRESOLVED_DF_CODE": 73
+    },
+    "disputed": 1,
+    "equipment": {
+      "ALLOW": 194,
+      "DENY": 267,
+      "UNRESOLVED_DF_ATTACK": 4
+    },
+    "infantry": {
+      "ALLOW": 22,
+      "DENY": 122
+    },
+    "linked": 7,
+    "next_total": 44,
+    "profiles": 15,
+    "restored": 18,
+    "roster": {
+      "ALLOW": 10,
+      "DENY": 14,
+      "UNRESOLVED_DF_CODE": 1,
+      "UNRESOLVED_DF_IDENTITY": 8
+    },
+    "runs": 114,
+    "strict_grants": 0,
+    "subjects": 11
+  },
+  "passing": 1661,
+  "previous": "bb703766de71f473176d0b0de676498283a20003e677f471e4e8bc1c4504ccc0",
+  "refs": "§§4.44·4.46·20.3·20.41~49·20.51~55·20.77, 양측 편제·특성표, BK·BQ·DE, ADR DF-01",
+  "result": "정찰 특성 15행과 편제 사례 11건을 이중 대조했다. 초기·도착 사건 7건 중 3건이 두 배치안과 연결됐다. 111턴의 날짜·특성 2,664건에서 허용 684건, 거부 1,834건, 코드와 공격값 보류가 각 73건이다. 장비 465건과 보병 144건을 대조했다. 개량 후 인계 44건 중 18건을 충원했다. 명령 173건을 114회 재생했다.",
+  "review": "분수 비용이 행동점 한도를 넘는 시험에서 기존 보류를 확인하고 입력 비용과 초과 손실을 구별했다. 독립 검토의 장갑차 기종 코드 오기로 인한 비용 축소와 추가 시험의 한도 초과 보충점 복원을 차단했다. 별도 비용 264건은 처리 208건, 반올림 보류 36건, 분수 응집도 보류 20건과 일치했다. 독립 재검토 3,047건에서 기종 오기 14건, 61개 상태의 제출 671건과 연속 인계 96건을 확인했다. 소진 ID 재사용 112건을 거부하고 한도 초과 14건에서 인계를 보류했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-DF",
+  "strict": "BLOCKED",
+  "title": "정찰대·장갑차와 영연방 보병 개량, 다음 편성 창의 보충",
+  "unresolved": "독일 정찰 코드와 영연방의 낮은 공격값, 약칭 불일치 1건을 포함한 편제표 단독 4건의 실제 적용은 보류했다. 전장 생존·현 전력·수송·재고·전투 효과는 별도 검증 대상이다."
+}

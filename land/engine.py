@@ -36,6 +36,7 @@ from . import decoys
 from . import leadership
 from . import academy
 from . import detachments
+from . import modernization
 from .kernel import Session, canonical, digest, replay, require, token
 
 _COMPONENTS = (calendar, column, convoys, custody, deployment, encounter, fleet, initial,
@@ -46,6 +47,7 @@ _LINKED = (operations, recommission, campaign, short_game)
 _REGISTRY = MappingProxyType({x.name:x for x in _COMPONENTS+_LINKED})
 require(len(_REGISTRY) == len(_COMPONENTS)+len(_LINKED), "DUPLICATE_COMPONENT")
 _REVIEW_GROUP = (
+    modernization,
     detachments,
     academy,
     leadership,
@@ -166,6 +168,8 @@ class Engine:
             return Disposition("TRAINING_REVIEW",self.state["phase"])
         if self._domain is detachments:
             return Disposition("BATTLEGROUP_REVIEW",self.state["phase"])
+        if self._domain is modernization:
+            return Disposition("MODERNIZATION_REVIEW",self.state["phase"])
         return assess(self._domain.name,self.state)
 
     def observe(self, actor):
