@@ -1,0 +1,60 @@
+{
+  "added_tests": [
+    "tests_land.test_fire_lanes.FireLanes.test_all_origins_slope_one_charge",
+    "tests_land.test_fire_lanes.FireLanes.test_bad_roll_data",
+    "tests_land.test_fire_lanes.FireLanes.test_blocked_origins_do_not_contribute_terrain_or_mines",
+    "tests_land.test_fire_lanes.FireLanes.test_blocked_points_may_not_fire_or_be_hit",
+    "tests_land.test_fire_lanes.FireLanes.test_duplicate_and_unknown_origins",
+    "tests_land.test_fire_lanes.FireLanes.test_firing_at_distinct_shift_candidates",
+    "tests_land.test_fire_lanes.FireLanes.test_immunity_rejects_unearned_draws",
+    "tests_land.test_fire_lanes.FireLanes.test_level_terrain_and_best_inside",
+    "tests_land.test_fire_lanes.FireLanes.test_malformed_tables",
+    "tests_land.test_fire_lanes.FireLanes.test_mixed_clear_and_ridge",
+    "tests_land.test_fire_lanes.FireLanes.test_mixed_down_cliff_has_no_invented_rule",
+    "tests_land.test_fire_lanes.FireLanes.test_no_active_battery_does_not_erase_return",
+    "tests_land.test_fire_lanes.FireLanes.test_one_volley_per_target_and_direction",
+    "tests_land.test_fire_lanes.FireLanes.test_phasing_row_not_dice_arithmetic",
+    "tests_land.test_fire_lanes.FireLanes.test_raw_low_still_uses_starred_column",
+    "tests_land.test_fire_lanes.FireLanes.test_reject_unrecognized_terrain_and_table_policy",
+    "tests_land.test_fire_lanes.FireLanes.test_return_immunity_on_track",
+    "tests_land.test_fire_lanes.FireLanes.test_same_inputs_no_mutation",
+    "tests_land.test_fire_lanes.FireLanes.test_scale_half_context",
+    "tests_land.test_fire_lanes.FireLanes.test_terrain_low_comparison",
+    "tests_land.test_fire_lanes.FireLanes.test_two_ridges_plus_fort",
+    "tests_land.test_fire_lanes.FireLanes.test_unknown_mine",
+    "tests_land.test_fire_lanes.FireLanes.test_upper_bound_timing"
+  ],
+  "files": {
+    "harness/land_fire_lanes.py": "f11b0bc85ecf8ae8670a545f9f8eee44fa6cd393a424676f7a59925580030bac",
+    "harness/land_local_check.py": "720908ce755e96d241b6c9192b6560c700fa3d9946bc023946ae16791b84086c",
+    "land/REVIEW.md": "e3fe55098be06dd3d9c6676eca328b6d48e14aff61e0fcea9b60ceaf268fbb06",
+    "land/fire_lanes.py": "166d8745f85b5e81a4de97f800a5f8bd57d337af61fc6fa2097a1dc725d86dda",
+    "tests_land/test_fire_lanes.py": "152df85f4d68cad8aad2cbe8ab4329a52678495c7ede7f96426ab8837d4f5b2c"
+  },
+  "local": {
+    "anchor": "1826c1da15dceef436637dd3ebe2d8510ff5a5aa5859e8d192c20f937f366dce",
+    "comparison": {
+      "held": 1524,
+      "verified": 8556
+    },
+    "disputed": 50,
+    "floor": 180,
+    "geometry": {
+      "different": 7,
+      "mixed": 16,
+      "same": 27
+    },
+    "rechecked": 2448,
+    "strict_grants": 0
+  },
+  "passing": 1359,
+  "previous": "59d6b6f581410448ecdb06f2632a34d36cfd61a2bf1a786fc132dc6f3ad6ba55",
+  "refs": "§§8.37·14.0·14.11~35·14.6, CC·CQ, ADR CU-01",
+  "result": "CQ의 run-8f8ca2b5e4168200 중 대장갑 2,448건을 재검산했다. 지형 보정으로 0열이 된 180건 중 130건은 피해가 같고 50건은 해석별 피해가 달라 확정을 보류한다. 양쪽 표 경계·주사위·방향 10,080건에서 8,556건은 같은 결과, 1,524건은 보류다. 복수 출발지 50건은 27건 일치·7건 전원 범위 차이·혼합 단애 16건이다.",
+  "review": "독립 대조에서 금지된 출발지의 지뢰·경계 효과가 남은 396건과 허용하지 않은 표 필드·경계 수치를 확인했다. 해당 출발지의 지원·지뢰를 함께 제외하고 허용 자료를 제한한 뒤 독립 합성 대조 11,829건이 일치했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-CU",
+  "strict": "BLOCKED",
+  "title": "다방향 대장갑전의 사격·피격 경계와 0열 재검산",
+  "unresolved": "기존 CQ는 0열 선택안으로 보존한다. 반격 보정·전원 범위·혼합 단애·지뢰와 표 양 끝의 적용 순서를 확정하지 않는다. 두 방향의 열·피해 검산이며 실제 탄약·배정이나 장갑 손실과의 연결은 다음 과제다."
+}
