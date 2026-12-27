@@ -75,26 +75,46 @@ def anti(table, raw, dice, phasing, *, shift=0):
     return loss
 
 
-def allocate(points, targets):
+def allocate(points, targets, *, limited=frozenset(), cap=0):
     """All irredundant loss vectors, keyed by exposed ID. Never truncate ties.
 
     A vector may exceed the requirement only when removing any single loss
-    would leave too few absorbed points. Saturate at the total exposed value.
+    would leave too few absorbed points. Saturate at the attainable value.
+    All slots in limited draw on one shared loss budget.
     """
     require(integer(points) and type(targets) is dict and all(
         token(k) and type(v) is list and len(v) == 2 and integer(v[0]) and integer(v[1], 1)
         for k, v in targets.items()), "AK_EXPOSURE")
     require(len(targets) <= 128, "UNRESOLVED_ANTI_SIZE")
+    require(type(limited) in (set,frozenset) and limited<=targets.keys() and integer(cap),
+            "AK_SHARED")
     keys = sorted(targets)
     suffix = [0] * (len(keys)+1)
+    ranked = [()] * (len(keys)+1)
     for i in reversed(range(len(keys))):
         n, rate = targets[keys[i]]
-        suffix[i] = suffix[i+1] + n*rate
-    required = min(points, suffix[0])
+        suffix[i],ranked[i] = suffix[i+1],ranked[i+1]
+        if keys[i] in limited:
+            ranked[i] = tuple(sorted((*ranked[i],(rate,n)),reverse=True))
+        else:
+            suffix[i] += n*rate
+
+    def capacity(i,left):
+        # Spend the remaining quota on the greatest protection values first.
+        total = suffix[i]
+        for rate,n in ranked[i]:
+            if not left:
+                break
+            used = min(n,left)
+            total += used*rate
+            left -= used
+        return total
+
+    required = min(points, capacity(0,cap))
     taken, choices = dict.fromkeys(keys, 0), []
     visits = 0
 
-    def search(index, absorbed, smallest):
+    def search(index, absorbed, smallest, left):
         nonlocal visits
         visits += 1
         require(visits <= 50000 and len(choices)*max(len(keys), 1) <= 131072,
@@ -103,17 +123,22 @@ def allocate(points, targets):
             if smallest is None or absorbed - smallest < required:
                 choices.append(taken.copy())
             return
+        if absorbed+capacity(index,left)<required:
+            return
         key = keys[index]
         available, rate = targets[key]
+        shared = key in limited
+        if shared:
+            available = min(available,left)
         gap = required - absorbed
         # Skip branches that cannot absorb enough even with the entire suffix.
-        minimum = max(0, (gap - suffix[index+1] + rate-1)//rate)
+        minimum = max(0, (gap - capacity(index+1,left) + rate-1)//rate)
         maximum = min(available, (gap + rate-1)//rate)
         for amount in range(minimum, maximum+1):
             taken[key] = amount
             least = rate if amount and (smallest is None or rate < smallest) else smallest
-            search(index+1, absorbed + amount*rate, least)
+            search(index+1, absorbed + amount*rate, least,left-amount if shared else left)
         taken[key] = 0
 
-    search(0, 0, None)
+    search(0, 0, None,cap)
     return choices

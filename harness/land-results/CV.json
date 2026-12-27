@@ -1,0 +1,60 @@
+{
+  "added_tests": [
+    "tests_land.test_armor_loss.ArmorLoss.test_active_and_passive_original_locations",
+    "tests_land.test_armor_loss.ArmorLoss.test_arrival_only_exposure_and_no_return",
+    "tests_land.test_armor_loss.ArmorLoss.test_blocked_origin_excluded_and_fire_combined",
+    "tests_land.test_armor_loss.ArmorLoss.test_capped_pool_against_brute_force",
+    "tests_land.test_armor_loss.ArmorLoss.test_halftrack_only_infantry_and_transport",
+    "tests_land.test_armor_loss.ArmorLoss.test_halftracks_mixed_with_tanks",
+    "tests_land.test_armor_loss.ArmorLoss.test_hidden_opposing_plans_and_claims",
+    "tests_land.test_armor_loss.ArmorLoss.test_homogeneous_concentrated_fire",
+    "tests_land.test_armor_loss.ArmorLoss.test_illegal_loss_does_not_rewind_rng",
+    "tests_land.test_armor_loss.ArmorLoss.test_interpretation_hold_before_or_after_dice",
+    "tests_land.test_armor_loss.ArmorLoss.test_invalid_inputs_and_unused_order",
+    "tests_land.test_armor_loss.ArmorLoss.test_no_exposure_is_not_absence",
+    "tests_land.test_armor_loss.ArmorLoss.test_nonfiring_gun_uses_printed_vulnerability",
+    "tests_land.test_armor_loss.ArmorLoss.test_owner_can_inspect_own_allocations_before_choice",
+    "tests_land.test_armor_loss.ArmorLoss.test_prior_cap_is_shared_across_slots",
+    "tests_land.test_armor_loss.ArmorLoss.test_rear_gun_not_a_loss_sink",
+    "tests_land.test_armor_loss.ArmorLoss.test_replay_is_required_for_pending_claims",
+    "tests_land.test_armor_loss.ArmorLoss.test_same_draw_order_when_seals_reversed",
+    "tests_land.test_armor_loss.ArmorLoss.test_self_propelled_proposal_not_silently_applied",
+    "tests_land.test_armor_loss.ArmorLoss.test_shared_limit_prunes_before_search_cap"
+  ],
+  "files": {
+    "harness/land_armor_loss.py": "b8fd2e235f9dd2f4a5dd5227024f8c8eaec3ad0b85fb60986e28449e50cb3ec5",
+    "harness/land_local_check.py": "625eb36cc6e354a2f20fe1f41977053e3af7e2c1eee298b97adee4c47f70407f",
+    "land/REVIEW.md": "bf555aefb87ef92f30ff1db7f695bd0d6030d5878bd961dd83b60974d7cc1574",
+    "land/armor_loss.py": "83487f6d418e8ebbeea54bcba0e12cec4e1c2df89c704505b4504a6d6af410a2",
+    "land/engine.py": "4ece491ade98b594266f962bc2a64e61c05368ec337aa98ed3dd3d0ca4b51af6",
+    "land/gunnery.py": "bf18aaeee26f3b11bff8118f61b5e67b15d63f46286acb92c1e7edcf5182bec4",
+    "tests_land/test_armor_loss.py": "8061620bd197d345f67f03e9eaf7317ad417251ed39dcbfdd92890a41da34fae"
+  },
+  "local": {
+    "anchor": "b62f001f39282158addfd48dd09053ae1fbf7d362e0bab2647ea5df07cb4d752",
+    "commands": 984,
+    "disputes": {
+      "halftrack": 15,
+      "mixed": 18,
+      "sp": 15
+    },
+    "draws": 987,
+    "held": 48,
+    "pools": 2052,
+    "sessions": 270,
+    "strict_grants": 0,
+    "trucks": 164,
+    "vectors": 3876,
+    "wrecks": 787
+  },
+  "passing": 1379,
+  "previous": "b43d6bca3954731a644327cfc49bd54ad87688b2295192767bff0cfad0acd9ed",
+  "refs": "§§3.62·13.28·14.0~48·14.51, SEP-025-1·026-1, AK·CU, ADR CV-01",
+  "result": "공유 상한을 둔 2,052개 피해 조합에서 3,876개 선택지를 전수 열거와 비교했다. 합성 교전 90개의 세 판본을 실행한 270건에서 명령 984개와 난수 987개를 재생했다. 공통 판정 48건은 자주포 15·반궤도 15·혼재 18건의 배분 차이로 보류했다.",
+  "review": "독립 합성 대조 5,040건과 교전 336건, 양측 선택 868쌍이 일치했다. 늦은 상한 필터 때문에 작은 결과도 탐색 한도에 걸리던 문제를 재현했다. 남은 한도 안에서 가능한 최대 흡수량을 계산하도록 바꾼 뒤 36·55·78개 선택지를 빠짐없이 반환했다. 소유자에게 자신의 배정안만 보이도록 보강했다. 추가 혼재 288건과 중단 사유 5종을 확인했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-CV",
+  "strict": "BLOCKED",
+  "title": "대장갑 사격 배정과 자주포·반궤도·전차 잔해 동시 정산",
+  "unresolved": "자주포와 반궤도 정오표는 P1 원장의 미승인 상태를 유지한다. 괄호 사격의 존재 범위, 상한의 다른 교전 인계, 손실 선택 기준은 개발 가정이다. 전력·탄약·위치는 합성이며 잔해 회수와 근접전은 별도다."
+}
