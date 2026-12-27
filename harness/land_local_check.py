@@ -71,6 +71,7 @@ _MODULES = (
     "sealift",
     "naval",
     "landing",
+    "offmap",
 )
 
 
