@@ -1,0 +1,57 @@
+{
+  "added_tests": [
+    "tests_land.test_opening_contacts.Front.test_authenticated_placement",
+    "tests_land.test_opening_contacts.Front.test_coincident_alias",
+    "tests_land.test_opening_contacts.Front.test_column_replay",
+    "tests_land.test_opening_contacts.Front.test_combine_only_same_hex",
+    "tests_land.test_opening_contacts.Front.test_illegal_ownership",
+    "tests_land.test_opening_contacts.Front.test_lattice",
+    "tests_land.test_opening_contacts.Front.test_nested_box",
+    "tests_land.test_opening_contacts.Front.test_no_crossing_from_box",
+    "tests_land.test_opening_contacts.Front.test_no_discount_or_double_owner",
+    "tests_land.test_opening_contacts.Front.test_no_implicit_limit",
+    "tests_land.test_opening_contacts.Front.test_occupied",
+    "tests_land.test_opening_contacts.Front.test_one_direction",
+    "tests_land.test_opening_contacts.Front.test_opening_held",
+    "tests_land.test_opening_contacts.Front.test_opening_strength_is_distinct_from_size",
+    "tests_land.test_opening_contacts.Front.test_order_forged",
+    "tests_land.test_opening_contacts.Front.test_report_is_not_a_date_handle",
+    "tests_land.test_opening_contacts.Front.test_static_stop_and_screen",
+    "tests_land.test_opening_contacts.Front.test_two_edges_one_unit"
+  ],
+  "files": {
+    "harness/land_local_check.py": "b57846ba5cf0f1975c35600621e2ab3d749cc961af001f562594c0e623d60e07",
+    "harness/land_opening_contacts.py": "0d59b66bcd725627fe4776259ae78129c9ac7a88bc0f5c8690f29553507c4168",
+    "land/REVIEW.md": "cfbbf20ca555dc37c61f3e484f833c2e3a3dc326d3b00fdf8b1415f80025b0fa",
+    "land/opening_contacts.py": "2dafbf0696653e55ac264a98fb15dc18fb8ebefb65e5cb8286ad35bfad878126",
+    "tests_land/test_opening_contacts.py": "333db1a23c02a5de635590df8b9e0939c7c5899ccaa1c256b0bb3f5c2dc581c7"
+  },
+  "local": {
+    "activated": 0,
+    "anchor": "5ae38a5e3684ccbf8516b4337d971c5aaaa2fd2f430bc9515b45d6b0e8691336",
+    "changed": 0,
+    "observed": {
+      "ARRIVE": 48,
+      "CLOSE": 144,
+      "START": 8,
+      "STEP": 468
+    },
+    "openings": 8,
+    "oriented": 6,
+    "pairs": 3,
+    "positions": 668,
+    "projected": 0,
+    "strict_grants": 0,
+    "trials": 8
+  },
+  "passing": 2669,
+  "previous": "edf06c7c4eff98ea53751216c3db0082a7777ae87e93d910d1637b965c7e0da0",
+  "refs": "§§8.51~56·9.2·10.11~16·10.21~29·10.31~36·11, EL·EP·EQ·ET·EW, ADR EZ-01",
+  "result": "개전 배치 8개와 단기 경로 8개의 시작 8회·증원 직후 48회·개별 이동 뒤 468회·작전 마감 144회를 대조했다. 총 668개 시점에서 양측이 맞닿은 세 쌍이 동일했다. 여섯 방향 모두 적재점 상한이 통제구역의 최소 규모에 못 미쳤다.",
+  "review": "신규 모듈 부재, 일부 정적 배치를 도보 이동으로 잘못 검사한 ET_SOLO, 날짜 참조 공유와 중첩된 지도 밖 표기 허용을 재현하고 수정했다. 독립 검토에서 좌표 15,576쌍의 인접·중첩, 480개 방향·적재 조합, 경로 변조 38건을 확인했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-EZ",
+  "strict": "BLOCKED",
+  "title": "개전 전선과 증원·이동 뒤 통제구역 필요조건 검증",
+  "unresolved": "점유한 적 칸의 접경만 다뤘다. 빈칸 진입 시의 통제와 반응, 자발적 공격, 기존 교전, 다른 이동 경로와 정오표의 strict 승인은 남아 있다."
+}
