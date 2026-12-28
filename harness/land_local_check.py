@@ -100,6 +100,7 @@ _MODULES = (
     "entry_dates",
     "group_arrivals",
     "subunit_arrivals",
+    "counter_exchanges",
 )
 
 
