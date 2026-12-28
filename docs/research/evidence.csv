@@ -32,3 +32,20 @@ RQ1-P2-BF-20261228-11,RQ1,P2-BF,실행 전후 대조한 이력 파일,6065,개,�
 RQ1-P2-BF-20261228-12,RQ1,P2-BF,변경된 이력 파일,0,개,보관소 이관 후 9개 구간 회귀,harness/regression/BF-03-20261228.json,checks.changed_history_files,2ff85f6bda8e4b14eb1a20a299fbe8219d6b64ad81da33a03f3def40be2dac30
 RQ1-P2-BF-20261228-13,RQ1,P2-BF,기존 결과 파일 변경,0,개,보관소 이관 후 9개 구간 회귀,harness/regression/BF-03-20261228.json,checks.changed_baseline_records,2ff85f6bda8e4b14eb1a20a299fbe8219d6b64ad81da33a03f3def40be2dac30
 RQ1-P2-BF-20261228-14,RQ1,P2-BF,묶음별 경과 시간 합계,1856.78,초,보관소 이관 후 9개 구간 회귀,harness/regression/BF-03-20261228.json,total.elapsed_seconds_sum,2ff85f6bda8e4b14eb1a20a299fbe8219d6b64ad81da33a03f3def40be2dac30
+RQ1-P2-AC-20261228-01,RQ1,P2-AC,경로 검증 단계,29,개,P2-A~AC 재귀 호출,harness/regression/P2-AC-recursive-20261228.json,checks.trace_stages,800087dfecf3102304f1b852af3da1d58e611856c57b7b335605c31ad67ebda0
+RQ1-P2-AC-20261228-02,RQ1,P2-AC,보고서 검증 단계,29,개,AC 자체 및 선행 단계,harness/regression/P2-AC-recursive-20261228.json,checks.reported_stages,800087dfecf3102304f1b852af3da1d58e611856c57b7b335605c31ad67ebda0
+RQ1-P2-AC-20261228-03,RQ1,P2-AC,일치한 선후 관계,28,쌍,P2-A~AC 공개 기록,harness/regression/P2-AC-recursive-20261228.json,checks.predecessor_edges,800087dfecf3102304f1b852af3da1d58e611856c57b7b335605c31ad67ebda0
+RQ1-P2-AC-20261228-04,RQ1,P2-AC,대표 사례,66,개,AC 개발 표본,harness/regression/P2-AC-recursive-20261228.json,ac.samples,800087dfecf3102304f1b852af3da1d58e611856c57b7b335605c31ad67ebda0
+RQ1-P2-AC-20261228-05,RQ1,P2-AC,명령,1728,건,AC 대표 사례,harness/regression/P2-AC-recursive-20261228.json,ac.decisions,800087dfecf3102304f1b852af3da1d58e611856c57b7b335605c31ad67ebda0
+RQ1-P2-AC-20261228-06,RQ1,P2-AC,전투,35,회,AC 대표 사례,harness/regression/P2-AC-recursive-20261228.json,ac.battles,800087dfecf3102304f1b852af3da1d58e611856c57b7b335605c31ad67ebda0
+RQ1-P2-AC-20261228-07,RQ1,P2-AC,제출 순서 반전 경로,22,개,AC 비교 경로,harness/regression/P2-AC-recursive-20261228.json,ac.reversed_claims,800087dfecf3102304f1b852af3da1d58e611856c57b7b335605c31ad67ebda0
+RQ1-P2-AC-20261228-08,RQ1,P2-AC,검증 경로,88,개,AC 대표 및 비교 경로,harness/regression/P2-AC-recursive-20261228.json,ac.paths,800087dfecf3102304f1b852af3da1d58e611856c57b7b335605c31ad67ebda0
+RQ1-P2-AC-20261228-09,RQ1,P2-AC,검증 완료 경로,88,개,AC 대표 및 비교 경로,harness/regression/P2-AC-recursive-20261228.json,ac.completed,800087dfecf3102304f1b852af3da1d58e611856c57b7b335605c31ad67ebda0
+RQ1-P2-AC-20261228-10,RQ1,P2-AC,서로 다른 최종 상태,66,개,AC 대표 및 비교 경로,harness/regression/P2-AC-recursive-20261228.json,ac.distinct_final_states,800087dfecf3102304f1b852af3da1d58e611856c57b7b335605c31ad67ebda0
+RQ1-P2-AC-20261228-11,RQ1,P2-AC,전후 대조 파일,6065,개,실행 이력 전체,harness/regression/P2-AC-recursive-20261228.json,checks.history_files,800087dfecf3102304f1b852af3da1d58e611856c57b7b335605c31ad67ebda0
+RQ1-P2-AC-20261228-12,RQ1,P2-AC,변경된 파일,0,개,실행 이력 전체,harness/regression/P2-AC-recursive-20261228.json,checks.changed_history_files,800087dfecf3102304f1b852af3da1d58e611856c57b7b335605c31ad67ebda0
+RQ1-P2-AC-20261228-13,RQ1,P2-AC,보관 자료 검증 시간,0.18,초,AC 분할 실행,harness/regression/P2-AC-recursive-20261228.json,parts.--archive.elapsed_seconds,800087dfecf3102304f1b852af3da1d58e611856c57b7b335605c31ad67ebda0
+RQ1-P2-AC-20261228-14,RQ1,P2-AC,보고서 검증 시간,0.25,초,AC 분할 실행,harness/regression/P2-AC-recursive-20261228.json,parts.--reports.elapsed_seconds,800087dfecf3102304f1b852af3da1d58e611856c57b7b335605c31ad67ebda0
+RQ1-P2-AC-20261228-15,RQ1,P2-AC,재귀 경로 검증 시간,251.58,초,AC 분할 실행,harness/regression/P2-AC-recursive-20261228.json,parts.--traces.elapsed_seconds,800087dfecf3102304f1b852af3da1d58e611856c57b7b335605c31ad67ebda0
+RQ1-P2-AC-20261228-16,RQ1,P2-AC,최종 상태가 일치한 경로 쌍,22,쌍,AC CLAIM 순서 비교 22쌍,harness/regression/P2-AC-recursive-20261228.json,comparison.equal_final_states,800087dfecf3102304f1b852af3da1d58e611856c57b7b335605c31ad67ebda0
+RQ1-P2-AC-20261228-17,RQ1,P2-AC,최종 상태가 달라진 경로 쌍,0,쌍,AC CLAIM 순서 비교 22쌍,harness/regression/P2-AC-recursive-20261228.json,comparison.different_final_states,800087dfecf3102304f1b852af3da1d58e611856c57b7b335605c31ad67ebda0

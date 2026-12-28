@@ -1,0 +1,60 @@
+{
+  "stage": "P2-AC",
+  "run_id": "P2-AC-recursive-20261228",
+  "study": "RQ1",
+  "date_kst": "2026-12-28",
+  "access": "PRIVATE_RUN_PUBLIC_SUMMARY",
+  "reference_commit": "ee86dd88b0e3361288571d44d07dbe7b2a5ee79a",
+  "python": "3.14.0",
+  "result": "PASS",
+  "execution": "sequential fresh processes",
+  "parts": {
+    "--archive": {
+      "outcome": "PASS",
+      "elapsed_seconds": 0.18,
+      "trace_stages": 0,
+      "report_stages": 0
+    },
+    "--reports": {
+      "outcome": "PASS",
+      "elapsed_seconds": 0.25,
+      "trace_stages": 0,
+      "report_stages": 1
+    },
+    "--traces": {
+      "outcome": "PASS",
+      "elapsed_seconds": 251.58,
+      "trace_stages": 29,
+      "report_stages": 28
+    }
+  },
+  "checks": {
+    "trace_stages": 29,
+    "predecessor_edges": 28,
+    "reported_stages": 29,
+    "history_files": 6065,
+    "changed_history_files": 0
+  },
+  "comparison": {
+    "claim_pairs": 22,
+    "equal_final_states": 22,
+    "different_final_states": 0
+  },
+  "baseline": "harness/p2/ac-2026-12-17/result.json",
+  "baseline_sha256": "1daadd656b1074a5bf2bbda77bb85fb92f28bf24df9981ea51d26bf8877cf6ad",
+  "baseline_scope": {
+    "status": "PARTIAL",
+    "strict": "BLOCKED",
+    "full_campaign": "NOT_RUN",
+    "regression_complete": false
+  },
+  "ac": {
+    "samples": 66,
+    "decisions": 1728,
+    "battles": 35,
+    "paths": 88,
+    "completed": 88,
+    "distinct_final_states": 66,
+    "reversed_claims": 22
+  }
+}
