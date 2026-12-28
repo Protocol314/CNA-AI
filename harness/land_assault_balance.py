@@ -38,12 +38,12 @@ def rates():
 
 def _columns(rules):
     root = Path(__file__).resolve().parents[1]
-    ab = root/"p2-ab/battle_ab.py"
+    ab = root/"archive/p2/p2-ab/battle_ab.py"
     require(sha256(ab.read_bytes()).hexdigest() == _AB,"CE_AB")
     before = sys.path.copy()
     try:
-        paths = [str(root/("p2-"+k)) for k in ("ab","aa",*"zyxwvutsrqponmlkjihgfedcba")]
-        sys.path[:0] = paths+[str(root/"p1-r10")]
+        paths = [str(root/"archive/p2"/("p2-"+k)) for k in ("ab","aa",*"zyxwvutsrqponmlkjihgfedcba")]
+        sys.path[:0] = paths+[str(root/"archive/p1/p1-r10")]
         old = runpy.run_path(str(ab))["_zero"]
     finally:
         sys.path[:] = before

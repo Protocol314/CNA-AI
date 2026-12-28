@@ -1,0 +1,14 @@
+{
+  "evidence/README.md": {
+    "after": "2615107871eba88aedf0dec39fafb9adc8dd045c7d16600e3cfc4511394e2aa7",
+    "before": "831e6b72a43754aa6f79fc6f28092bfe53fb202649bfc055e613905c6c0e0cd5"
+  },
+  "schemas/ADR-001.md": {
+    "after": "c18797eb733f1265ca19ebc3ee77b0cac3f2f224025a76377b198b679ffe20c5",
+    "before": "5c00a6dc4d279b8877f66d224d2871118e26f7d01e65d8b1050d418735064516"
+  },
+  "schemas/protocol.md": {
+    "after": "34a9bdfa973652da15c989d24b3aa24886abb6c2a7c599356e9070629d3e7e33",
+    "before": "4df9fb2092d61ee80c127e941d73abb5fafba8c1991cf45a470f1d950742ef83"
+  }
+}

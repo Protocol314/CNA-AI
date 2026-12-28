@@ -13,7 +13,7 @@ from . import gunnery
 from .kernel import SIDES, canonical, integer, token, require
 
 name = "AK/encounter-v1"
-_CLOSE = Path(__file__).resolve().parents[1] / "p2-e/clash.py"
+_CLOSE = Path(__file__).resolve().parents[1] / "archive/p2" / "p2-e/clash.py"
 require(sha256(_CLOSE.read_bytes()).hexdigest() ==
         "a6ad92f5827c965b68b63eaa109e5df373275946a2196bae11246e0d74fb6146", "AK_CRT")
 clash = runpy.run_path(str(_CLOSE))

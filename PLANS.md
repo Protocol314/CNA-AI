@@ -1,6 +1,12 @@
 # PLANS - Codex 구현 마일스톤 및 승인 게이트
 
-상태: 전 단계 PLANNED. 실제 구현 및 경기 수행은 아직 시작하지 않았다. 마일스톤은 일정이 아닌 의존성·품질 게이트 기준이다. 기간과 예산은 P0 측정 전 확정하지 않는다. `AGENTS.md`와 `GOALS.md`를 상위 계약으로 사용한다.
+[연구 색인](docs/README.md) · [검증 자료](harness/README.md) · [운영 계약](AGENTS.md)
+
+## 진행 상태
+
+P0의 개발 범위를 결정했고 [P1 표본 심사](archive/p1/p1-r13/README.md)를 통과했다. 원본 전체 확정은 보류 중이다. [P2-BG 심사](land/GATE.md) 이후에도 [육상 검증](harness/land-history.md)을 진행하고 있다. P3~P9는 후속 계획이다. 아래 표의 완료 조건과 실제 달성 여부를 구분한다.
+
+## 단계별 의존성
 
 | Phase | 범위 | 주요 산출물 | 선행 |
 |---|---|---|---|
@@ -57,4 +63,4 @@ P1 이후 interface 및 열거기를 병렬 작업 가능. 역할·권한과 원
 
 ## 단계별 공통 운영 규칙
 
-각 단계 시작: read-only preflight, 변경 계획/파일·비용·test plan, 승인. 진행: 작업 분할, 쓰기 범위 고정, test first, 독립 review, 통합. 종료: 실제 테스트 출력/해시/이슈, 변경 내역, 실패/차단, 승인 조건 및 다음 단계 권고. 하위 계획과 실행 기록은 `harness/context/phase-XX.md`, `harness/build-log.md`, `harness/reviews/`에 향후 생성한다. 이번 ZIP은 계획만 제공한다.
+각 단계 시작: read-only preflight, 변경 계획/파일·비용·test plan, 승인. 진행: 작업 분할, 쓰기 범위 고정, test first, 독립 review, 통합. 종료: 실제 테스트 출력/해시/이슈, 변경 내역, 실패/차단, 승인 조건 및 다음 단계 권고. 하위 계획과 실행 기록은 `harness/context/phase-XX.md`, `harness/build-log.md`, `harness/reviews/`에 기록한다. P2-AD 이후의 검증은 [육상 이력](harness/land-history.md)에 이어 쓴다. 연구 결론이 바뀌면 [작성 지침](docs/STYLE.md)에 따라 질문별 문서와 근거표를 함께 갱신한다.

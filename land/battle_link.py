@@ -18,7 +18,7 @@ from .kernel import SIDES, canonical, integer, require, token
 
 def _legacy(file, pin, **bindings):
     """Bind the flat imports in pinned earlier phases without changing sys.path."""
-    path = Path(__file__).resolve().parents[1] / file
+    path = Path(__file__).resolve().parents[1] / "archive/p2" / file
     require(sha256(path.read_bytes()).hexdigest() == pin, "BC_SOURCE")
 
     def lookup(name, *args, **kwargs):

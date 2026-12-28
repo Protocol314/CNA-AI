@@ -281,7 +281,7 @@ def run():
     previous = land_catalog._PINS[13]
     for step in STAGES:
         report, covers, public_tests = _public(step, *reports[step])
-        base = ROOT / ("p2-"+step.lower())
+        base = ROOT / "archive/p2" / ("p2-"+step.lower())
         path = land_catalog.LOCAL / base.name
         review = report.get("review", "review-001")
         require(review == ("review-002" if step in ("O","U") else "review-001"), "BF_SNAPSHOT")

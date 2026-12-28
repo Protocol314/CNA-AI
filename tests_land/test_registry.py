@@ -126,7 +126,7 @@ class Joins(unittest.TestCase):
             registry._read(registry.ROOT / "harness/land_registry.py", "0"*64)
 
     def test_public_receipt_needs_matching_method_and_pass(self):
-        base = registry.ROOT / "p2-a"
+        base = registry.ROOT / "archive/p2/p2-a"
         _, _, tests = registry._public("A", *registry._reports()["A"])
         receipt = tests[0]
         for patch in (dict(status="NOT_RUN"), dict(fixture_hash=""),
@@ -149,7 +149,7 @@ class Joins(unittest.TestCase):
             self.assertTrue(coverage)
             self.assertEqual(report["strict"], "BLOCKED")
             subset = [t for t in tests if t["test_id"].split(".")[0] in visible.get(step,set())]
-            actual = registry._methods(subset, registry.ROOT / ("p2-"+step.lower()))
+            actual = registry._methods(subset, registry.ROOT / "archive/p2" / ("p2-"+step.lower()))
             published += len(actual)
             if step != "A":
                 ids.update((step, t["test_id"]) for t in tests)

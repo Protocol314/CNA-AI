@@ -1,0 +1,53 @@
+{
+  "after": "2275455e1156cccb28029f03aa2ebf7cc580237172cf08cc3352f5890fed07c8",
+  "files": {
+    "README.md": {
+      "after": "26009b038464b43545de59516ed89e53c77eb67ccb5c80d9893b32db0b73e2f8",
+      "before": "6e0ea986f1f9abcf9dbd4b8281773004980fb9c85666b2115484367698662087"
+    },
+    "harness/land_assault_balance.py": {
+      "after": "4f3d79980a7b28f8c9268acabfbad18837c08ad5ac141c948778d06808218a79",
+      "before": "62e9571251b46de6fb87c13b3bcefb4ab7a3612ae613d9204a735e0849b19de0"
+    },
+    "harness/land_check.py": {
+      "after": "0bdb004f2cb6ba1f90d9bab1dd19d6da9478eddfaf96f804842e7a51ce978ea1",
+      "before": "2eed839248148b89280f17e0ed4c60ae0bbdbded9bcff1cb45406530230c301b"
+    },
+    "harness/land_registry.py": {
+      "after": "cd3231801bf2a397d8018dc82c0e59cd35682d5779b11df0d237e32c63265f0c",
+      "before": "784661ab3c735f864acbba60434b5d7be6c95129483fdd74d7d8206ed769af03"
+    },
+    "harness/land_regression.py": {
+      "after": "01d42961c4d4c20acfae93485ed4256bcee965a45af215f44eee45535041f3a3",
+      "before": "675601ce452c4421438762d6622da6e47f28051e5b0b36c9dc8fbf18a22ac5fd"
+    },
+    "harness/land_terrain.py": {
+      "after": "64daa5c4e4e4ce31f65b16d594615e59da252d3d9f8ac7c55379f2536a0eeb54",
+      "before": "45344d9664bfe29c011e73951d25b379121c836c11be1bba76e9fe50c164cadc"
+    },
+    "land/VERIFICATION.md": {
+      "after": "626b574d85c32bdfc5b11a40a1eb25cdaaf46ef43dfdba1bc95024d24428a079",
+      "before": "66ff983afcf70dcf5035b7ccf7570028e22dede89da64ce910367adae9212062"
+    },
+    "land/accounts.py": {
+      "after": "c309108fa6c0455107bb3fc0ea88c4a0fbc992bd0a2160f64f198e124fd5de79",
+      "before": "022decac5552477f868581b515da541b1a3d98f9e8d429fe977ea26263d88f16"
+    },
+    "land/battle_link.py": {
+      "after": "dfd19feeb659b0198218db311242e75c3eed517729f09f03543fed5f3c0ac0f1",
+      "before": "463d79a2770fecc33215b24c67c7c64a32f66610810eb3641260b4490580a985"
+    },
+    "land/encounter.py": {
+      "after": "80dcec5b6fb917100f80b1d7fac74e857ceea1245eede41944d7278544928dc4",
+      "before": "99058cc6dde4f9df396ad80cc3301f241279a92fd4f4d0e70c1f53e7eb9f20da"
+    },
+    "land/terrain.py": {
+      "after": "8aa79df50678949950ceecb26d9fce72896973e0149fc011e82ee6cd07a1abf4",
+      "before": "1261751b7e52cc8a344a92740044a1cde0f887c445953ae3362b7064540832eb"
+    },
+    "tests_land/test_registry.py": {
+      "after": "cea4baea7dc0b6cffa483041aa2fb6f4219123703f191190af496643f26dbbe7",
+      "before": "7ac63c34aa4276693126ef2bc60f95629362b1105163cdae66a937d89a6998cd"
+    }
+  }
+}

@@ -1,5 +1,7 @@
 # 연구 및 개발 기록 양식
 
+[질문별 연구 양식](STUDY.md) · [문서 작성 지침](../docs/STYLE.md)
+
 아래 템플릿을 복사해 실제 값으로 채운다. 빈 필드/TBD는 승인된 실제 값이 아니며 정식 경기에서 사용할 수 없다. 미측정 항목은 NOT_RUN, UNKNOWN, BLOCKED 등으로 명시한다.
 
 ## T1. Source manifest record

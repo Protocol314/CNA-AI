@@ -46,6 +46,25 @@ def verify():
     _check_registry(run())
 
 
+def apply_layout(files):
+    """Apply only the documented relocation after EK, before later stage overlays."""
+    path = ROOT / "harness/layout-v1.json"
+    check(path.resolve(strict=True) == path, "layout path")
+    receipt = json.loads(path.read_bytes())
+    check(receipt["after"] == sha(EVIDENCE/"EK.json"), "layout origin")
+    changes = receipt["files"]
+    check(set(changes) == {
+        "README.md", "land/VERIFICATION.md", "land/accounts.py", "land/battle_link.py",
+        "land/encounter.py", "land/terrain.py", "harness/land_assault_balance.py",
+        "harness/land_check.py", "harness/land_registry.py", "harness/land_regression.py",
+        "harness/land_terrain.py", "tests_land/test_registry.py",
+    }, "layout scope")
+    for name, row in changes.items():
+        check(files[name] == row["before"] and row["before"] != row["after"],
+              "layout predecessor " + name)
+    files.update({name: row["after"] for name, row in changes.items()})
+
+
 def _check_registry(tests):
     """Compare this run's passing IDs, all stage reports and the checked-out files."""
     last, files, seen = None, {}, set()
@@ -64,6 +83,8 @@ def _check_registry(tests):
         seen.update(ids)
         check(len(seen) == report["passing"], "count " + step)
         files.update(report["files"])
+        if step == "EK":
+            apply_layout(files)
     check(seen == set(tests), "public tests changed")
     for key, expected in files.items():
         path = (ROOT / key).resolve(strict=True)

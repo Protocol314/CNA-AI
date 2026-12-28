@@ -1,0 +1,20 @@
+claim_id,study,stage,metric,value,unit,scope,source,field,source_sha256
+RQ1-P1-R13-01,RQ1,P1-R13,입력,10,건,합성 코어 명령,harness/p1/r13-2026-12-15/result.json,commands,f01c25a4ba1d3c903db6ed4aa584ae7058c758d19b73d814284cb74372c2b77d
+RQ1-P2-BY-01,RQ1,P2-BY,완료,119,건,작전 단계 기록,harness/land-results/BY.json,local.statuses.OS_COMPLETE,1255bce99b648d6e77b99e48d580d40038966e2535f847f5accc546ffe084178
+RQ1-P2-BY-02,RQ1,P2-BY,중단,2,건,작전 단계 기록,harness/land-results/BY.json,local.statuses.BLOCKED,1255bce99b648d6e77b99e48d580d40038966e2535f847f5accc546ffe084178
+RQ1-P2-BY-03,RQ1,P2-BY,기존 표본 포함 전환,67,종,작전 단계 기록,harness/land-results/BY.json,local.reached,1255bce99b648d6e77b99e48d580d40038966e2535f847f5accc546ffe084178
+RQ1-P2-DX-01,RQ1,P2-DX,0A 변경 실물,9,개,출발 부분집합별 변경,harness/land-results/DX.json,local.layouts.0A.cost.0,4233daa3698f70f1892eb92d0b733214990b9f547535694a8a7b32dcbe1d40e1
+RQ1-P2-DX-02,RQ1,P2-DX,0B 변경 실물,9,개,출발 부분집합별 변경,harness/land-results/DX.json,local.layouts.0B.cost.0,4233daa3698f70f1892eb92d0b733214990b9f547535694a8a7b32dcbe1d40e1
+RQ1-P2-DX-03,RQ1,P2-DX,1A 변경 실물,6,개,출발 부분집합별 변경,harness/land-results/DX.json,local.layouts.1A.cost.0,4233daa3698f70f1892eb92d0b733214990b9f547535694a8a7b32dcbe1d40e1
+RQ1-P2-DX-04,RQ1,P2-DX,1B 변경 실물,6,개,출발 부분집합별 변경,harness/land-results/DX.json,local.layouts.1B.cost.0,4233daa3698f70f1892eb92d0b733214990b9f547535694a8a7b32dcbe1d40e1
+RQ1-P2-EI-01,RQ1,P2-EI,비교안,16,건,개전 수송 배정,harness/land-results/EI.json,local.cases,25ff0d8dfe68f436e210f3b45204d0c746c7606128b8a78fa81daca722e3567c
+RQ1-P2-EI-02,RQ1,P2-EI,명령,396,개,개전 수송 배정,harness/land-results/EI.json,local.orders,25ff0d8dfe68f436e210f3b45204d0c746c7606128b8a78fa81daca722e3567c
+RQ1-P2-EI-03,RQ1,P2-EI,시설표 조합,64,개,개전 수송 배정,harness/land-results/EI.json,local.candidates.LIST,25ff0d8dfe68f436e210f3b45204d0c746c7606128b8a78fa81daca722e3567c
+RQ1-P2-EI-04,RQ1,P2-EI,예외 포함 조합,69,개,개전 수송 배정,harness/land-results/EI.json,local.candidates.PERMANENT,25ff0d8dfe68f436e210f3b45204d0c746c7606128b8a78fa81daca722e3567c
+RQ1-P2-EL-01,RQ1,P2-EL,인쇄 위치,10050,개,도엽 간 거리 대조,harness/land-results/EL.json,local.labels,46c7cf817b87cdcca27f34305dfc0341916a24725d3b14ca65de6c35e583674a
+RQ1-P2-EL-02,RQ1,P2-EL,격자,9930,곳,도엽 간 거리 대조,harness/land-results/EL.json,local.positions,46c7cf817b87cdcca27f34305dfc0341916a24725d3b14ca65de6c35e583674a
+RQ1-P2-EL-03,RQ1,P2-EL,원표 거리,190,쌍,도엽 간 거리 대조,harness/land-results/EL.json,local.pairs,46c7cf817b87cdcca27f34305dfc0341916a24725d3b14ca65de6c35e583674a
+RQ1-P2-EL-04,RQ1,P2-EL,불일치,11,쌍,도엽 간 거리 대조,harness/land-results/EL.json,local.conflicts,46c7cf817b87cdcca27f34305dfc0341916a24725d3b14ca65de6c35e583674a
+RQ1-P2-EK-01,RQ1,P2-EK,전체,3168,개,손상 단계와 주사위 조합,harness/land-results/EK.json,local.paths,2275455e1156cccb28029f03aa2ebf7cc580237172cf08cc3352f5890fed07c8
+RQ1-P2-EK-02,RQ1,P2-EK,판정 불일치,484,개,손상 단계와 주사위 조합,harness/land-results/EK.json,local.different,2275455e1156cccb28029f03aa2ebf7cc580237172cf08cc3352f5890fed07c8
+RQ1-P2-EK-03,RQ1,P2-EK,무손상,792,개,손상 단계와 주사위 조합,harness/land-results/EK.json,local.clean,2275455e1156cccb28029f03aa2ebf7cc580237172cf08cc3352f5890fed07c8

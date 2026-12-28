@@ -35,7 +35,11 @@ BF-03에서는 과거 묶음의 모듈명 충돌을 피하기 위해 각 시험 
 
 비공개 입력과 기존 봉인 자료가 있는 로컬에서 이전 시험을 새로 수행하려면 아래 PowerShell 명령을 사용한다. 원본과 로컬 출력은 배포하지 않는다.
 
+P2-EK 이후 독립 모듈은 [보관소](../archive/README.md)로 이동했다. 전체 Git 이력과 비공개 입력이 있는 작업 트리에서 준비 도구로 당시 폴더 구조를 `archive/.local/history/`에 구성한다. 이 디렉터리는 읽기 전용 검증에만 사용한다. 원본과 연결된 파일을 편집하거나 커밋하지 않는다. 문서 변경 전후의 해시는 [이관 기록](../harness/layout-v1.json)에서 확인한다.
+
 ```powershell
+python -I -B -X utf8 tools/prepare_history.py
+if ($LASTEXITCODE -ne 0) { throw 'history' }
 $jobs = python -I -B -X utf8 harness/land_regression.py --list
 if ($LASTEXITCODE -ne 0 -or $jobs.Count -ne 44) { throw 'inventory' }
 foreach ($job in $jobs) {
@@ -44,7 +48,7 @@ foreach ($job in $jobs) {
     $result = ConvertFrom-Json -InputObject $record
     Write-Output "$job $($result.methods.Count)"
 }
-python -I -B -X utf8 harness/p2/ac-2026-12-17/verify.py
+python -I -B -X utf8 archive/.local/history/harness/p2/ac-2026-12-17/verify.py
 ```
 
 `python -I -B -X utf8 harness/land_local_check.py`는 기존 비공개 기록과 같은 결과가 재생성되는지 확인한다. BF에서 위 44개 묶음의 기존 성공 기록은 별도 고정한 해시로 대조한다. 이후 단계의 판정으로 이전 기록을 덮어쓰지 않는다. 실행 한도는 [개발 계약](DESIGN.md)을 따른다.

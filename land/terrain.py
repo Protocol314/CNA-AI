@@ -8,7 +8,7 @@ from types import SimpleNamespace as Row
 from .kernel import SIDES, canonical, integer, require, token
 
 name = "AH/terrain-v1"
-_BASE = Path(__file__).resolve().parents[1] / "p2-b/terrain.py"
+_BASE = Path(__file__).resolve().parents[1] / "archive/p2" / "p2-b/terrain.py"
 require(sha256(_BASE.read_bytes()).hexdigest() ==
         "40e0a3b4ab331b3eba6d904d070055d4337d573bf62a5aa555cdeec71d5ccfaf", "AH_PREVIOUS")
 _base_quote = runpy.run_path(str(_BASE))["quote"]

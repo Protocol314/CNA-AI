@@ -1,6 +1,18 @@
-# 17. 초기 Rule Coverage Register
+# S17 · 초기 Rule Coverage Register
 
-이 표는 원본 case 추적의 시작점이다. 독립 재서술 사이트의 개요([S7](15-sources-and-risks.md))와 캠페인 항목([S6](15-sources-and-risks.md))을 기준으로 범위를 잡았으며 실제 원본에서 전체 번호/하위 case/제목/표를 검증해야 한다. 아직 IMPLEMENTED/VERIFIED 항목은 없다. 모든 상태는 NOT_COLLECTED 또는 참고 링크 수준이다.
+| 유형 | 관련 단계 | 연구 질문 |
+|---|---|---|
+| 설계 명세 | P0~P4 | [RQ1](research/RQ1.md) |
+
+## 연구 질문
+
+어떤 조항에 검토와 시험이 필요한가?
+
+## 자료와 방법
+
+초기 범위표를 판본별 레지스트리와 시험 식별자에 대조한다.
+
+이 표는 원본 case 추적의 시작점이다. 독립 재서술 사이트의 개요([S7](15-sources-and-risks.md))와 캠페인 항목([S6](15-sources-and-risks.md))을 기준으로 범위를 잡았으며 실제 원본에서 전체 번호/하위 case/제목/표를 검증해야 한다. 아래 표는 최초 조사 시점의 후보 목록이다. 단계별 대조는 [육상 검증](../land/VERIFICATION.md)과 [검증 이력](../harness/land-history.md)에서 확인한다.
 
 | SPI 범위(후보) | 도메인 | P0/P1 명세 작업 | 검증 요구 |
 |---|---|---|---|
@@ -27,3 +39,15 @@
 | 지도/표/OOB | 데이터 | 원본 전체 자료 인벤토리와 권리 확인 | 셀, 단위, 지도 연결, ID 검증 |
 
 범위 행은 세부 case의 완전 목록이 아니다. P0 완료 시 원본 문서·표에서 case 단위의 machine-readable registry로 분해하고, 해당 profile에서 `applicable`, `not_applicable`, `blocked`를 구분한다. 각 행의 필드는 `rule_id`, `source_hash`, `page`, `case`, `table_ref`, `modules`, `applies_if`, `status`, `adr_id`, `spec_path`, `test_ids`, `reviewer_ids`이다. 소스가 부족하면 해당 부분을 원본에서 확인하기 전 추측으로 구현하지 않는다.
+
+## 결과
+
+이 문서는 검토 기준을 정의한다. 관측 결과와 미실행 항목은 [RQ1](research/RQ1.md)에 구분해 기록한다.
+
+## 한계
+
+초기 후보 목록 자체로 구현률을 계산할 수 없다.
+
+## 재현과 근거
+
+[연구 색인](README.md) · [검증 자료](../harness/README.md) · [문서 작성 지침](STYLE.md)

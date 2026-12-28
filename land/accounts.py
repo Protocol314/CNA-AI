@@ -12,7 +12,7 @@ import runpy
 from .kernel import SIDES, integer, require, token
 
 
-_BASE = Path(__file__).resolve().parents[1] / "p2-b/points.py"
+_BASE = Path(__file__).resolve().parents[1] / "archive/p2" / "p2-b/points.py"
 require(sha256(_BASE.read_bytes()).hexdigest() ==
         "a150a313d0dc9c18ec7186da98952aa4cbf411fab38008dd0a51a4f169006ef2", "AJ_POINTS_PIN")
 _points = runpy.run_path(str(_BASE))

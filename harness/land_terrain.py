@@ -83,7 +83,7 @@ def _attempt(fn, *args):
 
 def run():
     rules, rows = _tables()
-    path = ROOT / "p2-b/terrain.py"
+    path = ROOT / "archive/p2/p2-b/terrain.py"
     require(sha256(path.read_bytes()).hexdigest()
             == "40e0a3b4ab331b3eba6d904d070055d4337d573bf62a5aa555cdeec71d5ccfaf", "AH_PRIOR")
     old = runpy.run_path(str(path))["quote"]

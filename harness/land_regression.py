@@ -66,13 +66,22 @@ def entry(key):
     if key == "p1-applicability":
         return ROOT/"harness/p1/applicability-2026-12-14/verify.py",[]
     if key == "p1-synthetic":
-        return ROOT/key/"src/cna_core/cli.py",["test"]
-    return ROOT/key/"cli.py",["test"]
+        return ROOT/"archive"/key[:2]/key/"src/cna_core/cli.py",["test"]
+    return ROOT/"archive"/key[:2]/key/"cli.py",["test"]
 
 
 def one(key):
     expected = methods(key)
     script,args = entry(key)
+    if key != "p1-synthetic":
+        # The original drivers derive the old sibling layout from __file__.
+        view = ROOT/"archive/.local/history"
+        relative = script.relative_to(ROOT if key == "p1-applicability"
+                                      else ROOT/"archive"/key[:2])
+        target = view/relative
+        check(target.is_file() and target.resolve()==target and target.read_bytes()==script.read_bytes(),
+              "Run python -I -B -X utf8 tools/prepare_history.py first")
+        script = target
     output = io.StringIO()
     sys.argv[:] = [str(script),*args]
     try:
