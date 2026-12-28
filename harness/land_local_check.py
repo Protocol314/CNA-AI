@@ -94,6 +94,7 @@ _MODULES = (
     "opening_grades",
     "site_limits",
     "opening_stacks",
+    "deployment_search",
 )
 
 

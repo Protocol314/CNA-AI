@@ -1,0 +1,108 @@
+{
+  "added_tests": [
+    "tests_land.test_deployment_search.Deployment.test_allied_box_is_illegal",
+    "tests_land.test_deployment_search.Deployment.test_avoid_enemy_and_require_secondary_change",
+    "tests_land.test_deployment_search.Deployment.test_company_overage_with_zero_cost",
+    "tests_land.test_deployment_search.Deployment.test_deterministic_cutoff",
+    "tests_land.test_deployment_search.Deployment.test_exhaustive_reference",
+    "tests_land.test_deployment_search.Deployment.test_first_choice_by_weight_and_key",
+    "tests_land.test_deployment_search.Deployment.test_frozen_child_blocks_a_whole_tree",
+    "tests_land.test_deployment_search.Deployment.test_independent_components",
+    "tests_land.test_deployment_search.Deployment.test_input_provenance_and_state",
+    "tests_land.test_deployment_search.Deployment.test_intersection_not_union",
+    "tests_land.test_deployment_search.Deployment.test_manual_bans_and_fixed_special",
+    "tests_land.test_deployment_search.Deployment.test_missing_terrain_is_not_a_free_cell",
+    "tests_land.test_deployment_search.Deployment.test_nested_trees_are_indivisible",
+    "tests_land.test_deployment_search.Deployment.test_no_changes_for_safe_stack",
+    "tests_land.test_deployment_search.Deployment.test_no_choices",
+    "tests_land.test_deployment_search.Deployment.test_no_motion_for_held_fragment_or_receiver",
+    "tests_land.test_deployment_search.Deployment.test_tie_break_uses_piece_count_after_physical_count",
+    "tests_land.test_deployment_search.Deployment.test_unanimous_stop_only"
+  ],
+  "files": {
+    "harness/land_deployment_search.py": "fe9879a95ece86b1a9d97d8511a403feedd3b1e3f858fcc0f3ae899d0569af7d",
+    "harness/land_local_check.py": "0994160213ddffe75a4ca075f3cd6605c27522d2587537c298edb418fa5b72a3",
+    "land/REVIEW.md": "a01932958ba666100fc55618f70c89ef6d6fc706768ad62b881452dd6cc6218b",
+    "land/deployment_search.py": "d59efa9e7a8c39426af933666b7e64cc8db54b8ef0ffe2bb5c34250cf9ce39d7",
+    "tests_land/test_deployment_search.py": "0785d95f4dcc8faa3aab827aab4962ae1a5a403cb9d561e93fd99b6cacea4f47"
+  },
+  "local": {
+    "activated": 0,
+    "anchor": "2df19c89aca0af10eba3043a59eedf9af98750770885eb40b419b8c17e50401f",
+    "layouts": {
+      "0A": {
+        "components": 26,
+        "cost": [
+          9,
+          9
+        ],
+        "generated": 1566,
+        "opened": 1086,
+        "pending": 25,
+        "sources": 2,
+        "stops": {
+          "BOX": 2,
+          "FIT": 37
+        }
+      },
+      "0B": {
+        "components": 26,
+        "cost": [
+          9,
+          9
+        ],
+        "generated": 1566,
+        "opened": 1086,
+        "pending": 23,
+        "sources": 2,
+        "stops": {
+          "BOX": 2,
+          "FIT": 37
+        }
+      },
+      "1A": {
+        "components": 26,
+        "cost": [
+          6,
+          6
+        ],
+        "generated": 1056,
+        "opened": 591,
+        "pending": 25,
+        "sources": 2,
+        "stops": {
+          "BOX": 2,
+          "FIT": 37
+        }
+      },
+      "1B": {
+        "components": 26,
+        "cost": [
+          6,
+          6
+        ],
+        "generated": 1056,
+        "opened": 591,
+        "pending": 23,
+        "sources": 2,
+        "stops": {
+          "BOX": 2,
+          "FIT": 37
+        }
+      }
+    },
+    "orders": 104,
+    "replayed": 2,
+    "strict_grants": 0
+  },
+  "passing": 2109,
+  "previous": "76687e502b6bd7fe2aae86acf57e7ed485fcdfcd3a48d87fcddacd8b48f18c18",
+  "refs": "§§4.25·8.82·8.87·9.1~9.32·59.2·60.31·60.41, BK·DR~DW",
+  "result": "개전 4안에서 매회 26개 독립 영역을 검사했다. 변경한 실물 수·트리 수는 두 안에서 각각 9개, 다른 두 안에서 각각 6개다. 가능한 출발 부분집합의 하한과 모두 일치한다. 2개 명령 기록 104건을 독립 대조·재생하고 편성·배속·단위별 점유를 다시 계산했다. 각 안에서 지도 안 37곳은 전부 적합하고 지도 밖 2구역은 별도다.",
+  "review": "최초 모듈 부재, 재생 인수 중복과 튜플 저장 실패를 수정했다. 독립 검토에서 합성 지도 904개·배치 36,354개가 일치했다. 호출자가 분리 파견을 고정하지 않은 반례를 추가해 재현한 뒤 보류 표식도 고정하도록 보강했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-DX",
+  "strict": "BLOCKED",
+  "title": "개전 편제의 정지 한도 초과를 해소하는 최소 재배치",
+  "unresolved": "고정 트리와 BK 표본 메뉴 안에서의 최소 변경이다. 새 재편성·실제 수송 조건·전장 전체의 해는 보증하지 않는다. 편제·수치 보류가 남아 정식 가동을 차단한다."
+}
