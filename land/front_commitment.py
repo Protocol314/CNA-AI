@@ -78,11 +78,15 @@ def _card(q,k,systems,attack=False):
 
 
 def _build(v,expected):
+    r=front_approach.release(v["approach"],v["contact"],expected=digest(v["contact"]))
+    return _formation(v,r,expected)
+
+
+def _formation(v,r,expected):
     require(type(v["threshold"]) is int and v["threshold"]<0 and v["fuel"]=="ASSUMED"
             and type(v["systems"]) is dict,"FB_LIMITS")
     cal=strength.calibrate(v["reading"],expected=digest(v["reading"]))
     a=v["approach"]
-    r=front_approach.release(a,v["contact"],expected=digest(v["contact"]))
     q=a["source"]["source"]
     army=q["army"]["units"]
     k,origin,targets=r["member"],r["at"],r["duties"]

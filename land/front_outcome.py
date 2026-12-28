@@ -160,6 +160,12 @@ def _validate(p):
             and r["supply"]==t["supply"] and r["fuel"]==t["fuel"]
             and p["sites"].keys()==set(t["targets"]),"FC_RECEIPT")
     _check_book(p["book"])
+    _lineup(p)
+    _debit(p)
+
+
+def _lineup(p,*,chosen=None):
+    t=p["commit"]
     c=p["book"]["cost"]
     require(c["threshold"]==t["threshold"] and p["book"]["close"]["divisor"]==t["scale"]
             and type(p["base"]) is int,"FC_RULE")
@@ -177,11 +183,13 @@ def _validate(p):
         level=p["book"]["rules"]
         require(all(level["min_morale"]<=i<=level["max_morale"] for i in (p["base"],site["base"])),
                 "FC_RATING")
-        toe=r["report"]["fronts"][at]["toe"]
-        small=grades._individual(dict(kind="line",current=toe,maximum=t["units"][t["member"]]["steps"]))
-        encounter.clash["_size"]("company" if small else "battalion",site["grade"],p["book"]["close"])
+        if "receipt" in p and (chosen is None or chosen==at):
+            toe=p["receipt"]["report"]["fronts"][at]["toe"]
+            full=t["units"][t["member"]]["steps"]
+            small=grades._individual(dict(kind="line",current=toe,maximum=full))
+            unit="company" if small else "battalion"
+            encounter.clash["_size"](unit,site["grade"],p["book"]["close"])
         seen.update(pace)
-    _debit(p)
 
 
 def _plan(context,cp):

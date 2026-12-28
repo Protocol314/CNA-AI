@@ -44,10 +44,7 @@ def _route(a,p):
                 **({"pending":sorted(pending)} if pending else {}))
 
 
-def _setup(t,r,route,rules,*,previous=0):
-    fb.opening(t,expected=t["seal"])
-    require(opening_ready._sealed(r) and r["strict"]=="UNRESOLVED" and r["activated"] is False
-            and r["supply"]==r["fuel"]=="ASSUMED" and initial._hash(r["proof"]),"FE_RESULT")
+def _verify_route(t,route,rules):
     require(opening_ready._sealed(t) and route["proof"]==t["seal"]
             and route["source"]==t["entry"]["source"] and route["size"]==t["entry"]["size"]
             and route["positions"].keys()==set(t["targets"]) and integer(route["size"],1)
@@ -58,6 +55,16 @@ def _setup(t,r,route,rules,*,previous=0):
             and rules["timing"] in ("POST","COMMON") and integer(rules["stack_cost"],1)
             and all(integer(rules[k],1) for k in keys) and rules["capacity"]<=rules["limit"]
             and rules["camp"]<=rules["limit"] and rules["infantry"]==1,"FE_TERMS")
+    pending=route.get("pending",[])
+    require(type(pending) is list and pending==sorted(set(pending))
+            and set(pending)<=set(t["targets"]),"FE_PATHS")
+
+
+def _setup(t,r,route,rules,*,previous=0):
+    fb.opening(t,expected=t["seal"])
+    require(opening_ready._sealed(r) and r["strict"]=="UNRESOLVED" and r["activated"] is False
+            and r["supply"]==r["fuel"]=="ASSUMED" and initial._hash(r["proof"]),"FE_RESULT")
+    _verify_route(t,route,rules)
     s=r["settlement"]
     a,d=s["attack"],s["defense"]
     k=t["member"]

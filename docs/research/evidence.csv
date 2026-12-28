@@ -140,3 +140,26 @@ RQ1-P2-FA-20261228-25,RQ1,P2-FA,저장 체크포인트,0,건,EZ 단일 단계,ha
 RQ1-P2-FA-20261228-26,RQ1,P2-FA,신규 시험,22,건,FA 단일 단계,harness/regression/P2-EY-FA-20261228.json,stages.FA.added_tests,d835c2598c92fca91c98335b19afcef7e4fd69aad935634ba052cc8e3a8e24fb
 RQ1-P2-FA-20261228-27,RQ1,P2-FA,재현한 원장 행,24,행,FA 단일 단계,harness/regression/P2-EY-FA-20261228.json,stages.FA.rows,d835c2598c92fca91c98335b19afcef7e4fd69aad935634ba052cc8e3a8e24fb
 RQ1-P2-FA-20261228-28,RQ1,P2-FA,저장 체크포인트,24,건,FA 단일 단계,harness/regression/P2-EY-FA-20261228.json,stages.FA.checkpoints,d835c2598c92fca91c98335b19afcef7e4fd69aad935634ba052cc8e3a8e24fb
+RQ1-P2-FB-01,RQ1,P2-FB,도보 접근 경로,24,개,개전 배치별 이동 선택,harness/land-results/FB.json,local.entries,bb025a5cda66ca648493b051df3a1c7fe509f5c4d5053dded027c7db74660ada
+RQ1-P2-FB-02,RQ1,P2-FB,배정,216,건,양측 배정 전체,harness/land-results/FB.json,local.trials,bb025a5cda66ca648493b051df3a1c7fe509f5c4d5053dded027c7db74660ada
+RQ1-P2-FB-03,RQ1,P2-FB,의무 충족,208,건,양측 배정 전체,harness/land-results/FB.json,local.outcomes.BASIC,bb025a5cda66ca648493b051df3a1c7fe509f5c4d5053dded027c7db74660ada
+RQ1-P2-FC-01,RQ1,P2-FC,첫 전투,320,회,의무 충족 후 첫 표적 선택,harness/land-results/FC.json,local.first_choices,241f107ef5bdabe6bbbdaeb96b5278aefeb1c8f9502f66cbcbcc427ca7f72be0
+RQ1-P2-FD-01,RQ1,P2-FD,공격 측 손실,391,편제점,첫 전투 전체,harness/land-results/FD.json,local.counts.attacker_losses,cafd0d9c4ab43b854d05166e74abf925c49dbe3e4889c5f35910b133bf92c416
+RQ1-P2-FD-02,RQ1,P2-FD,공격 측 포로,209,편제점,첫 전투 전체,harness/land-results/FD.json,local.counts.captives,cafd0d9c4ab43b854d05166e74abf925c49dbe3e4889c5f35910b133bf92c416
+RQ1-P2-FE-01,RQ1,P2-FE,경비 배정,197,회,첫 전투에서 포획 후 직접 인계,harness/land-results/FE.json,local.counts.assigned,ffb76bf282f92f6faa444c14015909f9852e29bb4ab566139bc87015eccdd742
+RQ1-P2-FF-01,RQ1,P2-FF,복수 표적 배정,112,쌍,동일 배정에서 첫 표적만 바꾼 비교,harness/land-results/FF.json,local.orders,152a4b6cb6ec3af75c021d8c1564191fa6e0fdaadef5bea32142c3fe70ff6f24
+RQ1-P2-FF-02,RQ1,P2-FF,둘째 전투,224,회,두 표적에 모두 배정한 경우,harness/land-results/FF.json,local.paths,152a4b6cb6ec3af75c021d8c1564191fa6e0fdaadef5bea32142c3fe70ff6f24
+RQ1-P2-FF-03,RQ1,P2-FF,공격 측 잔존 편제점 차이,39,쌍,복수 표적 순서 대조,harness/land-results/FF.json,local.distinct_survivals,152a4b6cb6ec3af75c021d8c1564191fa6e0fdaadef5bea32142c3fe70ff6f24
+RQ1-P2-FG-01,RQ1,P2-FG,개전 배치,8,개,실행 시작점,harness/land-results/FG.json,local.openings,7c2e56f91fd95a7e043db4d617f265b7f1ad360f6b9033331d422d151a8082d6
+RQ1-P2-FG-02,RQ1,P2-FG,배정,216,개,양측 배정 전체,harness/land-results/FG.json,local.orders,7c2e56f91fd95a7e043db4d617f265b7f1ad360f6b9033331d422d151a8082d6
+RQ1-P2-FG-03,RQ1,P2-FG,명령 경로,328,개,의무 미충족 포함,harness/land-results/FG.json,local.paths,7c2e56f91fd95a7e043db4d617f265b7f1ad360f6b9033331d422d151a8082d6
+RQ1-P2-FG-04,RQ1,P2-FG,의무 미충족,8,건,전투 전 중단,harness/land-results/FG.json,local.counts.shortfall,7c2e56f91fd95a7e043db4d617f265b7f1ad360f6b9033331d422d151a8082d6
+RQ1-P2-FG-05,RQ1,P2-FG,단일 표적,96,개,전투까지 진행한 경로,harness/land-results/FG.json,local.counts.single,7c2e56f91fd95a7e043db4d617f265b7f1ad360f6b9033331d422d151a8082d6
+RQ1-P2-FG-06,RQ1,P2-FG,복수 표적,224,개,두 순서를 각각 집계한 경로,harness/land-results/FG.json,local.counts.pair,7c2e56f91fd95a7e043db4d617f265b7f1ad360f6b9033331d422d151a8082d6
+RQ1-P2-FG-07,RQ1,P2-FG,교전,544,회,첫 전투와 둘째 전투 합산,harness/land-results/FG.json,local.counts.combats,7c2e56f91fd95a7e043db4d617f265b7f1ad360f6b9033331d422d151a8082d6
+RQ1-P2-FG-08,RQ1,P2-FG,공격 측 손실,652,편제점,포획 포함 모든 교전 합산,harness/land-results/FG.json,local.counts.attacker_loss,7c2e56f91fd95a7e043db4d617f265b7f1ad360f6b9033331d422d151a8082d6
+RQ1-P2-FG-09,RQ1,P2-FG,공격 측 포로,342,편제점,전체 교전 중 포획분,harness/land-results/FG.json,local.counts.captives,7c2e56f91fd95a7e043db4d617f265b7f1ad360f6b9033331d422d151a8082d6
+RQ1-P2-FG-10,RQ1,P2-FG,경비 배정,322,회,도착 후 배정 가정,harness/land-results/FG.json,local.counts.guards,7c2e56f91fd95a7e043db4d617f265b7f1ad360f6b9033331d422d151a8082d6
+RQ1-P2-FG-11,RQ1,P2-FG,명령,4362,개,의무 미충족을 포함한 연속 실행,harness/land-results/FG.json,local.counts.commands,7c2e56f91fd95a7e043db4d617f265b7f1ad360f6b9033331d422d151a8082d6
+RQ1-P2-FG-12,RQ1,P2-FG,난수 소비,4761,바이트,의무 미충족을 포함한 연속 실행,harness/land-results/FG.json,local.counts.bytes,7c2e56f91fd95a7e043db4d617f265b7f1ad360f6b9033331d422d151a8082d6
+RQ1-P2-FG-13,RQ1,P2-FG,채택한 난수,4674,바이트,의무 미충족을 포함한 연속 실행,harness/land-results/FG.json,local.counts.accepted,7c2e56f91fd95a7e043db4d617f265b7f1ad360f6b9033331d422d151a8082d6

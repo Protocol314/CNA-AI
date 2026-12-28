@@ -14,6 +14,8 @@
 
 설계와 규칙 판정 요약은 [P2-EL](../harness/land-results/EL.json)을 기준으로 한다. 이후 개발 단계는 [육상 이력](../harness/land-history.md)에서 확인한다.
 
+[개전 전투의 연속 실행](research/RQ1.md#p2-fg-개전-전투의-연속-실행)에서는 [P2-FG](../harness/land-results/FG.json)의 이동·배정·교전·포로 인계를 FA~FF의 단계별 기록과 비교했다.
+
 RQ1의 재현성 검증은 [BF-03](../harness/build-log.md#bf03-20261228), [P2-AC](../harness/build-log.md#ac-recursive-20261228), [P2-AD~EX](../harness/build-log.md#ad-ex-20261228), [P2-EY~FA](../harness/build-log.md#ey-fa-20261228) 순서로 읽는다. AD~EX에서 확인한 BF 호출 추적의 버전 차이는 보존했다. EY~FA에서는 세 단계의 최초 커밋과 FA 시점의 기록을 대조하고, 명령별 상태와 접경 관측을 독립적으로 재계산했다.
 
 `PARTIAL`은 제한된 표본에서 관측이 있다는 뜻이며 `NOT_RUN`은 해당 질문의 정식 실험 전이라는 뜻이다.

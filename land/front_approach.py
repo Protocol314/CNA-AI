@@ -255,6 +255,10 @@ def release(v,cp,*,expected):
     p=bind(v,expected=digest(v))
     require(canonical(cp.get("start"))==canonical(opening(p,expected=p["seal"])),"FA_REBIND")
     s=engine.restore(cp,expected=expected).state
+    return _receipt(p,s,expected)
+
+
+def _receipt(p,s,expected):
     require(s["status"]=="DUTY","FA_INCOMPLETE")
     r={k:p[k] for k in ("member","origin","manifest","assignment","size","cpa","strict",
                          "activated","supply")}

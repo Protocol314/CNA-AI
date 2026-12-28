@@ -129,6 +129,7 @@ _MODULES = (
     "front_losses",
     "front_guards",
     "front_sequence",
+    "front_operation",
 )
 
 

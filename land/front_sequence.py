@@ -136,13 +136,20 @@ def observe(s,actor):
 def _ledger(s):
     initial=s["post"]["start"]["plan"]["receipt"]["settlement"]
     final=s["settlement"]
-    a,b=initial["attack"],final["attack"]
-    require(a["after"]==b["before"] and a["spent"]==b["spent"] and not b["pending"]
-            and a["before"]==a["loss"]+b["loss"]+b["after"],"FF_BALANCE")
+    return _balance([(initial,_handoff(s["post"])),(final,s["handoff"])])
+
+
+def _balance(pairs):
+    """Conserve a single battalion across one or two completed assignments."""
+    require(len(pairs) in (1,2),"FF_COUNT")
+    a,b=pairs[0][0]["attack"],pairs[-1][0]["attack"]
+    require(not b["pending"] and (len(pairs)==1 or a["after"]==b["before"])
+            and a["spent"]==b["spent"] and a["member"]==b["member"]
+            and a["before"]==sum(x["attack"]["loss"] for x,_ in pairs)+b["after"],"FF_BALANCE")
     totals=dict(member=a["member"],before=a["before"],after=b["after"],captives=0,other=0,
                 spent=b["spent"],cohesion=b["cohesion"],shell=b["shell"],held=a["held"])
     sites={}
-    for r,guard in ((initial,_handoff(s["post"])),(final,s["handoff"])):
+    for r,guard in pairs:
         c=r["attack"]
         totals["captives"]+=c["captives"]
         totals["other"]+=c["other"]
@@ -159,7 +166,8 @@ def _ledger(s):
         sites[at]=dict(assigned=c["assigned"],remaining=c["assigned"]-c["loss"],
                        defense=d,field=left,guard=guard,contact=bool(b["after"] and r["contact"]),
                        engaged=bool(b["after"] and r["engaged"]))
-    require(len(sites)==2 and sum(row["remaining"] for row in sites.values())+a["held"]==b["after"]
+    require(len(sites)==len(pairs)
+            and sum(row["remaining"] for row in sites.values())+a["held"]==b["after"]
             and totals["captives"]+totals["other"]+totals["after"]==a["before"],"FF_SUM")
     return dict(attack=totals,sites=sites)
 
