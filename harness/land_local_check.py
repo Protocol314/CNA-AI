@@ -116,6 +116,7 @@ _MODULES = (
     "opening_ready",
     "opening_lift",
     "opening_roads",
+    "opening_march",
 )
 
 

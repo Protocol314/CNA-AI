@@ -1,0 +1,55 @@
+{
+  "added_tests": [
+    "tests_land.test_opening_march.Independent.test_already_has_empty_trucks",
+    "tests_land.test_opening_march.Independent.test_collapse",
+    "tests_land.test_opening_march.Independent.test_enemy_nearby_outside_window",
+    "tests_land.test_opening_march.Independent.test_enemy_on_same_distant_site",
+    "tests_land.test_opening_march.Independent.test_evidence_mismatch",
+    "tests_land.test_opening_march.Independent.test_follow_links",
+    "tests_land.test_opening_march.Independent.test_fractional_before_overrun",
+    "tests_land.test_opening_march.Independent.test_friendly_stops",
+    "tests_land.test_opening_march.Independent.test_limit_and_immediate_debit",
+    "tests_land.test_opening_march.Independent.test_no_double_count_on_return",
+    "tests_land.test_opening_march.Independent.test_no_information_for_opponent",
+    "tests_land.test_opening_march.Independent.test_no_tariff_injection",
+    "tests_land.test_opening_march.Independent.test_quiet_members",
+    "tests_land.test_opening_march.Independent.test_rebound_bad_stop",
+    "tests_land.test_opening_march.Independent.test_replay_and_tamper",
+    "tests_land.test_opening_march.Independent.test_stay",
+    "tests_land.test_opening_march.Independent.test_unchanged_original",
+    "tests_land.test_opening_march.Independent.test_weather"
+  ],
+  "files": {
+    "harness/land_local_check.py": "4241265ab307b308b7a2c215f7d174e69a7d910053a5812134474b4382109b0a",
+    "harness/land_opening_march.py": "58cc863a47d3697ab9ae2900b208d87ad31b9c2e8e7e95d0301efc1749999897",
+    "land/REVIEW.md": "1ee090e3804258f718e1c0b11a94422adf30c8dc75901cf504e13829624a1fae",
+    "land/engine.py": "d36bf92caf4a0e2a0d36087c92002a39f4b6d093653cf0c1e25f6cfa24ae5bba",
+    "land/opening_march.py": "e635cc5fc23c949f54289d940c5f89110d104cbd9d96b8ba47f1f1dc47d6d7d3",
+    "tests_land/test_opening_march.py": "70f3827a71450088f61d89098972a03f8b991afabf7fef4bb02989e94973415d"
+  },
+  "local": {
+    "activated": 0,
+    "anchor": "715a558371640404f316e3dfb760935f04204c2b4d71b3d97b0b66488d4e63f4",
+    "counts": {
+      "HELD": 8,
+      "NEGATIVE": 6,
+      "REACHED": 92,
+      "RETURN": 4,
+      "RETURN_STEPS": 52,
+      "STEPS": 264
+    },
+    "plans": 8,
+    "queries": 92,
+    "strict_grants": 0
+  },
+  "passing": 2575,
+  "previous": "436fd2c9ba10f4aaf609a4201d95c864a001fa4f023d78f243468cbe938ce900",
+  "refs": "§§6.2·8.11~25·8.3~5·9·59.2·60.41, AJ·DX·EL·EP~ES, ADR ET-01",
+  "result": "지정한 칸에 있던 독립 보병 한 개체를 16개 계획에서 대조했다. 빈 트럭이 따라오는 8건을 보류하고 나머지 8건을 번갈아 사용했다. 네 기상 조건에서 23개 목적지까지 총 92건 264구간을 이동·정지했다. 이 중 6건은 응집도가 낮아졌다. 별도 왕복 4건 52구간에서 한도 초과와 거절 시 상태 보존을 확인했다.",
+  "review": "모듈 누락과 합성 병종의 국가 불일치를 수정했다. 독립 검토의 합성 후보 851건과 행동점 검산이 일치했다. 구역 밖 적·아군 혼재, 정지 상태 누락·초과, 출발지의 부당 감면 반례 5건을 재현해 전 배치 재검산을 추가했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-ET",
+  "strict": "BLOCKED",
+  "title": "개전 독립 보병의 이동·정지와 응집도 정산",
+  "unresolved": "실제 배치와 능력치를 사용한 조건별 이동 표본이다. 예비·교전·주도권·기상 발생과 다른 부대의 행동, 응집도 초과분의 분수 처리, 보급·항공 및 정식 판정은 UNRESOLVED다."
+}
