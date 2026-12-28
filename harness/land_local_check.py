@@ -125,6 +125,7 @@ _MODULES = (
     "opening_contacts",
     "front_approach",
     "front_commitment",
+    "front_outcome",
 )
 
 
