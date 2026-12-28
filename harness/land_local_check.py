@@ -120,6 +120,7 @@ _MODULES = (
     "short_entries",
     "short_placement",
     "short_column",
+    "short_objectives",
 )
 
 
