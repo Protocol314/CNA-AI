@@ -12,7 +12,7 @@
 | [RQ4](research/RQ4.md) | 조기 종료와 최소성 | NOT_RUN | P7~P8 | G6·G7 |
 | [RQ5](research/RQ5.md) | 시간 가속과 병목 | NOT_RUN | P6~P9 | G5·G8·G9 |
 
-연구 요약의 기준점은 [P2-EL](../harness/land-results/EL.json)다. 이후 작업은 [육상 이력](../harness/land-history.md)에서 확인한다. `PARTIAL`은 제한된 표본에서 관측이 있다는 뜻이며 `NOT_RUN`은 해당 질문의 정식 실험 전이라는 뜻이다.
+설계와 규칙 판정 요약의 기준점은 [P2-EL](../harness/land-results/EL.json)이다. RQ1에는 [보관소 이관 후 회귀 검증](../harness/build-log.md#bf03-20261228)을 추가했다. 이후 개발 단계는 [육상 이력](../harness/land-history.md)에서 확인한다. `PARTIAL`은 제한된 표본에서 관측이 있다는 뜻이며 `NOT_RUN`은 해당 질문의 정식 실험 전이라는 뜻이다.
 
 ## 검증 자료를 읽는 순서
 
@@ -23,6 +23,7 @@
 | [P1-R1~R13](../archive/p1/README.md) | 원본 표본과 판정 이력 | [R13 심사](../archive/p1/p1-r13/README.md) 당시 개발 표본은 통과했고 원본 확정은 부분 판정이었다. |
 | [P2-A~AC](../archive/p2/README.md) | 초기 육상 실험 | [공개 시험](../harness/build-log.md#public-tests)과 로컬 회귀 모집단을 따로 센다. |
 | [P2-AD 이후](../harness/land-history.md) | 육상 통합 및 단계별 검증 | 단계 JSON의 `passing`은 누적치다. 단계 간 합산을 피한다. |
+| [BF-03 재검증](../harness/regression/BF-03-20261228.json) | P1·P2-A~AC 44개 묶음의 1,778건 재실행 | 기존 시험의 재현 결과다. 신규 시험 수에 더하지 않는다. |
 
 ## 설계 명세
 

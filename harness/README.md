@@ -10,6 +10,7 @@
 | P1 | [합성 코어와 원본 표본](../archive/p1/README.md) | [결과](p1/r13-2026-12-15/result.json) · [검토](reviews/P1-QA-015.md) |
 | P2-A~AC | [이전 모듈](../archive/p2/README.md) · [개발 기록](build-log.md) | [AC 결과](p2/ac-2026-12-17/result.json) |
 | P2-AD 이후 | [단계별 이력](land-history.md) · [심사 기준](../land/GATE.md) | [단계 JSON](land-results/) · [검토](../land/REVIEW.md) |
+| BF-03 재검증 | [보관소 이관 후 회귀 검증](build-log.md#bf03-20261228) | [공개 집계](regression/BF-03-20261228.json) · [기준 기록](land-results/BF.json) |
 
 ## 수치 확인
 

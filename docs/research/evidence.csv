@@ -18,3 +18,17 @@ RQ1-P2-EL-04,RQ1,P2-EL,불일치,11,쌍,도엽 간 거리 대조,harness/land-re
 RQ1-P2-EK-01,RQ1,P2-EK,전체,3168,개,손상 단계와 주사위 조합,harness/land-results/EK.json,local.paths,2275455e1156cccb28029f03aa2ebf7cc580237172cf08cc3352f5890fed07c8
 RQ1-P2-EK-02,RQ1,P2-EK,판정 불일치,484,개,손상 단계와 주사위 조합,harness/land-results/EK.json,local.different,2275455e1156cccb28029f03aa2ebf7cc580237172cf08cc3352f5890fed07c8
 RQ1-P2-EK-03,RQ1,P2-EK,무손상,792,개,손상 단계와 주사위 조합,harness/land-results/EK.json,local.clean,2275455e1156cccb28029f03aa2ebf7cc580237172cf08cc3352f5890fed07c8
+RQ1-P2-BF-20261228-01,RQ1,P2-BF,재실행 묶음,44,개,보관소 이관 후 9개 구간 회귀,harness/regression/BF-03-20261228.json,total.suites,2ff85f6bda8e4b14eb1a20a299fbe8219d6b64ad81da33a03f3def40be2dac30
+RQ1-P2-BF-20261228-02,RQ1,P2-BF,통과 시험,1778,건,보관소 이관 후 9개 구간 회귀,harness/regression/BF-03-20261228.json,total.passed,2ff85f6bda8e4b14eb1a20a299fbe8219d6b64ad81da33a03f3def40be2dac30
+RQ1-P2-BF-20261228-03,RQ1,P2-BF,P1 통과 시험,501,건,보관소 이관 후 9개 구간 회귀,harness/regression/BF-03-20261228.json,p1.passed,2ff85f6bda8e4b14eb1a20a299fbe8219d6b64ad81da33a03f3def40be2dac30
+RQ1-P2-BF-20261228-04,RQ1,P2-BF,P2-A~AC 통과 시험,1277,건,보관소 이관 후 9개 구간 회귀,harness/regression/BF-03-20261228.json,p2.passed,2ff85f6bda8e4b14eb1a20a299fbe8219d6b64ad81da33a03f3def40be2dac30
+RQ1-P2-BF-20261228-05,RQ1,P2-BF,실패,0,건,보관소 이관 후 9개 구간 회귀,harness/regression/BF-03-20261228.json,total.failed,2ff85f6bda8e4b14eb1a20a299fbe8219d6b64ad81da33a03f3def40be2dac30
+RQ1-P2-BF-20261228-06,RQ1,P2-BF,건너뛴 시험,0,건,보관소 이관 후 9개 구간 회귀,harness/regression/BF-03-20261228.json,total.skipped,2ff85f6bda8e4b14eb1a20a299fbe8219d6b64ad81da33a03f3def40be2dac30
+RQ1-P2-BF-20261228-07,RQ1,P2-BF,기준 기록과 일치한 묶음,44,개,보관소 이관 후 9개 구간 회귀,harness/regression/BF-03-20261228.json,checks.matched_suite_records,2ff85f6bda8e4b14eb1a20a299fbe8219d6b64ad81da33a03f3def40be2dac30
+RQ1-P2-BF-20261228-08,RQ1,P2-BF,체크섬 대조 항목,485,개,보관소 이관 후 9개 구간 회귀,harness/regression/BF-03-20261228.json,checks.checksum_entries,2ff85f6bda8e4b14eb1a20a299fbe8219d6b64ad81da33a03f3def40be2dac30
+RQ1-P2-BF-20261228-09,RQ1,P2-BF,체크섬 대상 고유 파일,482,개,보관소 이관 후 9개 구간 회귀,harness/regression/BF-03-20261228.json,checks.unique_files,2ff85f6bda8e4b14eb1a20a299fbe8219d6b64ad81da33a03f3def40be2dac30
+RQ1-P2-BF-20261228-10,RQ1,P2-BF,체크섬 불일치,0,건,보관소 이관 후 9개 구간 회귀,harness/regression/BF-03-20261228.json,checks.checksum_mismatches,2ff85f6bda8e4b14eb1a20a299fbe8219d6b64ad81da33a03f3def40be2dac30
+RQ1-P2-BF-20261228-11,RQ1,P2-BF,실행 전후 대조한 이력 파일,6065,개,보관소 이관 후 9개 구간 회귀,harness/regression/BF-03-20261228.json,checks.history_files,2ff85f6bda8e4b14eb1a20a299fbe8219d6b64ad81da33a03f3def40be2dac30
+RQ1-P2-BF-20261228-12,RQ1,P2-BF,변경된 이력 파일,0,개,보관소 이관 후 9개 구간 회귀,harness/regression/BF-03-20261228.json,checks.changed_history_files,2ff85f6bda8e4b14eb1a20a299fbe8219d6b64ad81da33a03f3def40be2dac30
+RQ1-P2-BF-20261228-13,RQ1,P2-BF,기존 결과 파일 변경,0,개,보관소 이관 후 9개 구간 회귀,harness/regression/BF-03-20261228.json,checks.changed_baseline_records,2ff85f6bda8e4b14eb1a20a299fbe8219d6b64ad81da33a03f3def40be2dac30
+RQ1-P2-BF-20261228-14,RQ1,P2-BF,묶음별 경과 시간 합계,1856.78,초,보관소 이관 후 9개 구간 회귀,harness/regression/BF-03-20261228.json,total.elapsed_seconds_sum,2ff85f6bda8e4b14eb1a20a299fbe8219d6b64ad81da33a03f3def40be2dac30

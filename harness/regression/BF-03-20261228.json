@@ -1,0 +1,93 @@
+{
+  "stage": "P2-BF",
+  "run_id": "BF-03-20261228",
+  "date_kst": "2026-12-28",
+  "study": "RQ1",
+  "scope": "P1 and P2-A..AC regression after archive relocation",
+  "access": "PRIVATE_RUN_PUBLIC_SUMMARY",
+  "result": "PASS",
+  "layout_commit": "49daea3797d7cb96fd6aee1c388d011d52644cb9",
+  "baseline": "harness/land-results/BF.json",
+  "python": "3.14.0",
+  "execution": "serial, one fresh interpreter per suite",
+  "batches": [
+    {
+      "range": "P1",
+      "suites": 15,
+      "passed": 501
+    },
+    {
+      "range": "P2-A..G",
+      "suites": 7,
+      "passed": 365
+    },
+    {
+      "range": "P2-H..K",
+      "suites": 4,
+      "passed": 208
+    },
+    {
+      "range": "P2-L..N",
+      "suites": 3,
+      "passed": 154
+    },
+    {
+      "range": "P2-O..P",
+      "suites": 2,
+      "passed": 64
+    },
+    {
+      "range": "P2-Q..R",
+      "suites": 2,
+      "passed": 63
+    },
+    {
+      "range": "P2-S..W",
+      "suites": 5,
+      "passed": 160
+    },
+    {
+      "range": "P2-X..Z",
+      "suites": 3,
+      "passed": 123
+    },
+    {
+      "range": "P2-AA..AC",
+      "suites": 3,
+      "passed": 140
+    }
+  ],
+  "p1": {
+    "suites": 15,
+    "passed": 501
+  },
+  "p2": {
+    "suites": 29,
+    "passed": 1277
+  },
+  "total": {
+    "suites": 44,
+    "passed": 1778,
+    "failed": 0,
+    "skipped": 0,
+    "elapsed_seconds_sum": 1856.78
+  },
+  "checks": {
+    "matched_suite_records": 44,
+    "baseline_digest_match": true,
+    "manifests": 44,
+    "checksum_entries": 485,
+    "unique_files": 482,
+    "checksum_mismatches": 0,
+    "history_files": 6065,
+    "changed_history_files": 0,
+    "changed_baseline_records": 0,
+    "registry_match": true,
+    "registry": {
+      "indexed": 982,
+      "groups": 305,
+      "modules": 212,
+      "tests": 1240
+    }
+  }
+}
