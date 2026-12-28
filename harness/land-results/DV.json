@@ -1,0 +1,64 @@
+{
+  "added_tests": [
+    "tests_land.test_site_limits.Sites.test_bad_reference",
+    "tests_land.test_site_limits.Sites.test_box_grammar_shared_with_opening",
+    "tests_land.test_site_limits.Sites.test_box_spoof",
+    "tests_land.test_site_limits.Sites.test_coast_still_requires_verified_terrain",
+    "tests_land.test_site_limits.Sites.test_conflicting_assignment",
+    "tests_land.test_site_limits.Sites.test_conflicting_field_does_not_erase_other_results",
+    "tests_land.test_site_limits.Sites.test_different_ground_results_retained",
+    "tests_land.test_site_limits.Sites.test_duplicate_readings",
+    "tests_land.test_site_limits.Sites.test_explicit_city_and_ground",
+    "tests_land.test_site_limits.Sites.test_invalid_terrain_or_flags",
+    "tests_land.test_site_limits.Sites.test_menu_set_exact",
+    "tests_land.test_site_limits.Sites.test_no_approval_and_pin",
+    "tests_land.test_site_limits.Sites.test_offboard_is_explicit",
+    "tests_land.test_site_limits.Sites.test_one_unknown_ground_is_not_a_bound",
+    "tests_land.test_site_limits.Sites.test_reader_must_cover_the_whole_map_only",
+    "tests_land.test_site_limits.Sites.test_same_limit_not_terrain_consensus",
+    "tests_land.test_site_limits.Sites.test_scale",
+    "tests_land.test_site_limits.Sites.test_separate_air_and_ground",
+    "tests_land.test_site_limits.Sites.test_unread_cannot_grant_a_slot"
+  ],
+  "files": {
+    "harness/land_local_check.py": "40daf38a3428af839f2d5f41c753460bbce0eccfcc3c3ed590495797ba01d909",
+    "harness/land_site_limits.py": "4eacdeb1f595ced785f733dd22ff8099ed9c2c585137a926a1e60201f949ef8d",
+    "land/REVIEW.md": "02ee9b498b448e8f132acb1c71e2f58d1c342b7d7eb6470f7017527c494595d3",
+    "land/site_limits.py": "544e748dab17f2b524d3b3651c77f1a40a2203dd5df4f59269811264b348192a",
+    "tests_land/test_site_limits.py": "2736f283bd467c42d94073e2caeb658d82aaa96b287c0d4eb05dcf454122e467"
+  },
+  "local": {
+    "activated": 0,
+    "anchor": "24738aacf75e590b96e71b227f6fd1577700f31b247fd2c9582cc4fcbe8538e3",
+    "facilities": {
+      "AIRFIELD": 8,
+      "ALIGHTING": 1,
+      "NONE": 60,
+      "STRIP": 8
+    },
+    "garrison": 11,
+    "map_types": {
+      "BOX": 2,
+      "CITY": 11,
+      "COMMON": 39,
+      "DESERT": 15,
+      "SALT": 12
+    },
+    "menus": 285,
+    "occupied": 43,
+    "pending": 0,
+    "sites": 79,
+    "strict_grants": 0,
+    "visits": 440
+  },
+  "passing": 2064,
+  "previous": "b2260c7941cdeed24fef8fda43def0f8961de9b3f508f57ce187c8a3651c8558",
+  "refs": "§§8.35~8.37·8.87·9.12~9.32·59.2·60.31·60.41, AH·BH·BK·DU",
+  "result": "실물 후보 285개의 위치 메뉴에서 지도 안 77칸과 지도 밖 2곳을 대조했다. 대도시 11칸, 사막 15칸, 염습지 12칸과 같은 정지 한도의 기타 39칸이다. 수비대 지정 지점 11곳과 시나리오상 비행장 8곳·착륙장 8곳·비행정 착수 구역 1곳을 분리했다. 네 안의 대표 표식 위치 440건은 총 43곳이다.",
+  "review": "처음 모듈이 없었다. 독립 검토에서 속성 11,664건·좌표 13,392건과 입력 변형·누락·중복을 대조했다. 지도 밖 이름의 수용 문법이 14개 중 10개에서 달라 BK와 같은 판독기로 통일했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-DV",
+  "strict": "BLOCKED",
+  "title": "개전 후보 위치별 정지 한도와 지도 지점표의 독립 대조",
+  "unresolved": "시나리오의 최초 지정과 시설 가동·전투 손실은 구별한다. 수비대 열과 실제 지정의 충돌 1곳, 영점 부대와 차량 진입, 일부 지역 후보만 사용한 제약, 배속·공석 및 정식 배치는 별도로 처리한다."
+}

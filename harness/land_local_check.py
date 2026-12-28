@@ -92,6 +92,7 @@ _MODULES = (
     "formation_chart",
     "extra_attachments",
     "opening_grades",
+    "site_limits",
 )
 
 
