@@ -90,6 +90,7 @@ _MODULES = (
     "counter_sizes",
     "opening_links",
     "formation_chart",
+    "extra_attachments",
 )
 
 

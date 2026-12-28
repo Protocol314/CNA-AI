@@ -1,0 +1,74 @@
+{
+  "added_tests": [
+    "tests_land.test_extra_attachments.Extra.test_artillery_only",
+    "tests_land.test_extra_attachments.Extra.test_attached_brigade_is_separate",
+    "tests_land.test_extra_attachments.Extra.test_attached_elsewhere",
+    "tests_land.test_extra_attachments.Extra.test_bad_ledger",
+    "tests_land.test_extra_attachments.Extra.test_bad_slots_even_when_inactive",
+    "tests_land.test_extra_attachments.Extra.test_battalion_receives_individual_company",
+    "tests_land.test_extra_attachments.Extra.test_boundary_data",
+    "tests_land.test_extra_attachments.Extra.test_cannot_retarget_sealed_replacement",
+    "tests_land.test_extra_attachments.Extra.test_company_bonus_does_not_remove_restriction",
+    "tests_land.test_extra_attachments.Extra.test_detaching_lower_host",
+    "tests_land.test_extra_attachments.Extra.test_invalid_table",
+    "tests_land.test_extra_attachments.Extra.test_locality_and_rank",
+    "tests_land.test_extra_attachments.Extra.test_no_battalion_vacancy_without_eligible_regular_slots",
+    "tests_land.test_extra_attachments.Extra.test_no_cross_option_pooling",
+    "tests_land.test_extra_attachments.Extra.test_no_orphan_waivers",
+    "tests_land.test_extra_attachments.Extra.test_no_unverified_battalion_assignments",
+    "tests_land.test_extra_attachments.Extra.test_order_of_arrival_proof_may_bind_company_to_battalion",
+    "tests_land.test_extra_attachments.Extra.test_pinned_roster_not_modified",
+    "tests_land.test_extra_attachments.Extra.test_replacement_cannot_be_remote_or_assigned",
+    "tests_land.test_extra_attachments.Extra.test_replacement_excludes_subtree_but_not_local_test",
+    "tests_land.test_extra_attachments.Extra.test_replacement_receipt",
+    "tests_land.test_extra_attachments.Extra.test_single_counter_brigade_cannot_hide_units",
+    "tests_land.test_extra_attachments.Extra.test_specific_dates",
+    "tests_land.test_extra_attachments.Extra.test_total_boundary_with_companies",
+    "tests_land.test_extra_attachments.Extra.test_tree",
+    "tests_land.test_extra_attachments.Extra.test_two_type_readings_kept",
+    "tests_land.test_extra_attachments.Extra.test_unknown_class_or_shell",
+    "tests_land.test_extra_attachments.Extra.test_unrated_host_has_no_default"
+  ],
+  "files": {
+    "harness/land_extra_attachments.py": "cd1e70bef7cbd63a679d7266219987409cc04c756add1e748ed89f8074ef3f50",
+    "harness/land_local_check.py": "63fa4c6b0bf4c6e93faa1edbebc06961fe56d0dd4c1ba97aa56a602f60f2a0de",
+    "land/REVIEW.md": "fa1ec1456112000bfa2d2714cd30e233b804b16344e717b06a36f542e66ec854",
+    "land/extra_attachments.py": "e71a05fbfb06af0baa3047919b3fb78bd5a1d50ad7dc75f88f18bc72cb86293b",
+    "tests_land/test_extra_attachments.py": "7ca36d930cd1954516e2e06bee3af845ea1afc8d8d6bbb0514dcfee6ff6a27dc"
+  },
+  "local": {
+    "activated": 0,
+    "anchor": "1c8c7883adeef5634d1687373aa9d39d7dde0967310b78077f37583e9baf16e0",
+    "branches": 4,
+    "opening": {
+      "active": 6,
+      "before": "FIT",
+      "full": "FIT",
+      "members": 8,
+      "split": "OVER",
+      "totals": {
+        "FIT": 51,
+        "UNRATED": 1
+      },
+      "waived": "FIT"
+    },
+    "results": {
+      "DISPUTED": 460,
+      "FIT": 3554,
+      "OVER": 14706
+    },
+    "rows": 20,
+    "strict_grants": 0,
+    "trials": 18720
+  },
+  "passing": 2019,
+  "previous": "1645f036cc6b2bb9f70537b170468a0567a23c0f6f948a63d58b0c42533871c2",
+  "refs": "§§19.3~19.5·19.72~19.73, 정오표 p2, AO·BN·CL·DE·DR·DS",
+  "result": "공통표 20행에서 18,720건을 대조했다. 가정 공통 적합 3,554건, 공통 초과 14,706건, 중대 환산에 따라 달라진 460건이다. 초기 4안 모두 6개 본부의 추가 배속은 8건으로 일치했다. 파견 일부를 본대에 둔 구조에서 본부 52개 중 51개는 추가 한도 이내이고 1개는 예하의 전력이 불확실하다.",
+  "review": "첫 모듈 누락 후 독립 합성 검산 4,944건과 추가 반례로 통합 표식의 본부 오인, 하급 대대에 대한 무근거 소속, 영수증 대상 바꾸기와 예외 근거 검사를 보강했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-DT",
+  "strict": "BLOCKED",
+  "title": "시기별 추가 배속·중대 한도와 하위 본부 합산",
+  "unresolved": "미확인 예하를 정상 전력으로 두면 특수 본부는 추가 한도 안이다. 파견 중대를 전차 병종 제한에 넣는 안은 초과, 병종 제한을 대대에 한정한 안은 적합이다. 실제 전력 분할·원문 충돌, 특수 본부의 시점·전투단 별도 한도와 비용 승인은 유지 보류한다."
+}
