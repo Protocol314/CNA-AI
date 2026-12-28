@@ -126,6 +126,7 @@ _MODULES = (
     "front_approach",
     "front_commitment",
     "front_outcome",
+    "front_losses",
 )
 
 

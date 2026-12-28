@@ -56,6 +56,7 @@ from . import short_training
 from . import front_approach
 from . import front_commitment
 from . import front_outcome
+from . import front_losses
 from .kernel import Session, canonical, digest, replay, require, token
 
 _COMPONENTS = (calendar, column, convoys, custody, deployment, encounter, fleet, initial,
@@ -66,6 +67,7 @@ _LINKED = (operations, recommission, campaign, short_game)
 _REGISTRY = MappingProxyType({x.name:x for x in _COMPONENTS+_LINKED})
 require(len(_REGISTRY) == len(_COMPONENTS)+len(_LINKED), "DUPLICATE_COMPONENT")
 _REVIEW_GROUP = (
+    front_losses,
     front_outcome,
     front_commitment,
     front_approach,
@@ -246,6 +248,8 @@ class Engine:
             return Disposition("FRONT_COMMITMENT_REVIEW",self.state["status"])
         if self._domain is front_outcome:
             return Disposition("FRONT_OUTCOME_REVIEW",self.state["phase"])
+        if self._domain is front_losses:
+            return Disposition("FRONT_LOSSES_REVIEW",self.state["phase"])
         return assess(self._domain.name,self.state)
 
     def observe(self, actor):
