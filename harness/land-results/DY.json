@@ -1,0 +1,115 @@
+{
+  "added_tests": [
+    "tests_land.test_first_line.FirstLine.test_actual_multiple_sites_share_one_pool",
+    "tests_land.test_first_line.FirstLine.test_block_does_not_disable_opposite_side",
+    "tests_land.test_first_line.FirstLine.test_bounds_and_pin",
+    "tests_land.test_first_line.FirstLine.test_cross_side_submission_commutes",
+    "tests_land.test_first_line.FirstLine.test_explicit_empty_has_no_amount",
+    "tests_land.test_first_line.FirstLine.test_forged_record_and_replay",
+    "tests_land.test_first_line.FirstLine.test_handoff_requires_verified_checkpoint",
+    "tests_land.test_first_line.FirstLine.test_held_before_overflow_or_forged_review",
+    "tests_land.test_first_line.FirstLine.test_initial_or_forged_continuation",
+    "tests_land.test_first_line.FirstLine.test_invalid_history_or_seal",
+    "tests_land.test_first_line.FirstLine.test_large_unusual_totals_keep_a_finite_menu",
+    "tests_land.test_first_line.FirstLine.test_malformed_resealed_card",
+    "tests_land.test_first_line.FirstLine.test_missing_eligible_recipient",
+    "tests_land.test_first_line.FirstLine.test_nominal_parent_cannot_take_trucks",
+    "tests_land.test_first_line.FirstLine.test_nonhistorical",
+    "tests_land.test_first_line.FirstLine.test_only_private_side",
+    "tests_land.test_first_line.FirstLine.test_ordered_by_side_and_class",
+    "tests_land.test_first_line.FirstLine.test_physical_or_row_mismatch",
+    "tests_land.test_first_line.FirstLine.test_recipient_and_controller",
+    "tests_land.test_first_line.FirstLine.test_unknown_new_input",
+    "tests_land.test_first_line.FirstLine.test_unlisted_is_not_a_grant",
+    "tests_land.test_first_line.FirstLine.test_wrong_site_or_overspend_atomic"
+  ],
+  "files": {
+    "harness/land_first_line.py": "a89cf2fc99789ee81f78f2af94531d7280af322f7b427d1608cb88daaa44ee8c",
+    "harness/land_local_check.py": "5533fb07a557a78a2f5a34874d976d249c49ac2d72395c62169edba2de68ece2",
+    "land/REVIEW.md": "adaebd578cc05316816effebb27b742b616a958d775e899e060b70d2e24163ed",
+    "land/engine.py": "996905bf6eef503e61d8104159f4395a78a13dbff77840e16b90ea7534f6f741",
+    "land/first_line.py": "cc45b1f858992cad63b85b8a62d0bb011e0caf8634acb4b3e1e602f71f8dabb1",
+    "tests_land/test_first_line.py": "1d08fde7c2fea16f156df4a131836c8ed42cbfef0440f0bd2afedcaf680beed2"
+  },
+  "local": {
+    "activated": 0,
+    "anchor": "1579c7c090f4e12ac78284c958f389fc7ed49248d1ffc1291e25dde4d01df9c5",
+    "layouts": {
+      "0A": {
+        "controllers": [
+          25,
+          32
+        ],
+        "held": 1,
+        "orders": [
+          47,
+          90
+        ],
+        "recipients": [
+          25,
+          46
+        ]
+      },
+      "0B": {
+        "controllers": [
+          25,
+          31
+        ],
+        "held": 1,
+        "orders": [
+          47,
+          90
+        ],
+        "recipients": [
+          25,
+          46
+        ]
+      },
+      "1A": {
+        "controllers": [
+          25,
+          32
+        ],
+        "held": 1,
+        "orders": [
+          47,
+          90
+        ],
+        "recipients": [
+          25,
+          46
+        ]
+      },
+      "1B": {
+        "controllers": [
+          25,
+          31
+        ],
+        "held": 1,
+        "orders": [
+          47,
+          90
+        ],
+        "recipients": [
+          25,
+          46
+        ]
+      }
+    },
+    "lines": 41,
+    "marked": 25,
+    "orders": 548,
+    "strict_grants": 0,
+    "trials": 8
+  },
+  "passing": 2131,
+  "previous": "4233daa3698f70f1892eb92d0b733214990b9f547535694a8a7b32dcbe1d40e1",
+  "refs": "§§8.91~8.99·9.29·59.2·59.41~59.45·60.31·60.41·64.3, BA·BK·DX",
+  "result": "41개 배치 행을 독립 판독해 수량이 표시된 25행과 미표기 16행을 대조했다. 네 배치안에서 일괄·분할 8회, 548개 명령의 분배·잔량·수령처·최상위 통제 부대와 중간 해시를 독립 검산했다. 분할하면 수령처 46개에 대해 관리자는 이력에 따라 31개 또는 32개다.",
+  "review": "최초 모듈 부재를 확인했다. 독립 시험에서 분할 80경로·합계 26건·위치 16건·수량 거절 24건·재생 변조 8건을 대조했다. 상대 명령까지 막힌 경우, 큰 입력의 과다 열거, 불완전 카드와 검증되지 않은 인계를 재현해 수정했다. 이전 심사 기록의 조사 오기도 바로잡았다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-DY",
+  "strict": "BLOCKED",
+  "title": "개전 1선 트럭 배정과 계층별 관리 부대 검증",
+  "unresolved": "후보 자격을 사용했다. 보류 표식을 제외하면 매 안에서 한 행의 수령처가 없어 인계를 차단한다. 실제 수송력·적재·연료·수리 상태, 보급분과 항공분의 배정은 여기서 승인하지 않는다."
+}

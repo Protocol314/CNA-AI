@@ -95,6 +95,7 @@ _MODULES = (
     "site_limits",
     "opening_stacks",
     "deployment_search",
+    "first_line",
 )
 
 
