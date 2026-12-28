@@ -102,6 +102,7 @@ _MODULES = (
     "subunit_arrivals",
     "counter_exchanges",
     "artillery_refit",
+    "muster_calendar",
 )
 
 

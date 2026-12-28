@@ -1,0 +1,87 @@
+{
+  "added_tests": [
+    "tests_land.test_muster_calendar.Census.test_all_local_can_stay_pending",
+    "tests_land.test_muster_calendar.Census.test_bad_reference",
+    "tests_land.test_muster_calendar.Census.test_begin_always_open",
+    "tests_land.test_muster_calendar.Census.test_each_day_once",
+    "tests_land.test_muster_calendar.Census.test_event_order",
+    "tests_land.test_muster_calendar.Census.test_filters",
+    "tests_land.test_muster_calendar.Census.test_first_date_and_side",
+    "tests_land.test_muster_calendar.Census.test_frozen_holds",
+    "tests_land.test_muster_calendar.Census.test_identifiers_do_not_double_as_evidence",
+    "tests_land.test_muster_calendar.Census.test_last_entry",
+    "tests_land.test_muster_calendar.Census.test_local_hypothesis",
+    "tests_land.test_muster_calendar.Census.test_manifest_and_copy",
+    "tests_land.test_muster_calendar.Census.test_markers_are_not_entries",
+    "tests_land.test_muster_calendar.Census.test_member_twice",
+    "tests_land.test_muster_calendar.Census.test_missing",
+    "tests_land.test_muster_calendar.Census.test_parent_set_and_owner",
+    "tests_land.test_muster_calendar.Census.test_physical_collision",
+    "tests_land.test_muster_calendar.Census.test_population",
+    "tests_land.test_muster_calendar.Census.test_swaps_conserve_headcount",
+    "tests_land.test_muster_calendar.Census.test_table_must_belong_to_the_side",
+    "tests_land.test_muster_calendar.Census.test_two_orders"
+  ],
+  "files": {
+    "harness/land_local_check.py": "ba62522f605b953f6ff2384f033d6a65407952b0862dac886aa980ed1129b113",
+    "harness/land_muster_calendar.py": "8c69612ad65a5fbc237c523b9549d4155ebbf692093ab9f08d91281dc207b182",
+    "land/REVIEW.md": "8bcd958e4ae4ababcca721c4a618efafe7abce727e9304059367bd02c169c4fd",
+    "land/muster_calendar.py": "79ffcfa6456255cb296baeacd91e1400a1b7e00beaa5a7fe29afbc0a5a343527",
+    "tests_land/test_muster_calendar.py": "723982aa0fcf10e7c3b435e5aa1893b1b0cd670af1c0ed682a739d2753635015"
+  },
+  "local": {
+    "activated": 0,
+    "anchor": "c908b3f2182e795aa931451be6533efd05a4b06c2e42751bd94476bba02f232f",
+    "basis": {
+      "EXCLUDED": 1,
+      "IDENTITY": 1,
+      "LATER": 2,
+      "LOCAL": 2,
+      "MEMBER": 118,
+      "NAMED": 335,
+      "NO_ORDER": 2,
+      "PARENT": 257,
+      "SET": 4,
+      "START": 285
+    },
+    "events": {
+      "initial": 82,
+      "scheduled": 367
+    },
+    "identities": 1007,
+    "markers": 1,
+    "orders": 366,
+    "outside": 1,
+    "pieces": 1014,
+    "policies": {
+      "AGREE": {
+        "after": 714,
+        "nonempty": 182,
+        "pending": 8,
+        "ready": 999
+      },
+      "LOCAL": {
+        "after": 716,
+        "nonempty": 182,
+        "pending": 6,
+        "ready": 1001
+      }
+    },
+    "previous": 2,
+    "rows": 1013,
+    "strict_grants": 0,
+    "swaps": 4,
+    "unmarked": 5,
+    "windows": 666
+  },
+  "passing": 2295,
+  "previous": "d516036948cb8478241f7a728fb142a4169e0b5993dfff3b21433e9cd9d81346",
+  "refs": "§§4.42~4.45·19·20.11~14·59.2·60.31·60.41, AX·BL·DX·DZ·EA~EE",
+  "result": "개전 82개와 후속 도착 사건 367개, 실물 1,014개를 대조했다. 육상 부대 ID 1,007개 중 일반안의 첫 등장은 개전 285개·후속 714개, 현지 대응을 포함한 안은 후속 716개다. 333개 작전 단계에서 두 명단 모두 중복 누적이 없었다.",
+  "review": "독립 검토와 자체 검사에서 실물 ID가 상급 편성으로 재사용되는 등 식별자 충돌을 재현해 진영별 명부와 대조했다. 보류만 있는 명단은 0건으로 유지했다. 기존 사건 2개는 철수 선행 근거만 보존했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-EF",
+  "strict": "BLOCKED",
+  "title": "개전과 후속 증원의 고유 개체 원장",
+  "unresolved": "현지 대응 2개 외에 실물 충돌 1개와 첫 도착 미확인 5개가 남는다. 실물 없는 특수 사건 5개는 따로 남겼다. 첫 등장은 실전 잔류·생존·보급을 보증하지 않는다."
+}
