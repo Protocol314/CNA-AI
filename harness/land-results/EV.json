@@ -1,0 +1,59 @@
+{
+  "added_tests": [
+    "tests_land.test_short_placement.Placement.test_budget_does_not_certify_exhaustion",
+    "tests_land.test_short_placement.Placement.test_clock_and_demand",
+    "tests_land.test_short_placement.Placement.test_earlier_hq_and_wrong_rank",
+    "tests_land.test_short_placement.Placement.test_history_and_receipt",
+    "tests_land.test_short_placement.Placement.test_independent_product",
+    "tests_land.test_short_placement.Placement.test_missing_duplicate_or_premature",
+    "tests_land.test_short_placement.Placement.test_mixed_populations",
+    "tests_land.test_short_placement.Placement.test_nonland_identity_across_waves",
+    "tests_land.test_short_placement.Placement.test_prior_and_date",
+    "tests_land.test_short_placement.Placement.test_prior_wave_assignment_does_not_attach",
+    "tests_land.test_short_placement.Placement.test_reduced_load_changes_room",
+    "tests_land.test_short_placement.Placement.test_result_is_private_copy",
+    "tests_land.test_short_placement.Placement.test_schema_pins",
+    "tests_land.test_short_placement.Placement.test_separation_or_hold",
+    "tests_land.test_short_placement.Placement.test_single_hq_no_weight_and_no_double_count",
+    "tests_land.test_short_placement.Placement.test_unknown_directive_cannot_become_a_parent",
+    "tests_land.test_short_placement.Placement.test_wrong_city_and_enemy"
+  ],
+  "files": {
+    "harness/land_local_check.py": "bdb364c1f4ecf3a80978a778c492dcb5b0a54f6b9958a57f82776b21e19f65ff",
+    "harness/land_short_placement.py": "1cd420c7a3492a650784816dbd8076b117d47ffb396915d87ed704afc60f2295",
+    "land/REVIEW.md": "9098d2ada80d61008e1759785e0910f4d671b7afd381936e49410b7cdd328b8f",
+    "land/short_placement.py": "8317b802dedec6892fdb66dbadffba33bb3b55f0ad621b9c33f0487336ddace5",
+    "tests_land/test_short_placement.py": "7afa37d1208a6b6e3b41b37ae6ccc60db43e33034d96d83d687437c2a8261747"
+  },
+  "local": {
+    "activated": 0,
+    "anchor": "65f79aefd66e73b53262953a568d5ac394b6519582da9168f55eba6c328a1249",
+    "cases": 16,
+    "direct": 18,
+    "held": 1,
+    "members": 21,
+    "policies": {
+      "JOIN": [
+        22644,
+        157344
+      ],
+      "SEPARATE": [
+        11664,
+        81396
+      ]
+    },
+    "profiles": 2,
+    "sites": 5,
+    "strict_grants": 0
+  },
+  "passing": 2606,
+  "previous": "e69a4298c4f9e3dd03605aeaf3ce008537af7dc7ff4ab1a28d0a11057a61663a",
+  "refs": "§§4.25·4.42·9.12·9.25~29·19.11~14·20.11~14·60.47, 영연방표 pp3~4, DW·EP·EU, ADR EV-01",
+  "result": "입장지 5칸과 증원 21개체를 배치 8건과 두 정책으로 대조했다. 직접 소속 18건을 연결했다. 도시의 두 개전 점유 조건에서 일괄 배속의 배치 수는 22,644·157,344건, 분리의 배치 수는 11,664·81,396건이었다. 시점별 순열로 16건을 독립 검산했다.",
+  "review": "최초 모듈 부재와 독립 검토가 찾은 날짜·이력·보류·비육상 ID 혼입 반례 10건을 수정했다. 합성 선후 288조건, 별도 탐색 625조건과 예산 경계 1,199건이 일치했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-EV",
+  "strict": "BLOCKED",
+  "title": "동시 증원의 원소속과 배속 선택별 입장지 수용량",
+  "unresolved": "표식 1건, 실제 배속 자격·감편·1선 트럭 배분·보급은 보류한다. 이동하지 않는 도시에서 선택한 두 정책의 수다. 전체 경로·승패·정식 경기의 근거로 사용하지 않는다."
+}
