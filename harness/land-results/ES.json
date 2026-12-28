@@ -1,0 +1,57 @@
+{
+  "added_tests": [
+    "tests_land.test_opening_roads.Ground.test_avoid_and_reroute",
+    "tests_land.test_opening_roads.Ground.test_bad_start",
+    "tests_land.test_opening_roads.Ground.test_coastal_ambiguity_preserved",
+    "tests_land.test_opening_roads.Ground.test_disagreement",
+    "tests_land.test_opening_roads.Ground.test_duplicate",
+    "tests_land.test_opening_roads.Ground.test_missing_blank_border",
+    "tests_land.test_opening_roads.Ground.test_movement_cost",
+    "tests_land.test_opening_roads.Ground.test_no_route_teleport",
+    "tests_land.test_opening_roads.Ground.test_non_adjacent",
+    "tests_land.test_opening_roads.Ground.test_one_scanner",
+    "tests_land.test_opening_roads.Ground.test_ordinary_ground_still_available",
+    "tests_land.test_opening_roads.Ground.test_oversize_cost",
+    "tests_land.test_opening_roads.Ground.test_read_both_directions",
+    "tests_land.test_opening_roads.Ground.test_resealed_contradiction",
+    "tests_land.test_opening_roads.Ground.test_scope",
+    "tests_land.test_opening_roads.Ground.test_sealed_input",
+    "tests_land.test_opening_roads.Ground.test_shared_cell_or_edge",
+    "tests_land.test_opening_roads.Ground.test_stable_tie_breaks",
+    "tests_land.test_opening_roads.Ground.test_unreachable",
+    "tests_land.test_opening_roads.Ground.test_unsupported",
+    "tests_land.test_opening_roads.Ground.test_weather"
+  ],
+  "files": {
+    "harness/land_local_check.py": "6dbc61caa07335759a1daf7697b66b7bf2e56d2ebff22d13a52aa58d8f64257f",
+    "harness/land_opening_roads.py": "bbdeca464d533303067f30e5e6929be8a6ce15d8e1d6d1fce1edd0b76f54805b",
+    "land/REVIEW.md": "af0fd4de9914ed23b08866661bc6bdf16d17a3eba04054cd4c8409eefed6b9ff",
+    "land/opening_roads.py": "b8a0177b3d6c3a8fa11cd3b087d864024069e1b233b5cdd4029bc5237c048049",
+    "tests_land/test_opening_roads.py": "9882e4f30df939a8420362957b85237793694aa7a23ce9a42c16ef981d5af0f0"
+  },
+  "local": {
+    "activated": 0,
+    "anchor": "13f17354aa088f6c4968d512d1843b38563e832d0bdd3aacb9b96937e3eedbb2",
+    "comparisons": {
+      "distinct": 2024,
+      "fractional": 3,
+      "quotes": 488,
+      "same": 92
+    },
+    "directed": 98,
+    "initial_differences": 2,
+    "reviewed": 2,
+    "sites": 23,
+    "strict_grants": 0
+  },
+  "passing": 2557,
+  "previous": "53fc0cf322390e1f3c5d24eaab9328113d99d5bdf4d47ea9da88245d6544b491",
+  "refs": "§§8.3·8.46~47·9, 지형표·정오표, AH·AW·CI·EN, ADR ES-01",
+  "result": "같은 도엽의 육지 23칸과 방향별 98개 변을 대조했다. 첫 판독 차이 2칸은 확대본으로 해안선 위치를 재확인했다. 네 기상 조건의 보행 비용 488건과 서로 다른 출발·도착 2,024쌍, 제자리 92건을 독립 계산했다. 제한 구역 내부의 지형 비용만 비교했다.",
+  "review": "최초 모듈 누락을 확인했다. 독립 검토의 합성 경로 비교 1,344건은 일치했다. 두 판독의 변경 가능한 객체 공유, 재봉인한 지도 모순과 과대 비용 입력을 시험에서 재현한 뒤 원 판독부터 다시 검증하도록 수정했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-ES",
+  "strict": "BLOCKED",
+  "title": "개전 내부 도로의 연결과 보행 최소 비용",
+  "unresolved": "전 도엽의 길·해안과 정지 한도, 기상 발생 및 동적 점유·반응·보급과 실제 경로 선택은 UNRESOLVED다. 지도상 최소 비용은 이동 허가가 아니다."
+}
