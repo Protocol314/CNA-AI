@@ -1,0 +1,65 @@
+{
+  "added_tests": [
+    "tests_land.test_opening_depots.Opening.test_anonymous_or_repeated_depots",
+    "tests_land.test_opening_depots.Opening.test_axis_facilities_and_overbook",
+    "tests_land.test_opening_depots.Opening.test_bad_sites",
+    "tests_land.test_opening_depots.Opening.test_capacity_filters_real",
+    "tests_land.test_opening_depots.Opening.test_checkpoint",
+    "tests_land.test_opening_depots.Opening.test_disjoint",
+    "tests_land.test_opening_depots.Opening.test_dummy_and_unlimited_capacity",
+    "tests_land.test_opening_depots.Opening.test_empty_choice",
+    "tests_land.test_opening_depots.Opening.test_fixed_overflow_retained",
+    "tests_land.test_opening_depots.Opening.test_forged_prior",
+    "tests_land.test_opening_depots.Opening.test_invalid_capacity",
+    "tests_land.test_opening_depots.Opening.test_lot_schema",
+    "tests_land.test_opening_depots.Opening.test_only_two_unlimited_cities",
+    "tests_land.test_opening_depots.Opening.test_order_invariance",
+    "tests_land.test_opening_depots.Opening.test_partial_allocation",
+    "tests_land.test_opening_depots.Opening.test_refuse_overflow_top_up",
+    "tests_land.test_opening_depots.Opening.test_reject_ambiguous_writes",
+    "tests_land.test_opening_depots.Opening.test_state",
+    "tests_land.test_opening_depots.Opening.test_sum_and_merge"
+  ],
+  "files": {
+    "harness/land_local_check.py": "280c1e76ff20e275b8f357d71aa977870e069ac17d3db7534a0cbe3333578eff",
+    "harness/land_opening_depots.py": "ecd8546c2649d05f007fd22bac999140e13ad71d0d3e90575d02b7fe507e93c2",
+    "land/REVIEW.md": "4d1ca3c5cf12e85943329946ec5f46c1eb4575f2ebdd061787f0d828dbdcc8de",
+    "land/engine.py": "317ba15fd6100c6b17bac488cf462f2ecae232684d5876fe9c53bb334e507ac7",
+    "land/opening_depots.py": "8a2f23f56060cbdc84402c0fb9368970fe9015b701ec1e287f64de6a0e171c51",
+    "tests_land/test_opening_depots.py": "38cd4905bcc1f6cf3eeaec4eb135e46ada9b116130f378ec7f323c1696175f25"
+  },
+  "local": {
+    "activated": 0,
+    "anchor": "eb73668ddaa2daaf51c7a247d10b7c68e97670f675d2fa35ab3c3f458f27fbf5",
+    "cases": 8,
+    "conflicted_cases": 8,
+    "conflicts": 1,
+    "lots": {
+      "AIR": 2,
+      "CHOOSE": 3,
+      "DUMMY": 3,
+      "FIXED": 8
+    },
+    "merged": {
+      "AX": 32,
+      "CW": 16
+    },
+    "orders": {
+      "allocate": 84,
+      "locate": 48
+    },
+    "reviewed": 40,
+    "strict_grants": 0,
+    "used": 17
+  },
+  "passing": 2463,
+  "previous": "87d897e16783570b096ad3619437c8fca974c6e6fbf14ef5363e72c9b255cd06",
+  "refs": "§§36.17·54.11~15·59.43~53·60.34·60.44·64.3, 공용표·BA·DV·EI·EN, ADR EO-01",
+  "result": "원본 고정 8행·선택 3행·항공용 2행과 위장 3건을 구분했다. 저장 지형 40곳을 대조하고 네 배치에 두 방식씩 적용했다. 위치 명령 48개와 분배 명령 84개를 재생했다. 용도별 수량은 보존됐고 8건 모두 같은 영연방 고정분 1곳이 저장 한도를 초과했다.",
+  "review": "도입 전 가져오기 실패 뒤 합성 기대 합계와 시험 시드를 고쳤다. 독립 검토 후 두 마을의 판독을 정정했다. 무제한 공급 도시 수와 떨어진 칸의 오결합을 차단했다. 대도시 위장은 §54.11에 따라 계속 보류했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-EO",
+  "strict": "BLOCKED",
+  "title": "양측 개전 보급소 배치·시설 합산과 초과 재고 보류",
+  "unresolved": "저장 한도 예외와 지명 대조, 모든 배치 후보의 시설·주둔 자격 및 실제 재고 사용은 UNRESOLVED다. 약식 보급부대 적재 예외를 적용하지 않았다."
+}

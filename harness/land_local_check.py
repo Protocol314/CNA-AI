@@ -111,6 +111,7 @@ _MODULES = (
     "sheet_distance",
     "seam_options",
     "depot_ground",
+    "opening_depots",
 )
 
 
