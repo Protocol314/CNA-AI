@@ -108,6 +108,7 @@ _MODULES = (
     "reserve_trucks",
     "opening_armor",
     "opening_repairs",
+    "sheet_distance",
 )
 
 

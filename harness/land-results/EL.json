@@ -1,0 +1,59 @@
+{
+  "added_tests": [
+    "tests_land.test_sheet_distance.Lattice.test_alias",
+    "tests_land.test_sheet_distance.Lattice.test_alias_between_alternatives_is_explicit",
+    "tests_land.test_sheet_distance.Lattice.test_both_edges",
+    "tests_land.test_sheet_distance.Lattice.test_coordinates",
+    "tests_land.test_sheet_distance.Lattice.test_dimension",
+    "tests_land.test_sheet_distance.Lattice.test_exclusion_and_alias",
+    "tests_land.test_sheet_distance.Lattice.test_grid",
+    "tests_land.test_sheet_distance.Lattice.test_independent_flood",
+    "tests_land.test_sheet_distance.Lattice.test_index_shape",
+    "tests_land.test_sheet_distance.Lattice.test_mask_inputs",
+    "tests_land.test_sheet_distance.Lattice.test_pin",
+    "tests_land.test_sheet_distance.Lattice.test_preserve_dispute",
+    "tests_land.test_sheet_distance.Lattice.test_public_review",
+    "tests_land.test_sheet_distance.Lattice.test_readers",
+    "tests_land.test_sheet_distance.Lattice.test_single_row",
+    "tests_land.test_sheet_distance.Lattice.test_stagger",
+    "tests_land.test_sheet_distance.Lattice.test_variant"
+  ],
+  "files": {
+    "harness/land_local_check.py": "2702e50e8c05f82a06bf1bcdb82789f6c5cfab79820bd019f666bf8cd4ae700b",
+    "harness/land_sheet_distance.py": "d3039a77eaf40205a66162f0d2c6349a9b740a353463a2a5ed51ff3c81f178bb",
+    "land/REVIEW.md": "d3c1d4851adc11322fd751294a835ebaa1a74fe367214d9643df727e05e0b6ab",
+    "land/sheet_distance.py": "92bd679eb7e8238b9e270ea9bec00e1b76050a6833b7ca372f93ad8f26e1c39a",
+    "tests_land/test_sheet_distance.py": "c31917b1da5c1cfc1c6baa380937b8c4dd68521cf2613807bd62c99944187ea1"
+  },
+  "local": {
+    "anchor": "f29d5a4274b5c548f00e4028cd01ac5538da7a8823f3f5631a316bbdec130f9b",
+    "conflicts": 11,
+    "differences": {
+      "-1": 4,
+      "-2": 1,
+      "0": 179,
+      "1": 6
+    },
+    "exclusion_checks": 40200,
+    "labels": 10050,
+    "location_checks": 19,
+    "overlap": 120,
+    "pairs": 190,
+    "paths": 201000,
+    "permissions": 0,
+    "positions": 9930,
+    "rows": 240,
+    "sites": 20,
+    "strict_grants": 0
+  },
+  "passing": 2410,
+  "previous": "2275455e1156cccb28029f03aa2ebf7cc580237172cf08cc3352f5890fed07c8",
+  "refs": "§§4.1·37.42·60.31·60.34·60.41·60.44·64.3, AW·BK·CI·DX, ADR EL-01",
+  "result": "인쇄 위치 10,050개를 가상 격자 9,930곳에 대응시켰다. 중복 120곳과 접합 240행, 거리 201,000건 및 개전 제외 거리 40,200건을 대조했다. 원표 190쌍 중 179쌍이 일치했다. 지명·지도 후보는 거리표의 다른 19곳 모두와 일치했고 배치표 도엽 후보는 한 곳도 일치하지 않았다.",
+  "review": "모듈 부재 후 독립 판독 차이 1칸을 재확인했다. 공개 검토의 소형 107,690쌍·실규격 합성 30,000쌍과 거리 50,250건은 일치했다. 별도 위치 대안 사이의 겹침을 탐지하지 못한 시험을 추가하고 수정해 17건을 통과했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-EL",
+  "strict": "BLOCKED",
+  "title": "도엽 간 격자 거리와 배치 제외 범위",
+  "unresolved": "표와 다른 11개 구간, 지도 경계 실물과 도엽 충돌의 정식 우선순위는 보류한다. 물 위 가상 격자도 세므로 이 거리는 통행·실제 배치·보급 자격을 부여하지 않는다."
+}
