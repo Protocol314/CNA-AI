@@ -107,6 +107,7 @@ _MODULES = (
     "special_post",
     "reserve_trucks",
     "opening_armor",
+    "opening_repairs",
 )
 
 
