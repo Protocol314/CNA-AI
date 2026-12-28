@@ -1,0 +1,56 @@
+{
+  "added_tests": [
+    "tests_land.test_front_guards.Handoff.test_bad_contract",
+    "tests_land.test_front_guards.Handoff.test_cannot_reissue_a_claim",
+    "tests_land.test_front_guards.Handoff.test_cost_and_transfer",
+    "tests_land.test_front_guards.Handoff.test_first_hex_only",
+    "tests_land.test_front_guards.Handoff.test_group_ceiling_and_capacity",
+    "tests_land.test_front_guards.Handoff.test_guard_crosses_shell_threshold",
+    "tests_land.test_front_guards.Handoff.test_mismatched_survivors_and_costs",
+    "tests_land.test_front_guards.Handoff.test_no_choice_if_escort_must_already_exist",
+    "tests_land.test_front_guards.Handoff.test_no_engaged_or_last_step",
+    "tests_land.test_front_guards.Handoff.test_no_forged_guard",
+    "tests_land.test_front_guards.Handoff.test_no_guessing_or_double_orders",
+    "tests_land.test_front_guards.Handoff.test_no_transfer_on_absent_claim",
+    "tests_land.test_front_guards.Handoff.test_replay_and_parent",
+    "tests_land.test_front_guards.Handoff.test_size_or_defense_must_rule_out_control",
+    "tests_land.test_front_guards.Handoff.test_stop_limit_and_spent"
+  ],
+  "files": {
+    "harness/land_front_guards.py": "d4a79d6122b57b472cf5b59b8e819e9708cc0b0b17e47465e4b5087a8cab4749",
+    "harness/land_local_check.py": "bdd5f84ed071189b5784092b6bde91e9faf16148ec16d60963e9616f695c01c0",
+    "land/REVIEW.md": "d0d407cec4f2b9cc62fe29ad1fa40702d4ee3c5995e1e56de2f8e69f7867098d",
+    "land/engine.py": "4550993e177fb8e8a3179c8cd042ae6e8dfe452a5d42276f995b44813f4a9ef8",
+    "land/front_guards.py": "1c5ae46801115866298e5893fcc5d27cac594e16d34e40c569012d9504995984",
+    "tests_land/test_front_guards.py": "481660332c991883b0bac21e0f1cfe8942fc1ba9e0fbf469b377b6aee0b7fcd9"
+  },
+  "local": {
+    "activated": 0,
+    "anchor": "6c9af236175d14db6aa60100d2d58d0e79e15cff13758b6425c0c90a6472051e",
+    "cases": 320,
+    "commands": 197,
+    "convoy_moves": 0,
+    "counts": {
+      "alternate_held": 197,
+      "assigned": 197,
+      "chosen_shell": 0,
+      "clear": 123,
+      "eligible": 1182,
+      "paid": 175,
+      "pending": 140,
+      "prisoners": 209,
+      "shell_options": 7
+    },
+    "strict_grants": 0
+  },
+  "passing": 2761,
+  "previous": "cafd0d9c4ab43b854d05166e74abf925c49dbe3e4889c5f35910b133bf92c416",
+  "refs": "§§5.2·8.6·9.2~4·10.1·15.22~24·15.81~87·28.11~23, SEP-056-1, W·X·Y·AM·FA~FD, ADR FE-01",
+  "result": "첫 교전 320건 중 197건에서 포로 209점을 인수하고, 123건은 차출 없이 닫았다. 인계마다 생존 보병 6개체의 차출 결과를 대조했다. 감편 후보는 1,182개 중 7개이며 실제 제출한 197개 중에는 없었다. 140건은 둘째 목표가 남아 있다.",
+  "review": "초기 모듈 부재와 잔존 전력·응집도 모순 허용을 재현하고 수정했다. 첫 독립 검토가 중단돼 별도 원문 검토에서 인원과 행동점을 교차 검산했다. 전투 전 완편 조건을 재확인했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-FE",
+  "strict": "BLOCKED",
+  "title": "첫 방어지로의 직접 인계와 경비 차출·잔존 편제 검산",
+  "unresolved": "인접 방어지 도착 뒤에 경비를 배정한 조건이다. 출발 시 호위 필요 여부를 미확정으로 두면 197건이 보류된다. 다음 전투와 호송·급양, 경비의 적재 해석·정식 승인은 남아 있다."
+}
