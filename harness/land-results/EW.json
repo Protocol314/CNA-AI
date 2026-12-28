@@ -1,0 +1,59 @@
+{
+  "added_tests": [
+    "tests_land.test_short_column.Column.test_direct_apply_respects_portion",
+    "tests_land.test_short_column.Column.test_excess_then_idle",
+    "tests_land.test_short_column.Column.test_holder_decides_each_time",
+    "tests_land.test_short_column.Column.test_march_and_both_portions",
+    "tests_land.test_short_column.Column.test_matching_parent_required",
+    "tests_land.test_short_column.Column.test_member_and_trucks_require_fresh_et",
+    "tests_land.test_short_column.Column.test_missing_start",
+    "tests_land.test_short_column.Column.test_no_claimed_permissions_or_new_clock",
+    "tests_land.test_short_column.Column.test_no_prepaid_order",
+    "tests_land.test_short_column.Column.test_observations_and_menu_copies",
+    "tests_land.test_short_column.Column.test_partial_no_handoff",
+    "tests_land.test_short_column.Column.test_reject_skip_and_double_receipt",
+    "tests_land.test_short_column.Column.test_restore_across_arrival_and_edited_dice",
+    "tests_land.test_short_column.Column.test_stationary_and_inclusive",
+    "tests_land.test_short_column.Column.test_terminal_is_not_restart"
+  ],
+  "files": {
+    "harness/land_local_check.py": "250e106ffe4cf924d437b9e286de14516ce0af817bdcc0180b1f5dcd0fc98d87",
+    "harness/land_short_column.py": "bc73537f6a10474b257976a00d64a1f8c35ae41d9db1145aa180ecf9b1d02da9",
+    "land/REVIEW.md": "93300bf5ae29cf04837928bf3d39e4d1462489bf90b23ccfecff4d112bd95fa1",
+    "land/engine.py": "a208079baff02e79086865a7493225343f9ffd816b137fd9c994f35575248e36",
+    "land/short_column.py": "859865ca2d7f4a7af7406b62d0165d224b53d1f7f6bfc321e14ca36377fcf5ce",
+    "tests_land/test_short_column.py": "3d433d34fdcee0096168c075bbca9cb0c746a1cf203de44640d5f86db842f2d9"
+  },
+  "local": {
+    "activated": 0,
+    "anchor": "c546a235ed56cce53e34a4681f77237b74ba1ab0a304529824a21200b6462a06",
+    "cases": 8,
+    "counts": {
+      "exceeded": 42,
+      "hot": 40,
+      "normal": 86,
+      "rain": 12,
+      "recovery": 38,
+      "sand": 6,
+      "steps": 468,
+      "ties": 2
+    },
+    "draws": 408,
+    "observed": 306,
+    "orders": 1132,
+    "periods": 144,
+    "portions": 288,
+    "scores": 0,
+    "strict_grants": 0
+  },
+  "passing": 2621,
+  "previous": "10ff3a46138cfbe49e363232e316250f200d3cd336be7c2f8af3f1c79b13693a",
+  "refs": "§§5.2·6.14·6.21~24·7.14~16·8.17·20.11~14·29·60.22·60.47·60.6, BQ·EP·ET~EV, ADR EW-01",
+  "result": "4개 개전 배치의 짝지은 시험 8건이 첫 시나리오의 마지막 작전 단계까지 도달했다. 매회 개전 285개체와 증원 21개체의 위치를 대조했다. 총 144개 작전 단계, 양측 288구간, 명령 1,132개, 난수 바이트 408개, 이동 468건을 검산했다. 초과 지출 42회와 휴식 회복 38회를 관측했다.",
+  "review": "신규 모듈 부재 뒤 독립 검토에서 합성 18시드·486명령과 동점 재추첨을 대조했다. 이동 자격이 바뀐 입력, 내부 함수 직접 호출과 시작 자료 누락의 반례 6건을 수정하고 승차 기록부터 재생했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-EW",
+  "strict": "BLOCKED",
+  "title": "개전 명부·영연방 증원과 이동 부대의 작전 단계 이월",
+  "unresolved": "개별 이동은 한 부대로 한정한다. 다른 전선의 전투, 계절표 차이, 보급·수송·항공, 점령과 승패는 별도 검증이 필요하다. 정식 판정과 채점은 0건이다."
+}

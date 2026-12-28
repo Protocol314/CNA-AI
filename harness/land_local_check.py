@@ -119,6 +119,7 @@ _MODULES = (
     "opening_march",
     "short_entries",
     "short_placement",
+    "short_column",
 )
 
 
