@@ -113,6 +113,7 @@ _MODULES = (
     "depot_ground",
     "opening_depots",
     "opening_manifest",
+    "opening_ready",
 )
 
 
