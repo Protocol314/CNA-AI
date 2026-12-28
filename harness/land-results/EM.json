@@ -1,0 +1,54 @@
+{
+  "added_tests": [
+    "tests_land.test_seam_options.Options.test_coast_conflict",
+    "tests_land.test_seam_options.Options.test_common_has_no_write_through",
+    "tests_land.test_seam_options.Options.test_disagreement",
+    "tests_land.test_seam_options.Options.test_equal_price_different_wear",
+    "tests_land.test_seam_options.Options.test_even",
+    "tests_land.test_seam_options.Options.test_forbidden_orders",
+    "tests_land.test_seam_options.Options.test_inputs",
+    "tests_land.test_seam_options.Options.test_insufficient",
+    "tests_land.test_seam_options.Options.test_one_way",
+    "tests_land.test_seam_options.Options.test_overlap",
+    "tests_land.test_seam_options.Options.test_partial_reading",
+    "tests_land.test_seam_options.Options.test_provenance",
+    "tests_land.test_seam_options.Options.test_returned_trials",
+    "tests_land.test_seam_options.Options.test_reverse_track",
+    "tests_land.test_seam_options.Options.test_road",
+    "tests_land.test_seam_options.Options.test_thin_coast",
+    "tests_land.test_seam_options.Options.test_water"
+  ],
+  "files": {
+    "harness/land_local_check.py": "6ff671c40c31fd5def6fbb7f4ed5f2e60e5265b083473c74f2328581d97bb2e1",
+    "harness/land_seam_options.py": "eb09f78338174b27cc6969dc68c7e9327667f4790621ee2c6ad8f0d55797f286",
+    "land/REVIEW.md": "eec6523afe837781a295dffad76ac7317da60e7ef6f7e03654ef3006ef1df384",
+    "land/seam_options.py": "43696812ca884ba9e29e5d87e221fadaf1a09b6bbed4cdb1923ffd38b100bc8a",
+    "tests_land/test_seam_options.py": "dae76cd4da34724170c30f8a2669b84288f81464b3fdaad24f34cae47ab939b6"
+  },
+  "local": {
+    "anchor": "d23631cd4bbd14d18d9ea48795e9d9d7571ff07c90ae75b64cbf98d8990ea04d",
+    "permissions": 0,
+    "results": {
+      "COMPARE": 3,
+      "WATER": 1,
+      "both": 44,
+      "bp_only": 6,
+      "cp_only": 16,
+      "neither": 6,
+      "orders": 272,
+      "samples": 144
+    },
+    "rows": 4,
+    "strict_grants": 0
+  },
+  "passing": 2427,
+  "previous": "46c7cf817b87cdcca27f34305dfc0341916a24725d3b14ca65de6c35e583674a",
+  "refs": "§§4.1·8.31~47·10.21·37.42, 정오표 §8.37, BI·BJ·CH·CI·EL, ADR EM-01",
+  "result": "기존 4개 보류 행 중 1개는 수면에서 길이 끝났다. 3개 행의 72가지 방향·진영·이동·경로 조합을 144번 재생하고 272개 변의 청구를 대조했다. 양쪽 값 일치 44건, 행동점만 16건, 고장점만 6건, 모두 불일치 6건이다.",
+  "review": "모듈 추가 전 가져오기 실패를 확인했다. 독립 검토에서 공통 비용 편집이 개별 기록에 전파되는 경우와 해안 표지 충돌 누락을 재현했다. 복사본 분리와 해안 불일치 보류를 추가하고 전체 표본을 다시 대조했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-EM",
+  "strict": "BLOCKED",
+  "title": "보류 경계 네 곳의 양방향 비용과 고장점",
+  "unresolved": "도로는 완성된 경우로 한정한다. 번호 가림과 지형 우선순위, 해안 모서리의 횡단, 정식 통행 허가는 UNRESOLVED다."
+}

@@ -109,6 +109,7 @@ _MODULES = (
     "opening_armor",
     "opening_repairs",
     "sheet_distance",
+    "seam_options",
 )
 
 
