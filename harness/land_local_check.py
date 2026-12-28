@@ -93,6 +93,7 @@ _MODULES = (
     "extra_attachments",
     "opening_grades",
     "site_limits",
+    "opening_stacks",
 )
 
 

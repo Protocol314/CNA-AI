@@ -1,0 +1,100 @@
+{
+  "added_tests": [
+    "tests_land.test_opening_stacks.Stacks.test_aa_can_choose_nonuniform_weights",
+    "tests_land.test_opening_stacks.Stacks.test_actual_post_and_remote_marker",
+    "tests_land.test_opening_stacks.Stacks.test_air_slot_does_not_cover_attached_unit_twice",
+    "tests_land.test_opening_stacks.Stacks.test_all_menus_including_subordinates",
+    "tests_land.test_opening_stacks.Stacks.test_assigned_unattached_company",
+    "tests_land.test_opening_stacks.Stacks.test_boolean_proof_rejected",
+    "tests_land.test_opening_stacks.Stacks.test_choices_of_limit",
+    "tests_land.test_opening_stacks.Stacks.test_city_vs_limited_slots",
+    "tests_land.test_opening_stacks.Stacks.test_disagreement_about_post",
+    "tests_land.test_opening_stacks.Stacks.test_hq_with_foreign_attachment",
+    "tests_land.test_opening_stacks.Stacks.test_incomplete_relief_cannot_be_used_to_hide_unknowns",
+    "tests_land.test_opening_stacks.Stacks.test_independent_company_limit",
+    "tests_land.test_opening_stacks.Stacks.test_input_identity_and_seal",
+    "tests_land.test_opening_stacks.Stacks.test_missing_ground_never_free",
+    "tests_land.test_opening_stacks.Stacks.test_no_extra_fighting_counter",
+    "tests_land.test_opening_stacks.Stacks.test_no_opposition_or_foreign_box",
+    "tests_land.test_opening_stacks.Stacks.test_no_unproven_omission",
+    "tests_land.test_opening_stacks.Stacks.test_omit_and_supplement",
+    "tests_land.test_opening_stacks.Stacks.test_only_explicit_individual_zero",
+    "tests_land.test_opening_stacks.Stacks.test_only_roots_and_never_authorizes",
+    "tests_land.test_opening_stacks.Stacks.test_only_the_selected_units_are_exempt",
+    "tests_land.test_opening_stacks.Stacks.test_post_requires_mark",
+    "tests_land.test_opening_stacks.Stacks.test_services_cover_and_physical_match",
+    "tests_land.test_opening_stacks.Stacks.test_shared_index",
+    "tests_land.test_opening_stacks.Stacks.test_two_air_readings",
+    "tests_land.test_opening_stacks.Stacks.test_unknown_size_and_air",
+    "tests_land.test_opening_stacks.Stacks.test_zero_plus_requires_not_motorized"
+  ],
+  "files": {
+    "harness/land_local_check.py": "7d947f9e7dcf3ffa29d33a8fde4224b0d4b0e5efe7759d54bf911842b9c1a982",
+    "harness/land_opening_stacks.py": "891f03a50b7c7c81efe13df0249934f1ba805a92a6027bedfa2512a19e4e5ae2",
+    "land/REVIEW.md": "2983cd6e3bbaaef95d8c9257ee4bbf631fe65d49638af5495a6cc8885cf5f898",
+    "land/opening_stacks.py": "db91135da68a4cce63390e6ca34fcbb205045a78b1ccf54ae9261d8638c1b1fc",
+    "tests_land/test_opening_stacks.py": "75cb57ee8296c84538eb1f578f5f4cab2c5d43c38a3eeaaf11c9dbe82d68e02f"
+  },
+  "local": {
+    "activated": 0,
+    "anchor": "341499cd74b16223f8edb0ba7c4e5a8694ef2449df2c6c6643cbdd00fd8e6229",
+    "layouts": {
+      "0A": {
+        "pending": 25,
+        "pieces": 111,
+        "status": {
+          "BOX": 2,
+          "FIT": 35,
+          "OVER": 2
+        },
+        "varied": 3
+      },
+      "0B": {
+        "pending": 23,
+        "pieces": 109,
+        "status": {
+          "BOX": 2,
+          "FIT": 35,
+          "OVER": 2
+        },
+        "varied": 3
+      },
+      "1A": {
+        "pending": 25,
+        "pieces": 111,
+        "status": {
+          "BOX": 2,
+          "FIT": 34,
+          "OVER": 2
+        },
+        "varied": 3
+      },
+      "1B": {
+        "pending": 23,
+        "pieces": 109,
+        "status": {
+          "BOX": 2,
+          "FIT": 34,
+          "OVER": 2
+        },
+        "varied": 3
+      }
+    },
+    "posted": 55,
+    "pure": 9,
+    "strict_grants": 0,
+    "tests": 202,
+    "visits": 154,
+    "zero": 0
+  },
+  "passing": 2091,
+  "previous": "824517b26835bd2133dc2b044ec78e1aa8f2317f5b841ee3698c26c02d86e8c5",
+  "refs": "§§4.21·8.37·8.87·9.11~9.32·59.2·60.31·60.41·60.5, DQ·DU·DV",
+  "result": "기존 배치 2종과 본부 이력 2종을 조합해 실물 285개씩, 위치 154회를 검사했다. 지정 표식 55개, 순수 대공 기호 9개, 명시적 0+ 0개다. 네 안 모두 지도 안에서 2곳씩 모든 경우에 초과하고 나머지 138회는 적합했다. 지도 밖 8회를 별도 분류했다. 대공 면제 조합을 열거해 잔여 정지 한도 202건을 재검산했다.",
+  "review": "모듈 부재로 첫 시험이 실패했다. 독립 검토에서 면제 선택 6,480건이 일치했고, 본부 영점 전파·제외 근거 누락·두 시설 판독의 과잉 보류를 발견했다. 입력 변경 직후 20건 오류를 확인하고 세 결함과 동일 지점표 공유를 수정했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-DW",
+  "strict": "BLOCKED",
+  "title": "개전 위치의 실제 점유 범위와 수비대·대공·영점 예외",
+  "unresolved": "지정 기록과 지점표 불일치 및 혼합 본부의 처리에 따라 합계가 달라진다. 네 안의 초과는 다른 선택지의 배치 불가를 의미하지 않는다. 강제 이동·도로·편성 허가와 정식 가동은 보류한다."
+}
