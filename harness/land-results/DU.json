@@ -1,0 +1,116 @@
+{
+  "added_tests": [
+    "tests_land.test_opening_grades.OpeningGrades.test_actual_strength_not_known",
+    "tests_land.test_opening_grades.OpeningGrades.test_bad_battalion",
+    "tests_land.test_opening_grades.OpeningGrades.test_bad_hq",
+    "tests_land.test_opening_grades.OpeningGrades.test_cannot_assign_to_abstracted_single",
+    "tests_land.test_opening_grades.OpeningGrades.test_company_provides_body_not_battalion",
+    "tests_land.test_opening_grades.OpeningGrades.test_duplicate_face_or_mismatched_special",
+    "tests_land.test_opening_grades.OpeningGrades.test_equal_half_division",
+    "tests_land.test_opening_grades.OpeningGrades.test_exhaustive_subtree_uncertainty",
+    "tests_land.test_opening_grades.OpeningGrades.test_extra_attached_member_counts_at_actual_parent",
+    "tests_land.test_opening_grades.OpeningGrades.test_impossible_nominal_table",
+    "tests_land.test_opening_grades.OpeningGrades.test_line_and_gun_boundaries",
+    "tests_land.test_opening_grades.OpeningGrades.test_no_body_no_stack",
+    "tests_land.test_opening_grades.OpeningGrades.test_nonpositive_and_over_ceiling_never_become_live",
+    "tests_land.test_opening_grades.OpeningGrades.test_partial_subtree_holds_reach_only_its_piece",
+    "tests_land.test_opening_grades.OpeningGrades.test_pin_snapshot_and_permutation",
+    "tests_land.test_opening_grades.OpeningGrades.test_range_straddles_threshold",
+    "tests_land.test_opening_grades.OpeningGrades.test_seal_covers_pending_and_representatives",
+    "tests_land.test_opening_grades.OpeningGrades.test_several_possible_divisors",
+    "tests_land.test_opening_grades.OpeningGrades.test_two_member_exception_and_surplus",
+    "tests_land.test_opening_grades.OpeningGrades.test_unconfirmed_single",
+    "tests_land.test_opening_grades.OpeningGrades.test_unknown_child_propagates_only_where_needed",
+    "tests_land.test_opening_grades.OpeningGrades.test_unknown_empty_brigade_never_counts_as_effective",
+    "tests_land.test_opening_grades.OpeningGrades.test_unknown_nominal_complement",
+    "tests_land.test_opening_grades.OpeningGrades.test_unquantified_live_unit_has_at_least_one_point",
+    "tests_land.test_opening_grades.OpeningGrades.test_weight_chart_not_trusted",
+    "tests_land.test_opening_grades.OpeningGrades.test_whole_roster"
+  ],
+  "files": {
+    "harness/land_local_check.py": "ab2314c2cf5006cac0796e76119463aaa4aab825116eadbd1244d29385c0180b",
+    "harness/land_opening_grades.py": "93fc03a4bd803d547fe99721056fc00e0bf79f84352cda2401b077cf9ecb8b11",
+    "land/REVIEW.md": "f3c7b07a6ce2dac87ec6960db61150d22fb6d9bc08972bbb0d066458e3ba2479",
+    "land/opening_grades.py": "241d37626ab384c1122ae7076e27774bad7f24bea2d7de2cff52785301d56115",
+    "tests_land/test_opening_grades.py": "4d29972ea43f1030a824543a393695521a4b56b82c9625243f21e990ba164eea"
+  },
+  "local": {
+    "activated": 0,
+    "anchor": "e36bde74e0f6200509af50357583ef28dd6ed9e11c835c1e9b5e636e8e0b7514",
+    "layouts": {
+      "0A": {
+        "counts": {
+          "pending": 8,
+          "regular": 269,
+          "shell": 8
+        },
+        "empty": 1,
+        "gross": [
+          146,
+          153
+        ],
+        "pending": 25,
+        "pieces": 111,
+        "varied": 6
+      },
+      "0B": {
+        "counts": {
+          "pending": 8,
+          "regular": 269,
+          "shell": 8
+        },
+        "empty": 1,
+        "gross": [
+          144,
+          151
+        ],
+        "pending": 23,
+        "pieces": 109,
+        "varied": 6
+      },
+      "1A": {
+        "counts": {
+          "pending": 8,
+          "regular": 269,
+          "shell": 8
+        },
+        "empty": 1,
+        "gross": [
+          146,
+          153
+        ],
+        "pending": 25,
+        "pieces": 111,
+        "varied": 6
+      },
+      "1B": {
+        "counts": {
+          "pending": 8,
+          "regular": 269,
+          "shell": 8
+        },
+        "empty": 1,
+        "gross": [
+          144,
+          151
+        ],
+        "pending": 23,
+        "pieces": 109,
+        "varied": 6
+      }
+    },
+    "reviewed": 1140,
+    "strict_grants": 0,
+    "weights": 1068
+  },
+  "passing": 2045,
+  "previous": "4a171ecd088a617e33d4208b527439f77044652f79f3e35605db7d4f13ea1b21",
+  "refs": "§§9.11~9.29·19.3, 공통표 §9.4, BO·CM·DQ~DT",
+  "result": "개전 4안의 1,140개 판정과 실물 적재점 1,068건을 독립 대조했다. 안별로 현존 285개 중 정상 규모 269개, 감편 8개, 규모 미정 8개다. 전투 부대가 없는 대표 본부는 1개다. 대표 표식 111개와 109개의 특례 전 총점 범위는 각각 146~153점, 144~151점이다.",
+  "review": "모듈 누락 후 시험을 작성했다. 독립 합성 검산 7,634건과 추가 빈 본부 경계 24건 중 18건에서 확인한 상한 과대 산정을 수정했다. 결과 전체와 입력 근거를 함께 봉인하고 생존 하한으로 확인 가능한 포병 1개의 규모만 좁혔다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-DU",
+  "strict": "BLOCKED",
+  "title": "실물 전력·배속별 유효 규모와 적재점의 상하한",
+  "unresolved": "배치에 따라 대표 표식 25개 또는 23개에 선행 보류가 남으며 그중 적재점에 복수 가능성이 있는 표식은 6개다. 실제 파견 전력과 감편 분모, 지도 지형·수비대·도시·비행장 등 예외 적용과 정식 배치는 보류한다."
+}
