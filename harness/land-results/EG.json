@@ -1,0 +1,80 @@
+{
+  "added_tests": [
+    "tests_land.test_service_lifecycle.Lifecycle.test_alias_policy",
+    "tests_land.test_service_lifecycle.Lifecycle.test_bad_replacement",
+    "tests_land.test_service_lifecycle.Lifecycle.test_conflict_scoped",
+    "tests_land.test_service_lifecycle.Lifecycle.test_custody",
+    "tests_land.test_service_lifecycle.Lifecycle.test_group_cannot_impersonate_a_conditional_counter",
+    "tests_land.test_service_lifecycle.Lifecycle.test_manifest_and_copy",
+    "tests_land.test_service_lifecycle.Lifecycle.test_no_excess_claim",
+    "tests_land.test_service_lifecycle.Lifecycle.test_no_link_on_hold_or_in_absence",
+    "tests_land.test_service_lifecycle.Lifecycle.test_no_resurrection",
+    "tests_land.test_service_lifecycle.Lifecycle.test_not_on_a_conditional_marker",
+    "tests_land.test_service_lifecycle.Lifecycle.test_real_alias_not_a_new_arrival",
+    "tests_land.test_service_lifecycle.Lifecycle.test_schema",
+    "tests_land.test_service_lifecycle.Lifecycle.test_service_before_swap",
+    "tests_land.test_service_lifecycle.Lifecycle.test_service_time_disagreement",
+    "tests_land.test_service_lifecycle.Lifecycle.test_service_withdrawal_disagreement",
+    "tests_land.test_service_lifecycle.Lifecycle.test_strict_boundaries",
+    "tests_land.test_service_lifecycle.Lifecycle.test_trusted_seal_and_indexed_copy",
+    "tests_land.test_service_lifecycle.Lifecycle.test_unannounced_service",
+    "tests_land.test_service_lifecycle.Lifecycle.test_unique_ledger_ids",
+    "tests_land.test_service_lifecycle.Lifecycle.test_unique_physical",
+    "tests_land.test_service_lifecycle.Lifecycle.test_unmatched_row",
+    "tests_land.test_service_lifecycle.Lifecycle.test_untriggered"
+  ],
+  "files": {
+    "harness/land_local_check.py": "24731a326f2162fccbcd2ba16de0c11abc94077fbf34d12c69773d27e55290a9",
+    "harness/land_service_lifecycle.py": "a2ecf4b51bb3bb5131f708a4b3c1c16eba23a291b61dd533338aa45a7953cc77",
+    "land/REVIEW.md": "32ff6b90a458790ad5fc6d53129b6f37af82fa3280ad8762b4801ddc025f64fb",
+    "land/service_lifecycle.py": "3719d02d6b4fa9d6cd299aa19370062bf95c19f1cd2806a4223168f6dab8a92a",
+    "tests_land/test_service_lifecycle.py": "e9e06131790da9568441a4adf03b9ad489046b7399633cb86e27f1c032e49ff8"
+  },
+  "local": {
+    "activated": 0,
+    "anchor": "c07adb8082c04ffb96e047803179d2391c0e2a82daa0b4b732d79db93e68109d",
+    "cases": 8,
+    "final": {
+      "0/AGREE": {
+        "AWAY": 98,
+        "HELD": 8,
+        "PRESENT": 901
+      },
+      "0/LOCAL": {
+        "AWAY": 98,
+        "HELD": 6,
+        "PRESENT": 903
+      },
+      "1/AGREE": {
+        "AWAY": 97,
+        "HELD": 8,
+        "LOST": 2,
+        "PRESENT": 900
+      },
+      "1/LOCAL": {
+        "AWAY": 97,
+        "HELD": 6,
+        "LOST": 2,
+        "PRESENT": 902
+      }
+    },
+    "gaps": [
+      21
+    ],
+    "regular": 1007,
+    "service": 212,
+    "strict_grants": 0,
+    "unit_windows": 2682648,
+    "withheld": 4
+  },
+  "passing": 2317,
+  "previous": "2a5f865ad7f36f4081e0e42c60e4b5b4b6ee2b500037c7edfb036484e06d04b6",
+  "refs": "§§4.43·4.45·19·20.8, BM·CJ·CK·ED·EF",
+  "result": "1,007개 부대와 333개 작전 단계에 철수 이행 2안·조건부 교체 2안·첫 등장 2안을 조합했다. 총 2,682,648건에서 실물·복무·이탈 근거를 별도 전개와 대조했다. 철수 집단 212개 중 4개는 첫 등장을 보류했다. 각 조건의 판독 충돌은 21개 부대·시점에 한정됐다. 조건부 교체로 총원은 바뀌지 않았다.",
+  "review": "모듈 부재를 먼저 확인했다. 독립 검토에서 조회 71,928건과 시각 변경 333건이 일치하고 변조 787건이 거절됐다. 누락한 옛 부대·조건부 표식 ID를 그룹으로 사용해 다른 부대가 철수하는 사례를 재현하고 명령·편제·실물 ID의 교차 검사를 추가했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-EG",
+  "strict": "BLOCKED",
+  "title": "부대별 첫 등장과 교체·철수·복귀 기간 통합",
+  "unresolved": "일정상 잔류는 실제 생존·배치·해체·충원·전투·수송을 반영하지 않는다. 첫 등장 미정 8개 중 2개는 현지 비교안에서만 사용하며 정식 자격은 계속 차단한다."
+}

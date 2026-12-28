@@ -103,6 +103,7 @@ _MODULES = (
     "counter_exchanges",
     "artillery_refit",
     "muster_calendar",
+    "service_lifecycle",
 )
 
 
