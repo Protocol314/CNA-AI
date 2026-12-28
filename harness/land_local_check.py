@@ -110,6 +110,7 @@ _MODULES = (
     "opening_repairs",
     "sheet_distance",
     "seam_options",
+    "depot_ground",
 )
 
 

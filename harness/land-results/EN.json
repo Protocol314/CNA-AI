@@ -1,0 +1,63 @@
+{
+  "added_tests": [
+    "tests_land.test_depot_ground.Ground.test_audit_only",
+    "tests_land.test_depot_ground.Ground.test_bad_lines",
+    "tests_land.test_depot_ground.Ground.test_border",
+    "tests_land.test_depot_ground.Ground.test_break_and_return",
+    "tests_land.test_depot_ground.Ground.test_coast_or_overlap",
+    "tests_land.test_depot_ground.Ground.test_disagreement_changes_only_band",
+    "tests_land.test_depot_ground.Ground.test_disputed_alias",
+    "tests_land.test_depot_ground.Ground.test_exterior",
+    "tests_land.test_depot_ground.Ground.test_facility",
+    "tests_land.test_depot_ground.Ground.test_land_required_before_exclusion",
+    "tests_land.test_depot_ground.Ground.test_mixed_positions",
+    "tests_land.test_depot_ground.Ground.test_nearest_all",
+    "tests_land.test_depot_ground.Ground.test_neighbor_sheet",
+    "tests_land.test_depot_ground.Ground.test_off_sheet_units_count",
+    "tests_land.test_depot_ground.Ground.test_one_identity",
+    "tests_land.test_depot_ground.Ground.test_shared_inner_storage",
+    "tests_land.test_depot_ground.Ground.test_source"
+  ],
+  "files": {
+    "harness/land_depot_ground.py": "aecfc12a6c28c4411c9c8d1330f778c5b82a8a726bf2bae571c81bccec964713",
+    "harness/land_local_check.py": "1f380fb2f7dc6c216401a7778ead6ef14a4aa4ef92d1db182946f506c011a2b2",
+    "land/REVIEW.md": "b2037c48231e315a6a9c4069957d02d14aea9b1a4d2dc49c6548f087b3de5e07",
+    "land/depot_ground.py": "67e705e1decf2d58130cc1ac6b7bef481c0e5c2a532f93555da6f2365ef12558",
+    "tests_land/test_depot_ground.py": "476c44cba6adb475ea91e8734cc50b4a58d202dd54dd751f9fcc5dea61371e96"
+  },
+  "local": {
+    "activated": 0,
+    "anchor": "32a17210078233ed2e3a63d330189f1be026749502d90b3b964210ae6a5bef02",
+    "areas": {
+      "AX": 3248,
+      "COAST": 36,
+      "CW": 7156,
+      "EDGE": 164,
+      "NO_LAND": 5152,
+      "OPPOSING": 4,
+      "RADIUS": 200
+    },
+    "cases": 4,
+    "frontier": 41,
+    "labels": 4020,
+    "options": {
+      "AX_dummy": 3220,
+      "AX_real": 3248,
+      "CW_dummy": 7100,
+      "CW_real": 7156
+    },
+    "positions": 3990,
+    "sites": 25,
+    "strict_grants": 0
+  },
+  "passing": 2444,
+  "previous": "ddb5b2a3be2fb46b3c0aeb8548d559fd8d71e44945134b5aa82640941dd0d48c",
+  "refs": "§§4.1·37.42·59.5·60.34·60.44·64.3, BA·DX·EL, ADR EN-01",
+  "result": "두 도엽 4,020개 표기와 3,990개 위치를 구분했다. 국경 41행이 일치했다. DX의 네 배치를 합산한 15,960개 위치 중 추축 실물 후보는 3,248건, 영연방은 7,156건이었다. 항공 시설을 제외한 위장 후보는 각각 3,220건과 7,100건이다.",
+  "review": "도입 전 가져오기 실패를 확인했다. 독립 검토가 찾은 비육지 주둔과 두 판독의 하위 목록 공유를 재현해 차단했다. 경계에 걸친 점유, 거리 동률과 분리된 육지 구간도 다시 확인했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-EN",
+  "strict": "BLOCKED",
+  "title": "초기 보급소의 국가 구역·해안과 거리 제한",
+  "unresolved": "도엽 밖과 중복되는 육지 41곳과 해안 9곳은 배치별로 보류했다. 지형별 저장 한도와 추가 자산을 반영한 전체 배치 자격은 UNRESOLVED다."
+}
