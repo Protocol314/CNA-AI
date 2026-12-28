@@ -99,6 +99,7 @@ _MODULES = (
     "entry_identity",
     "entry_dates",
     "group_arrivals",
+    "subunit_arrivals",
 )
 
 
