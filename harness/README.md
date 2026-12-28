@@ -14,6 +14,7 @@
 | P2-AC 전체 재귀 검증 | [분할 실행과 선행 기록 대조](build-log.md#ac-recursive-20261228) | [공개 집계](regression/P2-AC-recursive-20261228.json) · [기준 기록](p2/ac-2026-12-17/result.json) |
 | P2-AD~EX 분할 검증 | [12개 구간과 BF 버전 비교](build-log.md#ad-ex-20261228) | [공개 집계](regression/P2-AD-EX-20261228.json) · [기준 기록](land-results/EX.json) |
 | P2-EY~FA 분할 검증 | [단계별 재현과 독립 재생](build-log.md#ey-fa-20261228) | [공개 집계](regression/P2-EY-FA-20261228.json) · [기준 기록](land-results/FA.json) |
+| P2-FB~FE 분할 검증 | [전투 배정·손실·포로 인계 대조](build-log.md#fb-fe-20261228) | [공개 집계](regression/P2-FB-FE-20261228.json) · [기준 기록](land-results/FE.json) |
 
 ## 수치 확인
 

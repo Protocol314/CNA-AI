@@ -163,3 +163,69 @@ RQ1-P2-FG-10,RQ1,P2-FG,경비 배정,322,회,도착 후 배정 가정,harness/la
 RQ1-P2-FG-11,RQ1,P2-FG,명령,4362,개,의무 미충족을 포함한 연속 실행,harness/land-results/FG.json,local.counts.commands,7c2e56f91fd95a7e043db4d617f265b7f1ad360f6b9033331d422d151a8082d6
 RQ1-P2-FG-12,RQ1,P2-FG,난수 소비,4761,바이트,의무 미충족을 포함한 연속 실행,harness/land-results/FG.json,local.counts.bytes,7c2e56f91fd95a7e043db4d617f265b7f1ad360f6b9033331d422d151a8082d6
 RQ1-P2-FG-13,RQ1,P2-FG,채택한 난수,4674,바이트,의무 미충족을 포함한 연속 실행,harness/land-results/FG.json,local.counts.accepted,7c2e56f91fd95a7e043db4d617f265b7f1ad360f6b9033331d422d151a8082d6
+RQ1-P2-FB-04,RQ1,P2-FB,의무 미충족,8,개,FB 개발 표본,harness/land-results/FB.json,local.outcomes.SHORTFALL,bb025a5cda66ca648493b051df3a1c7fe509f5c4d5053dded027c7db74660ada
+RQ1-P2-FB-05,RQ1,P2-FB,일반 근접전,176,개,FB 개발 표본,harness/land-results/FB.json,local.outcomes.ASSAULT,bb025a5cda66ca648493b051df3a1c7fe509f5c4d5053dded027c7db74660ada
+RQ1-P2-FB-06,RQ1,P2-FB,정찰공격,40,개,FB 개발 표본,harness/land-results/FB.json,local.outcomes.PROBE,bb025a5cda66ca648493b051df3a1c7fe509f5c4d5053dded027c7db74660ada
+RQ1-P2-FC-02,RQ1,P2-FC,단일 표적 선택,96,건,FC 개발 표본,harness/land-results/FC.json,local.results.single,241f107ef5bdabe6bbbdaeb96b5278aefeb1c8f9502f66cbcbcc427ca7f72be0
+RQ1-P2-FC-03,RQ1,P2-FC,두 표적 중 첫 선택,224,건,FC 개발 표본,harness/land-results/FC.json,local.results.paired,241f107ef5bdabe6bbbdaeb96b5278aefeb1c8f9502f66cbcbcc427ca7f72be0
+RQ1-P2-FC-04,RQ1,P2-FC,행동점 초과,224,건,FC 개발 표본,harness/land-results/FC.json,local.results.over_budget,241f107ef5bdabe6bbbdaeb96b5278aefeb1c8f9502f66cbcbcc427ca7f72be0
+RQ1-P2-FC-05,RQ1,P2-FC,포획 확인,197,건,FC 개발 표본,harness/land-results/FC.json,local.results.captured_check,241f107ef5bdabe6bbbdaeb96b5278aefeb1c8f9502f66cbcbcc427ca7f72be0
+RQ1-P2-FC-06,RQ1,P2-FC,관측한 판정 열,3,개,FC 개발 표본,harness/land-results/FC.json,local.observed_columns,241f107ef5bdabe6bbbdaeb96b5278aefeb1c8f9502f66cbcbcc427ca7f72be0
+RQ1-P2-FC-07,RQ1,P2-FC,가능한 판정 열,4,개,FC 개발 표본,harness/land-results/FC.json,local.possible_columns,241f107ef5bdabe6bbbdaeb96b5278aefeb1c8f9502f66cbcbcc427ca7f72be0
+RQ1-P2-FC-08,RQ1,P2-FC,별도 사기 경계 검사,2880,건,FC 개발 표본,harness/land-results/FC.json,local.separate_band_checks,241f107ef5bdabe6bbbdaeb96b5278aefeb1c8f9502f66cbcbcc427ca7f72be0
+RQ1-P2-FC-09,RQ1,P2-FC,채택한 난수,2560,개,FC 개발 표본,harness/land-results/FC.json,local.accepted,241f107ef5bdabe6bbbdaeb96b5278aefeb1c8f9502f66cbcbcc427ca7f72be0
+RQ1-P2-FC-10,RQ1,P2-FC,소비한 난수,2615,바이트,FC 개발 표본,harness/land-results/FC.json,local.draws,241f107ef5bdabe6bbbdaeb96b5278aefeb1c8f9502f66cbcbcc427ca7f72be0
+RQ1-P2-FD-03,RQ1,P2-FD,방어 손실 배분 후보,1850,개,FD 개발 표본,harness/land-results/FD.json,local.counts.defense_options,cafd0d9c4ab43b854d05166e74abf925c49dbe3e4889c5f35910b133bf92c416
+RQ1-P2-FD-04,RQ1,P2-FD,배분 후보가 여러 개인 교전,54,건,FD 개발 표본,harness/land-results/FD.json,local.counts.nonunique,cafd0d9c4ab43b854d05166e74abf925c49dbe3e4889c5f35910b133bf92c416
+RQ1-P2-FD-05,RQ1,P2-FD,방어 측 편제점 손실,95,점,FD 개발 표본,harness/land-results/FD.json,local.counts.defender_losses,cafd0d9c4ab43b854d05166e74abf925c49dbe3e4889c5f35910b133bf92c416
+RQ1-P2-FD-06,RQ1,P2-FD,추가 난수 소비,201,바이트,FD 개발 표본,harness/land-results/FD.json,local.counts.additional_bytes,cafd0d9c4ab43b854d05166e74abf925c49dbe3e4889c5f35910b133bf92c416
+RQ1-P2-FD-07,RQ1,P2-FD,포획표와 예시가 다른 눈,38,건,FD 개발 표본,harness/land-results/FD.json,local.counts.conflicting_rolls,cafd0d9c4ab43b854d05166e74abf925c49dbe3e4889c5f35910b133bf92c416
+RQ1-P2-FD-08,RQ1,P2-FD,해석별 포로 수 차이,1,건,FD 개발 표본,harness/land-results/FD.json,local.counts.changed_counts,cafd0d9c4ab43b854d05166e74abf925c49dbe3e4889c5f35910b133bf92c416
+RQ1-P2-FD-09,RQ1,P2-FD,둘째 표적 잔여,224,건,FD 개발 표본,harness/land-results/FD.json,local.counts.pending,cafd0d9c4ab43b854d05166e74abf925c49dbe3e4889c5f35910b133bf92c416
+RQ1-P2-FD-10,RQ1,P2-FD,둘째 표적 판정,0,건,FD 개발 표본,harness/land-results/FD.json,local.second_resolved,cafd0d9c4ab43b854d05166e74abf925c49dbe3e4889c5f35910b133bf92c416
+RQ1-P2-FE-02,RQ1,P2-FE,인계 검토 대상,320,건,FE 개발 표본,harness/land-results/FE.json,local.cases,ffb76bf282f92f6faa444c14015909f9852e29bb4ab566139bc87015eccdd742
+RQ1-P2-FE-03,RQ1,P2-FE,포로 없이 종료,123,건,FE 개발 표본,harness/land-results/FE.json,local.counts.clear,ffb76bf282f92f6faa444c14015909f9852e29bb4ab566139bc87015eccdd742
+RQ1-P2-FE-04,RQ1,P2-FE,인계한 포로 편제점,209,점,FE 개발 표본,harness/land-results/FE.json,local.counts.prisoners,ffb76bf282f92f6faa444c14015909f9852e29bb4ab566139bc87015eccdd742
+RQ1-P2-FE-05,RQ1,P2-FE,경비 후보,1182,개,FE 개발 표본,harness/land-results/FE.json,local.counts.eligible,ffb76bf282f92f6faa444c14015909f9852e29bb4ab566139bc87015eccdd742
+RQ1-P2-FE-06,RQ1,P2-FE,차출 시 감편되는 후보,7,개,FE 개발 표본,harness/land-results/FE.json,local.counts.shell_options,ffb76bf282f92f6faa444c14015909f9852e29bb4ab566139bc87015eccdd742
+RQ1-P2-FE-07,RQ1,P2-FE,실제 선택한 감편 후보,0,개,FE 개발 표본,harness/land-results/FE.json,local.counts.chosen_shell,ffb76bf282f92f6faa444c14015909f9852e29bb4ab566139bc87015eccdd742
+RQ1-P2-FE-08,RQ1,P2-FE,둘째 표적이 남은 인계,140,건,FE 개발 표본,harness/land-results/FE.json,local.counts.pending,ffb76bf282f92f6faa444c14015909f9852e29bb4ab566139bc87015eccdd742
+RQ1-P2-FE-09,RQ1,P2-FE,호위 시점 미확정 시 보류,197,건,FE 개발 표본,harness/land-results/FE.json,local.counts.alternate_held,ffb76bf282f92f6faa444c14015909f9852e29bb4ab566139bc87015eccdd742
+RQ1-P2-FE-10,RQ1,P2-FE,호송 이동,0,건,FE 개발 표본,harness/land-results/FE.json,local.convoy_moves,ffb76bf282f92f6faa444c14015909f9852e29bb4ab566139bc87015eccdd742
+RQ1-P2-FE-20261228-01,RQ1,P2-FE,기존 공개 시험,2691,건,AD~FA 고유 ID,harness/regression/P2-FB-FE-20261228.json,public.prior_tests,7f95e032f37822b56bbeccc8cdd1b2230cb7e52add5c616c1fee0cbdd7549f69
+RQ1-P2-FE-20261228-02,RQ1,P2-FE,신규 공개 시험,70,건,FB~FE 고유 ID,harness/regression/P2-FB-FE-20261228.json,public.new_tests,7f95e032f37822b56bbeccc8cdd1b2230cb7e52add5c616c1fee0cbdd7549f69
+RQ1-P2-FE-20261228-03,RQ1,P2-FE,통과한 공개 시험,2761,건,FE 누적 고유 ID,harness/regression/P2-FB-FE-20261228.json,public.tests,7f95e032f37822b56bbeccc8cdd1b2230cb7e52add5c616c1fee0cbdd7549f69
+RQ1-P2-FE-20261228-04,RQ1,P2-FE,공개 시험 구간,19,개,AD~FE,harness/regression/P2-FB-FE-20261228.json,public.test_batches,7f95e032f37822b56bbeccc8cdd1b2230cb7e52add5c616c1fee0cbdd7549f69
+RQ1-P2-FE-20261228-05,RQ1,P2-FE,공개 기록 연결,131,쌍,AD~FE,harness/regression/P2-FB-FE-20261228.json,public.previous_links,7f95e032f37822b56bbeccc8cdd1b2230cb7e52add5c616c1fee0cbdd7549f69
+RQ1-P2-FE-20261228-06,RQ1,P2-FE,등록 파일,501,개,FE 누적,harness/regression/P2-FB-FE-20261228.json,public.registered_files,7f95e032f37822b56bbeccc8cdd1b2230cb7e52add5c616c1fee0cbdd7549f69
+RQ1-P2-FE-20261228-07,RQ1,P2-FE,기준 해시와 일치한 원장,132,개,AD~FE 저장본,harness/regression/P2-FB-FE-20261228.json,private.anchor_matches,7f95e032f37822b56bbeccc8cdd1b2230cb7e52add5c616c1fee0cbdd7549f69
+RQ1-P2-FE-20261228-08,RQ1,P2-FE,원장 전체 행,53411,행,AD~FE 저장본,harness/regression/P2-FB-FE-20261228.json,private.sealed_rows,7f95e032f37822b56bbeccc8cdd1b2230cb7e52add5c616c1fee0cbdd7549f69
+RQ1-P2-FE-20261228-09,RQ1,P2-FE,실행 전후 변경된 원장,0,개,AD~FE 저장본,harness/regression/P2-FB-FE-20261228.json,private.changed_ledgers,7f95e032f37822b56bbeccc8cdd1b2230cb7e52add5c616c1fee0cbdd7549f69
+RQ1-P2-FE-20261228-10,RQ1,P2-FE,일치한 재생성 요약,4,개,FB~FE의 FE 기준 재현,harness/regression/P2-FB-FE-20261228.json,private.matched_summaries,7f95e032f37822b56bbeccc8cdd1b2230cb7e52add5c616c1fee0cbdd7549f69
+RQ1-P2-FE-20261228-11,RQ1,P2-FE,일치한 재생성 행,880,행,FB~FE의 FE 기준 재현,harness/regression/P2-FB-FE-20261228.json,private.matched_rows,7f95e032f37822b56bbeccc8cdd1b2230cb7e52add5c616c1fee0cbdd7549f69
+RQ1-P2-FE-20261228-12,RQ1,P2-FE,최초 커밋에서 일치한 행,880,행,FB~FE의 최초 버전 재현,harness/regression/P2-FB-FE-20261228.json,private.historical_matched_rows,7f95e032f37822b56bbeccc8cdd1b2230cb7e52add5c616c1fee0cbdd7549f69
+RQ1-P2-FE-20261228-13,RQ1,P2-FE,고유 체크포인트,1176,건,FB~FE 상위 단계 중복 제외,harness/regression/P2-FB-FE-20261228.json,replay.unique,7f95e032f37822b56bbeccc8cdd1b2230cb7e52add5c616c1fee0cbdd7549f69
+RQ1-P2-FE-20261228-14,RQ1,P2-FE,엔진 복원 일치,1176,건,FB~FE 체크포인트,harness/regression/P2-FB-FE-20261228.json,replay.engine_restored,7f95e032f37822b56bbeccc8cdd1b2230cb7e52add5c616c1fee0cbdd7549f69
+RQ1-P2-FE-20261228-15,RQ1,P2-FE,독립 최종 상태 일치,1176,건,FB~FE 체크포인트,harness/regression/P2-FB-FE-20261228.json,replay.independent_state_matches,7f95e032f37822b56bbeccc8cdd1b2230cb7e52add5c616c1fee0cbdd7549f69
+RQ1-P2-FE-20261228-16,RQ1,P2-FE,명령별 상태 해시 일치,1917,건,FB~FE,harness/regression/P2-FB-FE-20261228.json,replay.independent_event_matches,7f95e032f37822b56bbeccc8cdd1b2230cb7e52add5c616c1fee0cbdd7549f69
+RQ1-P2-FE-20261228-17,RQ1,P2-FE,명령 없이 종료한 체크포인트,123,건,FE 포로 없음,harness/regression/P2-FB-FE-20261228.json,replay.no_command,7f95e032f37822b56bbeccc8cdd1b2230cb7e52add5c616c1fee0cbdd7549f69
+RQ1-P2-FE-20261228-18,RQ1,P2-FE,추가 난수 소비,2816,바이트,FC와 FD 연속 소비,harness/regression/P2-FB-FE-20261228.json,replay.new_draw_bytes,7f95e032f37822b56bbeccc8cdd1b2230cb7e52add5c616c1fee0cbdd7549f69
+RQ1-P2-FE-20261228-19,RQ1,P2-FE,채택한 난수,2757,개,FC와 FD 연속 소비,harness/regression/P2-FB-FE-20261228.json,replay.accepted_rolls,7f95e032f37822b56bbeccc8cdd1b2230cb7e52add5c616c1fee0cbdd7549f69
+RQ1-P2-FE-20261228-20,RQ1,P2-FE,거절된 난수,59,바이트,FC와 FD 연속 소비,harness/regression/P2-FB-FE-20261228.json,replay.rejected_bytes,7f95e032f37822b56bbeccc8cdd1b2230cb7e52add5c616c1fee0cbdd7549f69
+RQ1-P2-FE-20261228-21,RQ1,P2-FE,표적이 두 개인 통과 배정,112,개,FC 두 표적 선택 수를 2로 나눈 값,harness/regression/P2-FB-FE-20261228.json,fc.two_target_assignments,7f95e032f37822b56bbeccc8cdd1b2230cb7e52add5c616c1fee0cbdd7549f69
+RQ1-P2-FE-20261228-22,RQ1,P2-FE,신규 시험,18,건,FB 단일 단계,harness/regression/P2-FB-FE-20261228.json,stages.FB.added_tests,7f95e032f37822b56bbeccc8cdd1b2230cb7e52add5c616c1fee0cbdd7549f69
+RQ1-P2-FE-20261228-23,RQ1,P2-FE,재현한 원장 행,24,행,FB 단일 단계,harness/regression/P2-FB-FE-20261228.json,stages.FB.rows,7f95e032f37822b56bbeccc8cdd1b2230cb7e52add5c616c1fee0cbdd7549f69
+RQ1-P2-FE-20261228-24,RQ1,P2-FE,저장 체크포인트,216,건,FB 단일 단계,harness/regression/P2-FB-FE-20261228.json,stages.FB.checkpoints,7f95e032f37822b56bbeccc8cdd1b2230cb7e52add5c616c1fee0cbdd7549f69
+RQ1-P2-FE-20261228-25,RQ1,P2-FE,재생한 명령,1080,건,FB 단일 단계,harness/regression/P2-FB-FE-20261228.json,stages.FB.commands,7f95e032f37822b56bbeccc8cdd1b2230cb7e52add5c616c1fee0cbdd7549f69
+RQ1-P2-FE-20261228-26,RQ1,P2-FE,신규 시험,20,건,FC 단일 단계,harness/regression/P2-FB-FE-20261228.json,stages.FC.added_tests,7f95e032f37822b56bbeccc8cdd1b2230cb7e52add5c616c1fee0cbdd7549f69
+RQ1-P2-FE-20261228-27,RQ1,P2-FE,재현한 원장 행,216,행,FC 단일 단계,harness/regression/P2-FB-FE-20261228.json,stages.FC.rows,7f95e032f37822b56bbeccc8cdd1b2230cb7e52add5c616c1fee0cbdd7549f69
+RQ1-P2-FE-20261228-28,RQ1,P2-FE,저장 체크포인트,320,건,FC 단일 단계,harness/regression/P2-FB-FE-20261228.json,stages.FC.checkpoints,7f95e032f37822b56bbeccc8cdd1b2230cb7e52add5c616c1fee0cbdd7549f69
+RQ1-P2-FE-20261228-29,RQ1,P2-FE,재생한 명령,320,건,FC 단일 단계,harness/regression/P2-FB-FE-20261228.json,stages.FC.commands,7f95e032f37822b56bbeccc8cdd1b2230cb7e52add5c616c1fee0cbdd7549f69
+RQ1-P2-FE-20261228-30,RQ1,P2-FE,신규 시험,17,건,FD 단일 단계,harness/regression/P2-FB-FE-20261228.json,stages.FD.added_tests,7f95e032f37822b56bbeccc8cdd1b2230cb7e52add5c616c1fee0cbdd7549f69
+RQ1-P2-FE-20261228-31,RQ1,P2-FE,재현한 원장 행,320,행,FD 단일 단계,harness/regression/P2-FB-FE-20261228.json,stages.FD.rows,7f95e032f37822b56bbeccc8cdd1b2230cb7e52add5c616c1fee0cbdd7549f69
+RQ1-P2-FE-20261228-32,RQ1,P2-FE,저장 체크포인트,320,건,FD 단일 단계,harness/regression/P2-FB-FE-20261228.json,stages.FD.checkpoints,7f95e032f37822b56bbeccc8cdd1b2230cb7e52add5c616c1fee0cbdd7549f69
+RQ1-P2-FE-20261228-33,RQ1,P2-FE,재생한 명령,320,건,FD 단일 단계,harness/regression/P2-FB-FE-20261228.json,stages.FD.commands,7f95e032f37822b56bbeccc8cdd1b2230cb7e52add5c616c1fee0cbdd7549f69
+RQ1-P2-FE-20261228-34,RQ1,P2-FE,신규 시험,15,건,FE 단일 단계,harness/regression/P2-FB-FE-20261228.json,stages.FE.added_tests,7f95e032f37822b56bbeccc8cdd1b2230cb7e52add5c616c1fee0cbdd7549f69
+RQ1-P2-FE-20261228-35,RQ1,P2-FE,재현한 원장 행,320,행,FE 단일 단계,harness/regression/P2-FB-FE-20261228.json,stages.FE.rows,7f95e032f37822b56bbeccc8cdd1b2230cb7e52add5c616c1fee0cbdd7549f69
+RQ1-P2-FE-20261228-36,RQ1,P2-FE,저장 체크포인트,320,건,FE 단일 단계,harness/regression/P2-FB-FE-20261228.json,stages.FE.checkpoints,7f95e032f37822b56bbeccc8cdd1b2230cb7e52add5c616c1fee0cbdd7549f69
+RQ1-P2-FE-20261228-37,RQ1,P2-FE,재생한 명령,197,건,FE 단일 단계,harness/regression/P2-FB-FE-20261228.json,stages.FE.commands,7f95e032f37822b56bbeccc8cdd1b2230cb7e52add5c616c1fee0cbdd7549f69
