@@ -104,6 +104,7 @@ _MODULES = (
     "artillery_refit",
     "muster_calendar",
     "service_lifecycle",
+    "special_post",
 )
 
 
