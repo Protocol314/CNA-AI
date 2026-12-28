@@ -98,6 +98,7 @@ _MODULES = (
     "first_line",
     "entry_identity",
     "entry_dates",
+    "group_arrivals",
 )
 
 
