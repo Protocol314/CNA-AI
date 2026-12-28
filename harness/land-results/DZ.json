@@ -1,0 +1,77 @@
+{
+  "added_tests": [
+    "tests_land.test_entry_identity.Identity.test_all_cross_labels_against_permutations",
+    "tests_land.test_entry_identity.Identity.test_ambiguous_interchange_with_unused_alternative",
+    "tests_land.test_entry_identity.Identity.test_counter_equivalence_is_not_identity",
+    "tests_land.test_entry_identity.Identity.test_distinct_designation_but_correct_abbreviation",
+    "tests_land.test_entry_identity.Identity.test_duplicate_event_position_or_origin",
+    "tests_land.test_entry_identity.Identity.test_extra_patch_outside_scope",
+    "tests_land.test_entry_identity.Identity.test_future_event_must_match_its_slot",
+    "tests_land.test_entry_identity.Identity.test_independent_disagreement_blocks_only_its_record",
+    "tests_land.test_entry_identity.Identity.test_independent_sources",
+    "tests_land.test_entry_identity.Identity.test_matching_question_marks_cannot_supply_evidence",
+    "tests_land.test_entry_identity.Identity.test_no_legacy_reinforcement_or_early_return",
+    "tests_land.test_entry_identity.Identity.test_no_name_match",
+    "tests_land.test_entry_identity.Identity.test_no_new_arrival_from_date",
+    "tests_land.test_entry_identity.Identity.test_no_opening_from_undocumented_slot",
+    "tests_land.test_entry_identity.Identity.test_no_partial_or_swapped_reads",
+    "tests_land.test_entry_identity.Identity.test_no_unapproved_or_cross_target_patch",
+    "tests_land.test_entry_identity.Identity.test_original_remains_immutable",
+    "tests_land.test_entry_identity.Identity.test_same_number_different_size_or_type",
+    "tests_land.test_entry_identity.Identity.test_same_parent_and_distinct_printed_abbreviation",
+    "tests_land.test_entry_identity.Identity.test_scan_is_not_the_correction",
+    "tests_land.test_entry_identity.Identity.test_ship_cannot_receive_land_grant",
+    "tests_land.test_entry_identity.Identity.test_stripe_and_symbol_fixes_are_local",
+    "tests_land.test_entry_identity.Identity.test_three_way_interchange",
+    "tests_land.test_entry_identity.Identity.test_two_patches_to_one_field",
+    "tests_land.test_entry_identity.Identity.test_unreadable_time_and_invalid_stage",
+    "tests_land.test_entry_identity.Identity.test_wrong_before_value_or_unsupported_field",
+    "tests_land.test_entry_identity.Identity.test_wrong_temporal_scope"
+  ],
+  "files": {
+    "harness/land_entry_identity.py": "5a1d03300b7d2f5f2a6f3b1b8f59be7acc488672e0a94334d6370c1911e7a530",
+    "harness/land_local_check.py": "8c14b2199e3d42074b8b211495acb24173df7494d3db1877adc0475f5616eb6b",
+    "land/REVIEW.md": "23c64376bdae1114a480392919405422c05e80ecfb7f6e6499b2be45e480a13f",
+    "land/entry_identity.py": "3592083ac64c80401ba738f2098e120702e53d3202bb5c750386d5d328101ede",
+    "tests_land/test_entry_identity.py": "2267cbbfa6a32f62ce86b52f0623fa45c49f51282a9b50ce70a640a8ffcc6369"
+  },
+  "local": {
+    "activated": 0,
+    "anchor": "68e92eb482787ad147f616acbbceabf167046885919c4daf6081724e4b8e4d92",
+    "applied": 4,
+    "contrasts": 6,
+    "layouts": {
+      "0A": {
+        "receipts": 90,
+        "withheld": 32
+      },
+      "0B": {
+        "receipts": 90,
+        "withheld": 32
+      },
+      "1A": {
+        "receipts": 90,
+        "withheld": 32
+      },
+      "1B": {
+        "receipts": 90,
+        "withheld": 32
+      }
+    },
+    "name_only": 2,
+    "opening": 4,
+    "pending": 1,
+    "reviewed": 8,
+    "strict_grants": 0
+  },
+  "passing": 2158,
+  "previous": "6b0ab46af85029b1e3c476c287804df929042084bf61f1846f428aebb1459013",
+  "refs": "§§4.42·4.44b·8.96·59.2·59.42·60.31·60.41·64.3, OA-3·DM·DQ·DX·DY",
+  "result": "개전 재검토 4개와 혼동 가능 실물 4개를 독립 대조했다. 직접 정정 4건은 본부 띠 1건, 병과 기호 2건, 개전일 1건이다. 날짜의 기존 전사·재판독·정정과 별개 대대의 후속 도착을 구분했다. 정정 하나씩 제거 및 옛 두 시점의 중복 도착 6건을 차단했다. 다른 보류 표식 32개를 매회 수령 대상에서 제외한 채 4안 모두 1선 배정 90건씩을 검증했다.",
+  "review": "최초 모듈 부재를 확인했다. 독립 검토에서 날짜·사건 384건과 정정 108건을 대조했다. 상호 교환 가능한 연결, 미판독 기호, 별도 개전 근거 누락 등 실패 4건을 재현해 수정하고 약칭 조합 27건의 가능한 순열과 대조했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-DZ",
+  "strict": "BLOCKED",
+  "title": "개전 실물의 독립 대조와 도착일 정정 후 1선 인계",
+  "unresolved": "후속 비교 대상 1개의 인쇄 시점과 D05 이력의 차이는 미결로 분리했다. 판독명만 맞는 2개는 약칭을 자동 개명하지 않았다. 증원·철수 전체 및 모든 정정의 정식 승인은 보류한다."
+}

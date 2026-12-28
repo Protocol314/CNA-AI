@@ -96,6 +96,7 @@ _MODULES = (
     "opening_stacks",
     "deployment_search",
     "first_line",
+    "entry_identity",
 )
 
 
