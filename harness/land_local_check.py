@@ -112,6 +112,7 @@ _MODULES = (
     "seam_options",
     "depot_ground",
     "opening_depots",
+    "opening_manifest",
 )
 
 
