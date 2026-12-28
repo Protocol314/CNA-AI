@@ -1,0 +1,65 @@
+{
+  "added_tests": [
+    "tests_land.test_opening_lift.Seats.test_attachment_in_one_cell_and_no_school",
+    "tests_land.test_opening_lift.Seats.test_both_sides",
+    "tests_land.test_opening_lift.Seats.test_choice_of_beneficiary",
+    "tests_land.test_opening_lift.Seats.test_combinations",
+    "tests_land.test_opening_lift.Seats.test_equal_speed_mixed",
+    "tests_land.test_opening_lift.Seats.test_fewer_than_full_strength_not_enough",
+    "tests_land.test_opening_lift.Seats.test_invalid_fleet",
+    "tests_land.test_opening_lift.Seats.test_invalid_rules",
+    "tests_land.test_opening_lift.Seats.test_manifest",
+    "tests_land.test_opening_lift.Seats.test_mixed_unknown_speed",
+    "tests_land.test_opening_lift.Seats.test_no_assignment_right",
+    "tests_land.test_opening_lift.Seats.test_no_duplicate_or_post_resolution",
+    "tests_land.test_opening_lift.Seats.test_no_exponential_limit",
+    "tests_land.test_opening_lift.Seats.test_original_holds_and_instructor",
+    "tests_land.test_opening_lift.Seats.test_printed_plus_is_no_ride",
+    "tests_land.test_opening_lift.Seats.test_profile_and_replay_only",
+    "tests_land.test_opening_lift.Seats.test_projection_mutation",
+    "tests_land.test_opening_lift.Seats.test_receipt_mutation",
+    "tests_land.test_opening_lift.Seats.test_reuse",
+    "tests_land.test_opening_lift.Seats.test_synthetic_reservations",
+    "tests_land.test_opening_lift.Seats.test_tamper_and_resume",
+    "tests_land.test_opening_lift.Seats.test_unconfirmed_group"
+  ],
+  "files": {
+    "harness/land_local_check.py": "b96c646ef4a2435e4a6411ea605f1dc1c7829553518798889bac18b0744c1048",
+    "harness/land_opening_lift.py": "bd120d3d7a25789a52a25e10eeed03769bca28c15ce16848859897d6a3970347",
+    "land/REVIEW.md": "894ae938b884349f0b8b8d50b4f97db04ab5743dd1198e7bb2a7da7de8441485",
+    "land/engine.py": "42e36fdda038ff8665a163347a0d65725de38046c079469d47e58909fa0ff5f0",
+    "land/opening_lift.py": "e9dbd10a0677166b8f38e9ed182eb6f35201df9cb998faff1df906d74a625a48",
+    "tests_land/test_opening_lift.py": "2ea7c860d70bfcec3bc58bdeae9ef807f41a52737ebc0381990a42c0ddd87391"
+  },
+  "local": {
+    "activated": 0,
+    "anchor": "3ea85e5c7858527bf11316679d7cd5f89a16c6f40167faa3b17efc549c75b1bf",
+    "cases": 16,
+    "counts": {
+      "ALONE_NO_TRUCK": 56,
+      "AX_BOARD": 240,
+      "AX_WALK": 320,
+      "CW_BOARD": 24,
+      "CW_WALK": 88,
+      "MARKED_ON_FOOT": 16,
+      "MIXED": 72,
+      "UNRATED": 0
+    },
+    "maxima": [
+      33
+    ],
+    "orders": 672,
+    "states": 50424,
+    "strict_grants": 0
+  },
+  "passing": 2536,
+  "previous": "2e511034ce3c3824acd3e47f30065efda21f715dbfc1238ce8f7716f0ab07016",
+  "refs": "§§3.4·4.46·6.3·8.17~18·8.91~99·49.4·53·54.2, AH·DY·EP·EQ, ADR ER-01",
+  "result": "8개 배치에서 안마다 추축 35개와 영연방 7개 대대를 선별했다. 각 안에서 전원 보행과 승차 수를 최대화한 배정을 비교해 합계 16건 672명령을 재생했다. 다른 임무를 예약하지 않은 이 표본에서만 최대 승차는 안마다 33개 대대였다. 통제 부대별로 남은 차량과 다음 대대를 기준으로 총 50,424개 상태를 검토했다.",
+  "review": "최초 모듈 누락을 확인했다. 독립 대조한 합성 수송량 640조건은 일치했다. 검토자가 지적한 진영별 총량 불일치, 같은 배속 묶음의 위치·보류 충돌, 지나치게 큰 배율의 수락을 시험에서 재현해 차단했다. 원본 자료로 다시 실행했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-ER",
+  "strict": "BLOCKED",
+  "title": "개전 일반 보병의 승차와 통제 부대별 차급 검산",
+  "unresolved": "배정은 조직 시점의 첫 탑승 계획이다. 전체 편제와 보급품을 포함한 수송 가능성, 연료·교전·응집도, 차급별 속도가 다른 혼용, 개별 이동과 정식 승인은 UNRESOLVED다."
+}
