@@ -106,6 +106,7 @@ _MODULES = (
     "service_lifecycle",
     "special_post",
     "reserve_trucks",
+    "opening_armor",
 )
 
 

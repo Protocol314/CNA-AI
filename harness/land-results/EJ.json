@@ -1,0 +1,60 @@
+{
+  "added_tests": [
+    "tests_land.test_opening_armor.Armor.test_bad_inputs",
+    "tests_land.test_opening_armor.Armor.test_catalogs",
+    "tests_land.test_opening_armor.Armor.test_city_stacking_boundary",
+    "tests_land.test_opening_armor.Armor.test_complete_distribution_count",
+    "tests_land.test_opening_armor.Armor.test_control",
+    "tests_land.test_opening_armor.Armor.test_distinct_and_same_root",
+    "tests_land.test_opening_armor.Armor.test_earlier_or_enemy",
+    "tests_land.test_opening_armor.Armor.test_illegal_pair_and_partial_return",
+    "tests_land.test_opening_armor.Armor.test_model_split",
+    "tests_land.test_opening_armor.Armor.test_no_dead_end",
+    "tests_land.test_opening_armor.Armor.test_one_location",
+    "tests_land.test_opening_armor.Armor.test_plate_split",
+    "tests_land.test_opening_armor.Armor.test_preexisting_overload",
+    "tests_land.test_opening_armor.Armor.test_preexisting_uncertainty",
+    "tests_land.test_opening_armor.Armor.test_recipient_holds_are_disclosed",
+    "tests_land.test_opening_armor.Armor.test_replay",
+    "tests_land.test_opening_armor.Armor.test_reserve",
+    "tests_land.test_opening_armor.Armor.test_seal_and_visibility",
+    "tests_land.test_opening_armor.Armor.test_size"
+  ],
+  "files": {
+    "harness/land_local_check.py": "4b90b6b619326fcdfe7217e64c20b53aa14911cda28b018a7c5123656c277120",
+    "harness/land_opening_armor.py": "2a01ab7631660c78add558cce58e0a00779e6ce252be584f204ec41d5fa59435",
+    "land/REVIEW.md": "441b3faef74de4a8b98605778a22f3668d44d25070118273644ec8d889ecd395",
+    "land/engine.py": "9d052ed9c259efe60ec174d133c5dfaa45973ce001f2a2957b8f78e23d91fe04",
+    "land/opening_armor.py": "40c9f436277dfbaed036f0d1ce5c44482061c447d6a0d31f82beb6757c704879",
+    "tests_land/test_opening_armor.py": "40b2075dd1d7b6a4c23a004453ccca68539a10544bef8ad3d513cf6e0e0ae897"
+  },
+  "local": {
+    "activated": 0,
+    "anchor": "a42beaf64c65cd0e8bc599f2d3afd03681236b254ee8184aa7fc3da7089e3236",
+    "cases": {
+      "CELL": 8,
+      "MODEL": 16,
+      "POINT": 24
+    },
+    "layouts": 4,
+    "orders": 204,
+    "per_layout": {
+      "clear": 200,
+      "no_holds": 19900,
+      "pairs": 23436,
+      "same_parent": 785,
+      "units": 217
+    },
+    "strict_grants": 0
+  },
+  "passing": 2375,
+  "previous": "25ff0d8dfe68f436e210f3b45204d0c746c7606128b8a78fa81daca722e3567c",
+  "refs": "§§9.2·9.4·20.3·22.1~5·59.2·60.31·60.41, DN·DO·DW·DX, ADR EJ-01",
+  "result": "개전 4안의 추가 장갑 정찰 배속 쌍을 각각 23,436개 전수 대조했다. 보류 없는 쌍 19,900개, 같은 상위 배속 뿌리 785개다. 보충점 선택과 파손 전차 단일 칸·형식별·점별 분산 8·16·24회에 명령 204개를 재생했다.",
+  "review": "미구현 모듈 실패 후 독립 합성 검토 828조합·63회 복원에서 기존 적재 초과·불확정 배치의 인계 오류를 재현했다. 선행 점유 전체와 보충점의 추가 수용량을 따로 검사해 신규 19건과 원본 48건을 재검증했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-EJ",
+  "strict": "BLOCKED",
+  "title": "개전 추가 장갑 정찰점과 파손 전차",
+  "unresolved": "직접 배속과 보충점의 혼합, 일반 보충형으로의 전환, 수령부대 지정과 전력·감편 재산정, 도시 내 파손분의 분산 단위는 보류한다. 개전 배치로 수리·전투를 자동 승인하지 않는다."
+}
