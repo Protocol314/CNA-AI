@@ -1,0 +1,56 @@
+{
+  "added_tests": [
+    "tests_land.test_reserve_trucks.Convoys.test_blocked_does_not_leak",
+    "tests_land.test_reserve_trucks.Convoys.test_built_in_city",
+    "tests_land.test_reserve_trucks.Convoys.test_conflicting_index",
+    "tests_land.test_reserve_trucks.Convoys.test_conserve_and_exclude_attached",
+    "tests_land.test_reserve_trucks.Convoys.test_depot",
+    "tests_land.test_reserve_trucks.Convoys.test_forged_amounts",
+    "tests_land.test_reserve_trucks.Convoys.test_genuine_combat_required",
+    "tests_land.test_reserve_trucks.Convoys.test_large_lot",
+    "tests_land.test_reserve_trucks.Convoys.test_manifest_and_view",
+    "tests_land.test_reserve_trucks.Convoys.test_order_by_side",
+    "tests_land.test_reserve_trucks.Convoys.test_positive_interval_is_still_present",
+    "tests_land.test_reserve_trucks.Convoys.test_repeated_origin",
+    "tests_land.test_reserve_trucks.Convoys.test_replayed_only",
+    "tests_land.test_reserve_trucks.Convoys.test_scopes",
+    "tests_land.test_reserve_trucks.Convoys.test_split",
+    "tests_land.test_reserve_trucks.Convoys.test_stale_or_incomplete_prior",
+    "tests_land.test_reserve_trucks.Convoys.test_town_and_oasis",
+    "tests_land.test_reserve_trucks.Convoys.test_unauthorized_move",
+    "tests_land.test_reserve_trucks.Convoys.test_unexpected_schema",
+    "tests_land.test_reserve_trucks.Convoys.test_untrusted_site"
+  ],
+  "files": {
+    "harness/land_local_check.py": "abc563217da802e96bc68713921fabe5934be4620d27ca673c0a2e152a03d56b",
+    "harness/land_reserve_trucks.py": "83796a26c0f4d135f79768fab4d7257fd86f5138002315f845a81e01f806d4fa",
+    "land/REVIEW.md": "d80a3bd2c05230684691a9ab61bba5ee6ce3bea70b1140d50b9645789fbd963d",
+    "land/engine.py": "4a44c2fcbfbde21270d88071d7063f85d043903f9624ade11027ecedc8c0566a",
+    "land/reserve_trucks.py": "3454238273c32997416fbfefd6c682c690b10ffc1a121126c5cc2997bad12ae4",
+    "tests_land/test_reserve_trucks.py": "38e8c3701315b390bd72d86864ddb48fb2097d3ca01d0923c39c9de94712720b"
+  },
+  "local": {
+    "activated": 0,
+    "anchor": "03d23e4a86ed65961be82d71a8ecd46828545493817c9ec836aafd89e897eda9",
+    "candidates": {
+      "LIST": 64,
+      "PERMANENT": 69
+    },
+    "cases": 16,
+    "lines": 7,
+    "onmap": 38,
+    "orders": 396,
+    "sites": 40,
+    "strict_grants": 0
+  },
+  "passing": 2356,
+  "previous": "a5c37f70b9499baa3d63bdc10ad3a804ab6d597a06d6ff390976e61e1e28df5b",
+  "refs": "§§8.81~88·9.29·24.77~78·36.1~5·53.12~14·59.4~5·60.33~34·60.43~44·60.5·64.3, BA·DQ·DV·DX·DY",
+  "result": "초기 1선 배정 8건에 일반 수송·항공시설용 7개 행을 연결했다. 시설표와 상시 비행장을 포함한 비교안 16건을 실행해 배정 명령 396개와 차종별 원장·도로 단위를 검산했다. 40개 지점에서 배정 행과 위치의 조합은 시설표만 쓰면 64개, 예외를 반영하면 69개이며 추가 위치에도 실제 배정했다.",
+  "review": "모듈 부재 후 공개 독립 검토에서 자격 1,344건, 분할 배정 331개 명령과 복원 12건이 일치했고 변조 50건을 거절했다. 양수 범위 전력으로 배정이 막힌 2건과 표식 없는 상시 시설 입력 거절을 재현해 고쳤다. 원본 두 판독과 기존 시설표의 지도상 50칸을 대조했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-EI",
+  "strict": "BLOCKED",
+  "title": "개전 2·3선 트럭과 수송대 배정",
+  "unresolved": "현행 배치 지점 38칸과 지도 밖 2구역에서 확인한 후보군이다. 지도 전체의 배치 가능 지점, 항공기·화물·지원부대, 최초 적재나 연료 소비와 이동은 인정하지 않는다."
+}

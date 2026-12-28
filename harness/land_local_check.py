@@ -105,6 +105,7 @@ _MODULES = (
     "muster_calendar",
     "service_lifecycle",
     "special_post",
+    "reserve_trucks",
 )
 
 
