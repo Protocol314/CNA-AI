@@ -53,14 +53,16 @@ def _after(steps,removed):
     return dict(before=steps,loss=removed,after=n,shell=shell)
 
 
-def _post(p,r,q,rows,die):
+def _post(p,r,q,rows,die,*,earlier=None):
     k,a,d,share=_parts(p,r)
     t=p["book"]["close"]
     require(die is not None if q["capture"] else die is None,"FD_ROLL")
     taken=encounter.clash["captured"](q["loss"],die,t) if q["capture"] else 0
     costs=dict(rows)
     require(canonical(rows) in [canonical(x) for x in q["orders"]],"FD_CHOICE")
-    saved=_after(a["steps"],q["loss"])
+    prior=0 if earlier is None else earlier["loss"]
+    saved=_after(a["steps"],prior+q["loss"])
+    saved.update(before=a["steps"]-prior,loss=q["loss"])
     troops={uid:_after(u["steps"],costs.get(uid,0)) for uid,u in d.items()}
     lost=sum(costs.values())
     committed=sum(u["steps"] for u in d.values())
@@ -69,7 +71,9 @@ def _post(p,r,q,rows,die):
     dd=dp(lost,committed,t)
     held=p["receipt"]["report"]["held"]
     pending={at:p["receipt"]["report"]["fronts"][at]["toe"] for at in r["pending"]}
-    require(saved["after"]==held+sum(pending.values())+share["toe"]-q["loss"],"FD_REMAINDER")
+    reserved=0 if earlier is None else earlier["assigned"]-prior
+    require(saved["after"]==held+reserved+sum(pending.values())+share["toe"]-q["loss"],
+            "FD_REMAINDER")
     require(taken<=q["loss"] and sum(d[key]["close"]*n for key,n in rows)==q["need"],
             "FD_RECONCILE")
     other=committed-lost

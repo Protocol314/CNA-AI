@@ -22,22 +22,29 @@ def _route(a,p):
     require(all(q["army"]["units"][k]["maximum"]==unit["steps"]
                 for k,unit in t["units"].items()),"FE_FULL")
     positions={}
+    pending=[]
     for at,site in p["sites"].items():
         head=site["head"]
         f=e["support"][at]
         feature,link=f["border"]
         require(site["edge"]==fc._INVERSE[feature] and
                 sheet_distance.distance(a["grid"],e["at"],at)==1,"FE_PATH")
-        terrain.quote(rules,"CW","line",False,"clear","clear",site["edge"],link,link,"normal")
+        try:
+            terrain.quote(rules,"CW","line",False,"clear","clear",site["edge"],link,link,"normal")
+        except ValueError as exc:
+            if not str(exc).startswith(("ILLEGAL_","UNRESOLVED_")):
+                raise
+            pending.append(at)
         weights=q["base"]["roots"][head]
         require(min(weights)==f["points"],"FE_STACK")
         positions[at]=max(weights)
     return dict(source=e["source"],proof=t["seal"],size=e["size"],power=power,
                 stack=rules["zoc_stack"],cutoff=rules["zoc_strength"],
-                limit=rules["terrain"]["clear"][3],positions=positions)
+                limit=rules["terrain"]["clear"][3],positions=positions,
+                **({"pending":sorted(pending)} if pending else {}))
 
 
-def _setup(t,r,route,rules):
+def _setup(t,r,route,rules,*,previous=0):
     fb.opening(t,expected=t["seal"])
     require(opening_ready._sealed(r) and r["strict"]=="UNRESOLVED" and r["activated"] is False
             and r["supply"]==r["fuel"]=="ASSUMED" and initial._hash(r["proof"]),"FE_RESULT")
@@ -60,7 +67,8 @@ def _setup(t,r,route,rules):
             and all(integer(d[x]) for x in ("assigned","loss","after","dp"))
             and 0<a["assigned"]<=a["before"] and a["loss"]<=a["assigned"]
             and at in t["targets"] and troops.keys()==d["units"].keys() and a["member"]==k
-            and a["after"]+a["loss"]==a["before"]==t["units"][k]["steps"]
+            and a["after"]+a["loss"]==a["before"] and integer(previous)
+            and a["before"]+previous==t["units"][k]["steps"]
             and a["loss"]==a["captives"]+a["other"] and integer(a["captives"])
             and type(s["engaged"]) is type(s["contact"]) is bool,"FE_FORCE")
     for uid,u in troops.items():
@@ -78,6 +86,8 @@ def _setup(t,r,route,rules):
         return [],""
     require(integer(a["captives"],1) and canonical(claim)==canonical(dict(owner="CW",captor="AX",
             unit=k,count=a["captives"],assigned=False,at=t["entry"]["at"],target=at)),"FE_CLAIM")
+    if at in route.get("pending",[]):
+        return [],"UNRESOLVED_FE_PATH"
     if rules["timing"]!="POST":
         return [],"UNRESOLVED_FE_ESCORT"
     if not d["after"] or s["engaged"]:

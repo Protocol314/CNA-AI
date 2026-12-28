@@ -226,9 +226,13 @@ def _bill(c,probe,final):
 
 
 def _resolve(p,at,roll):
+    pending=[x for x in p["commit"]["targets"] if x!=at]
+    return _fight(p,at,roll,_debit(p),pending)
+
+
+def _fight(p,at,roll,entry,pending):
     t=p["commit"]
     e=p["sites"][at]
-    entry=_debit(p)
     book=p["book"]
     ctl=book["rules"]
     report=p["receipt"]["report"]
@@ -240,7 +244,7 @@ def _resolve(p,at,roll):
         item=[roll(ctl["faces"]),roll(ctl["faces"])]
         dice.append(item)
         return item
-    r=dict(at=at,pending=[x for x in t["targets"] if x!=at],attack=entry,dice=dice,
+    r=dict(at=at,pending=pending,attack=entry,dice=dice,
            size=[size,e["grade"]],terrain=e["terrain"],morale=[],defense=None,
            differential=None,result=None,blocked="")
     try:
