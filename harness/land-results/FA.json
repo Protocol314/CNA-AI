@@ -1,0 +1,60 @@
+{
+  "added_tests": [
+    "tests_land.test_front_approach.Contact.test_already_adjacent",
+    "tests_land.test_front_approach.Contact.test_capacity_is_not_a_terrain_code",
+    "tests_land.test_front_approach.Contact.test_cliff_does_not_transmit",
+    "tests_land.test_front_approach.Contact.test_counter_and_cp_limits",
+    "tests_land.test_front_approach.Contact.test_far_same_or_occupied_destinations",
+    "tests_land.test_front_approach.Contact.test_idle_assets",
+    "tests_land.test_front_approach.Contact.test_march_before_duty",
+    "tests_land.test_front_approach.Contact.test_missing_and_extra_neighbors",
+    "tests_land.test_front_approach.Contact.test_no_backdated_or_allocated_state",
+    "tests_land.test_front_approach.Contact.test_no_step_into_occupied_or_stale",
+    "tests_land.test_front_approach.Contact.test_no_unread_shortcut",
+    "tests_land.test_front_approach.Contact.test_observe",
+    "tests_land.test_front_approach.Contact.test_only_after_movement",
+    "tests_land.test_front_approach.Contact.test_plan_and_pin",
+    "tests_land.test_front_approach.Contact.test_readers_cannot_share_nested_rows",
+    "tests_land.test_front_approach.Contact.test_ready_condition_is_explicit",
+    "tests_land.test_front_approach.Contact.test_receipt_must_match_original_manifest",
+    "tests_land.test_front_approach.Contact.test_resealed_plan_still_must_be_well_formed",
+    "tests_land.test_front_approach.Contact.test_route_and_stop_capacity",
+    "tests_land.test_front_approach.Contact.test_terrain_and_lift_changed",
+    "tests_land.test_front_approach.Contact.test_threshold_is_strict_only_for_size",
+    "tests_land.test_front_approach.Contact.test_track_or_walk"
+  ],
+  "files": {
+    "harness/land_front_approach.py": "da8ae5edb3ee5ebe4acdcccea6b04685e684950a6ac4d6f2d09975e52fa97b91",
+    "harness/land_local_check.py": "5e8abdf02eab466287467a5a7100165faf043c6d80e445a2c4478cf9dc58df4a",
+    "land/REVIEW.md": "e7d70acec3731b4c749521b38f5dc719494acf211fdb163edafc211b62984dcf",
+    "land/engine.py": "621b485a9e858d7ac2a6ddd6ed6e431e67950c0abaa03f12578d09f35bc02961",
+    "land/front_approach.py": "2b08878807b2d7df7808051958d6d2b8c039431d57d888af95ea3c5072836ace",
+    "land/opening_march.py": "36d5bf500f23e0669095e1b448569d2c9ad9cbccd2f8668214031ee8c63bb5b9",
+    "tests_land/test_front_approach.py": "59fcefdf2694386188c278e4280300e8827074a2eef2a92e2cd2e281c017f011"
+  },
+  "local": {
+    "activated": 0,
+    "anchor": "bb4be526ae5dbf942b6c408adb3fad50753a4d60f1ba46ab19751d2fbb048311",
+    "assumed_supply": 24,
+    "commands": 96,
+    "obligations": 32,
+    "openings": 8,
+    "resolved": 0,
+    "strict_grants": 0,
+    "targets": {
+      "1": 16,
+      "2": 8
+    },
+    "walks": 24
+  },
+  "passing": 2691,
+  "previous": "7d753320d244d086b294fd6b35dd05a79bbcc0f2556c7ca28afe8dd6fe3de136",
+  "refs": "§§6·8.1~5·9.2~3·10.1~3·11.3·15.15·50.12·59.45·60.4·60.6~7, AH·AJ·DU·DW·EP·EQ·ER·ET·EZ, ADR FA-01",
+  "result": "개전 배치 8개에서 선행 측이 이동·공격과 후속 반응을 생략하고 양측이 탄약을 휴대한 조건으로 도보 진입 24건, 명령 96건을 재생했다. 한 지점 의무 16건과 두 지점 의무 8건으로 총 32개 표적을 확인했다. 적 정원 보병의 방어 하한만으로 판정했다.",
+  "review": "신규 모듈 부재와 기존 접경의 오류 사유 우선순위를 확인했다. 독립 검토에서 좌표 224건, 명령 390건, 관측 30건, 재생 변조 24건을 대조했다. 한도가 같은 다른 지형, 중첩 판독 공유, 보급 전제 생략, 변조 계획을 재현해 차단했다. 산지 반례는 기존 배치가 먼저 거절돼 수용 가능한 조건에서도 재검사했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-FA",
+  "strict": "BLOCKED",
+  "title": "개전 도보 접근과 통제구역 진입에 따른 의무 전투",
+  "unresolved": "탄약은 24건 모두 가정이다. 대응 이동, 전투 배정·결과, 군수 원장과 정오표 승인은 미확정이다. 개전 전체에 허가한 이동이나 실제 전투 기록으로 사용할 수 없다."
+}

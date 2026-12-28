@@ -123,6 +123,7 @@ _MODULES = (
     "short_objectives",
     "short_training",
     "opening_contacts",
+    "front_approach",
 )
 
 

@@ -60,7 +60,7 @@ def _stops(base,stop,grid,cells,k,side,size,rules):
     return free
 
 
-def _bind(v,expected):
+def _foot_order(v,rules):
     source=v["source"]
     prior=source["source"]
     base=prior["base"]
@@ -69,7 +69,7 @@ def _bind(v,expected):
     require(canonical(opening_stacks.review(w,expected=digest(w)))==canonical(v["stop"])
             and all(x["status"] in ("FIT","BOX") for x in v["stop"]["sites"].values())
             and canonical(w["army"])==canonical(prior["army"])
-            and w["company_max"]==v["area"]["rules"]["company_max"]
+            and w["company_max"]==rules["company_max"]
             and canonical(w["services"])==canonical(
                 {key:a["service"] for key,a in base["units"].items()}),"ET_DW")
     p=opening_lift.project(source,expected=digest(source))
@@ -87,12 +87,18 @@ def _bind(v,expected):
             and not o["printed"] and u["assigned"] is u["attached"] is None
             and u["side"]=="CW" and o["at"]==u["at"] and not u["holds"]
             and len(sizes)==1 and integer(sizes[0],1),"ET_SOLO")
+    require(integer(rules.get("nonmotor_max"),1)
+            and rules["nonmotor_max"]==p["rates"]["top"]
+            and rules["voluntary_factor"]==p["rates"]["limit"],"ET_TARIFF")
+    return base,k,u,o,sizes,result
+
+
+def _bind(v,expected):
     area=v["area"]
     cells,_=opening_roads._check(area,area["seal"])
     rules=area["rules"]
-    require(o["at"] in cells and integer(rules.get("nonmotor_max"),1)
-            and rules["nonmotor_max"]==p["rates"]["top"]
-            and rules["voluntary_factor"]==p["rates"]["limit"],"ET_TARIFF")
+    base,k,u,o,sizes,result=_foot_order(v,rules)
+    require(o["at"] in cells,"ET_TARIFF")
     free=_stops(base,v["stop"],v["grid"],cells,k,u["side"],sizes[0],rules)
     encumbered=sorted(at for at,n in free.items() if n is None or n<sizes[0])
     require(o["at"] not in encumbered,"UNRESOLVED_ET_START")
