@@ -1,0 +1,118 @@
+{
+  "stage": "P2-FA",
+  "run_id": "P2-EY-FA-20261228",
+  "study": "RQ1",
+  "date_kst": "2026-12-28",
+  "reference_commit": "2e580ab0346cd12891e21e6500cb7a7451d52aaa",
+  "baseline": "harness/land-results/FA.json",
+  "baseline_sha256": "80557e6b79b106d990f63d6f1561ba26b2a6ed0e02589eb0b32ff897bc4283ab",
+  "scope": "DEV-LAND",
+  "strict": "BLOCKED",
+  "access": "PRIVATE_RUN_PUBLIC_SUMMARY",
+  "python": "3.14.0",
+  "result": "PASS",
+  "stages": {
+    "EY": {
+      "commit": "1d3632f2f998dfafd1cbd40545216ca7023edd98",
+      "receipt": "harness/land-results/EY.json",
+      "registered_files": 483,
+      "added_tests": 16,
+      "cumulative_tests": 2651,
+      "rows": 8,
+      "checkpoints": 8,
+      "commands": 1276,
+      "draw_bytes": 408,
+      "original_version": "PASS",
+      "fa_version": "PASS"
+    },
+    "EZ": {
+      "commit": "b997417d59466be7c2811ac82c8c12d55d17257c",
+      "receipt": "harness/land-results/EZ.json",
+      "registered_files": 486,
+      "added_tests": 18,
+      "cumulative_tests": 2669,
+      "rows": 9,
+      "checkpoints": 0,
+      "commands": 0,
+      "draw_bytes": 0,
+      "original_version": "PASS",
+      "fa_version": "PASS"
+    },
+    "FA": {
+      "commit": "de3bc05f452ac019077d3facf7ae2acc2394f322",
+      "receipt": "harness/land-results/FA.json",
+      "registered_files": 489,
+      "added_tests": 22,
+      "cumulative_tests": 2691,
+      "rows": 24,
+      "checkpoints": 24,
+      "commands": 96,
+      "draw_bytes": 0,
+      "original_version": "PASS",
+      "fa_version": "PASS"
+    }
+  },
+  "public": {
+    "test_batches": 15,
+    "stages": 128,
+    "previous_links": 127,
+    "registered_files": 489,
+    "tests": 2691,
+    "skipped": 0,
+    "prior_tests": 2635,
+    "new_tests": 56
+  },
+  "private": {
+    "anchor_matches": 128,
+    "sealed_rows": 52531,
+    "changed_ledgers": 0,
+    "prior_ledgers": 125,
+    "rebuild_stages": 3,
+    "matched_summaries": 3,
+    "matched_rows": 41,
+    "historical_matched_rows": 41
+  },
+  "replay": {
+    "ledgers": 2,
+    "checkpoints": 32,
+    "unique": 32,
+    "commands": 1372,
+    "draw_bytes": 408,
+    "rejected_bytes": 8,
+    "engine_restored": 32,
+    "independent_state_matches": 32,
+    "independent_event_matches": 1372,
+    "standalone": "PASS",
+    "ez_position_matches": 668
+  },
+  "ey": {
+    "cases": 8,
+    "prior_orders": 1132,
+    "classes": 72,
+    "waits": 72,
+    "improvements": 12,
+    "instructed": 4,
+    "tutors": 2
+  },
+  "ez": {
+    "openings": 8,
+    "paths": 8,
+    "positions": 668,
+    "starts": 8,
+    "arrivals": 48,
+    "steps": 468,
+    "closes": 144,
+    "pairs": 3,
+    "directions": 6
+  },
+  "fa": {
+    "openings": 8,
+    "walks": 24,
+    "single": 16,
+    "double": 8,
+    "targets": 32,
+    "first_check": "MISMATCH",
+    "correction": "INCLUDE_UPHILL_CROSSING_COST",
+    "recheck": "PASS"
+  }
+}

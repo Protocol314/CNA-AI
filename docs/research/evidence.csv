@@ -87,3 +87,56 @@ RQ1-P2-EX-20261228-30,RQ1,P2-EX,독립 승패 경계 대조,146,건,BB 경계 �
 RQ1-P2-EX-20261228-31,RQ1,P2-EX,보류 판정 재현,1,건,BB 경계 표본,harness/regression/P2-AD-EX-20261228.json,independent_outcome.unresolved,b454735cc9eb63243d1965967d0a0936b5ecae888dce95843ef5555276c3f71b
 RQ1-P2-EX-20261228-32,RQ1,P2-EX,추가 구조 검산,4,건,BG 추가 표본,harness/regression/P2-AD-EX-20261228.json,bg_probes.checkpoints,b454735cc9eb63243d1965967d0a0936b5ecae888dce95843ef5555276c3f71b
 RQ1-P2-EX-20261228-33,RQ1,P2-EX,추가 구조 검산 명령,49,건,BG 추가 표본,harness/regression/P2-AD-EX-20261228.json,bg_probes.commands,b454735cc9eb63243d1965967d0a0936b5ecae888dce95843ef5555276c3f71b
+RQ1-P2-EY-01,RQ1,P2-EY,훈련 경로 표본,8,개,EY 개발 표본,harness/land-results/EY.json,local.cases,edf06c7c4eff98ea53751216c3db0082a7777ae87e93d910d1637b965c7e0da0
+RQ1-P2-EY-02,RQ1,P2-EY,훈련 실시 경로,4,개,EY 개발 표본,harness/land-results/EY.json,local.instructed,edf06c7c4eff98ea53751216c3db0082a7777ae87e93d910d1637b965c7e0da0
+RQ1-P2-EY-03,RQ1,P2-EY,훈련 명령,72,회,EY 개발 표본,harness/land-results/EY.json,local.classes,edf06c7c4eff98ea53751216c3db0082a7777ae87e93d910d1637b965c7e0da0
+RQ1-P2-EY-04,RQ1,P2-EY,대기 명령,72,회,EY 개발 표본,harness/land-results/EY.json,local.waits,edf06c7c4eff98ea53751216c3db0082a7777ae87e93d910d1637b965c7e0da0
+RQ1-P2-EY-05,RQ1,P2-EY,사기 상승,12,회,EY 개발 표본,harness/land-results/EY.json,local.improvements,edf06c7c4eff98ea53751216c3db0082a7777ae87e93d910d1637b965c7e0da0
+RQ1-P2-EY-06,RQ1,P2-EY,수료,0,건,EY 개발 표본,harness/land-results/EY.json,local.graduates,edf06c7c4eff98ea53751216c3db0082a7777ae87e93d910d1637b965c7e0da0
+RQ1-P2-EY-07,RQ1,P2-EY,전체 명령,1276,건,EY 개발 표본,harness/land-results/EY.json,local.orders,edf06c7c4eff98ea53751216c3db0082a7777ae87e93d910d1637b965c7e0da0
+RQ1-P2-EZ-01,RQ1,P2-EZ,개전 배치,8,개,EZ 개발 표본,harness/land-results/EZ.json,local.openings,7d753320d244d086b294fd6b35dd05a79bbcc0f2556c7ca28afe8dd6fe3de136
+RQ1-P2-EZ-02,RQ1,P2-EZ,관측 경로,8,개,EZ 개발 표본,harness/land-results/EZ.json,local.trials,7d753320d244d086b294fd6b35dd05a79bbcc0f2556c7ca28afe8dd6fe3de136
+RQ1-P2-EZ-03,RQ1,P2-EZ,시작,8,회,EZ 개발 표본,harness/land-results/EZ.json,local.observed.START,7d753320d244d086b294fd6b35dd05a79bbcc0f2556c7ca28afe8dd6fe3de136
+RQ1-P2-EZ-04,RQ1,P2-EZ,증원 직후,48,회,EZ 개발 표본,harness/land-results/EZ.json,local.observed.ARRIVE,7d753320d244d086b294fd6b35dd05a79bbcc0f2556c7ca28afe8dd6fe3de136
+RQ1-P2-EZ-05,RQ1,P2-EZ,이동 직후,468,회,EZ 개발 표본,harness/land-results/EZ.json,local.observed.STEP,7d753320d244d086b294fd6b35dd05a79bbcc0f2556c7ca28afe8dd6fe3de136
+RQ1-P2-EZ-06,RQ1,P2-EZ,작전 마감,144,회,EZ 개발 표본,harness/land-results/EZ.json,local.observed.CLOSE,7d753320d244d086b294fd6b35dd05a79bbcc0f2556c7ca28afe8dd6fe3de136
+RQ1-P2-EZ-07,RQ1,P2-EZ,관측 시점,668,개,EZ 개발 표본,harness/land-results/EZ.json,local.positions,7d753320d244d086b294fd6b35dd05a79bbcc0f2556c7ca28afe8dd6fe3de136
+RQ1-P2-EZ-08,RQ1,P2-EZ,접경 쌍,3,쌍,EZ 개발 표본,harness/land-results/EZ.json,local.pairs,7d753320d244d086b294fd6b35dd05a79bbcc0f2556c7ca28afe8dd6fe3de136
+RQ1-P2-EZ-09,RQ1,P2-EZ,방향별 판정,6,개,EZ 개발 표본,harness/land-results/EZ.json,local.oriented,7d753320d244d086b294fd6b35dd05a79bbcc0f2556c7ca28afe8dd6fe3de136
+RQ1-P2-EZ-10,RQ1,P2-EZ,통제구역 투사,0,건,EZ 개발 표본,harness/land-results/EZ.json,local.projected,7d753320d244d086b294fd6b35dd05a79bbcc0f2556c7ca28afe8dd6fe3de136
+RQ1-P2-FA-01,RQ1,P2-FA,개전 배치,8,개,FA 개발 표본,harness/land-results/FA.json,local.openings,80557e6b79b106d990f63d6f1561ba26b2a6ed0e02589eb0b32ff897bc4283ab
+RQ1-P2-FA-02,RQ1,P2-FA,도보 접근 경로,24,개,FA 개발 표본,harness/land-results/FA.json,local.walks,80557e6b79b106d990f63d6f1561ba26b2a6ed0e02589eb0b32ff897bc4283ab
+RQ1-P2-FA-03,RQ1,P2-FA,탄약 보유 가정,24,건,FA 개발 표본,harness/land-results/FA.json,local.assumed_supply,80557e6b79b106d990f63d6f1561ba26b2a6ed0e02589eb0b32ff897bc4283ab
+RQ1-P2-FA-04,RQ1,P2-FA,한 지점이 표적인 경로,16,개,FA 개발 표본,harness/land-results/FA.json,local.targets.1,80557e6b79b106d990f63d6f1561ba26b2a6ed0e02589eb0b32ff897bc4283ab
+RQ1-P2-FA-05,RQ1,P2-FA,두 지점이 표적인 경로,8,개,FA 개발 표본,harness/land-results/FA.json,local.targets.2,80557e6b79b106d990f63d6f1561ba26b2a6ed0e02589eb0b32ff897bc4283ab
+RQ1-P2-FA-06,RQ1,P2-FA,경로별 의무 전투 표적 합계,32,개,FA 개발 표본,harness/land-results/FA.json,local.obligations,80557e6b79b106d990f63d6f1561ba26b2a6ed0e02589eb0b32ff897bc4283ab
+RQ1-P2-FA-07,RQ1,P2-FA,전체 명령,96,건,FA 개발 표본,harness/land-results/FA.json,local.commands,80557e6b79b106d990f63d6f1561ba26b2a6ed0e02589eb0b32ff897bc4283ab
+RQ1-P2-FA-08,RQ1,P2-FA,전투 결과 판정,0,건,FA 개발 표본,harness/land-results/FA.json,local.resolved,80557e6b79b106d990f63d6f1561ba26b2a6ed0e02589eb0b32ff897bc4283ab
+RQ1-P2-FA-20261228-01,RQ1,P2-FA,기존 공개 시험,2635,건,AD~EX 고유 ID,harness/regression/P2-EY-FA-20261228.json,public.prior_tests,d835c2598c92fca91c98335b19afcef7e4fd69aad935634ba052cc8e3a8e24fb
+RQ1-P2-FA-20261228-02,RQ1,P2-FA,신규 공개 시험,56,건,EY~FA 고유 ID,harness/regression/P2-EY-FA-20261228.json,public.new_tests,d835c2598c92fca91c98335b19afcef7e4fd69aad935634ba052cc8e3a8e24fb
+RQ1-P2-FA-20261228-03,RQ1,P2-FA,통과한 공개 시험,2691,건,FA 누적 고유 ID,harness/regression/P2-EY-FA-20261228.json,public.tests,d835c2598c92fca91c98335b19afcef7e4fd69aad935634ba052cc8e3a8e24fb
+RQ1-P2-FA-20261228-04,RQ1,P2-FA,공개 기록 연결,127,쌍,AD~FA,harness/regression/P2-EY-FA-20261228.json,public.previous_links,d835c2598c92fca91c98335b19afcef7e4fd69aad935634ba052cc8e3a8e24fb
+RQ1-P2-FA-20261228-05,RQ1,P2-FA,등록 파일,489,개,FA 누적,harness/regression/P2-EY-FA-20261228.json,public.registered_files,d835c2598c92fca91c98335b19afcef7e4fd69aad935634ba052cc8e3a8e24fb
+RQ1-P2-FA-20261228-06,RQ1,P2-FA,일치한 원장 해시,128,개,AD~FA 저장본,harness/regression/P2-EY-FA-20261228.json,private.anchor_matches,d835c2598c92fca91c98335b19afcef7e4fd69aad935634ba052cc8e3a8e24fb
+RQ1-P2-FA-20261228-07,RQ1,P2-FA,원장 전체 행,52531,행,AD~FA 저장본,harness/regression/P2-EY-FA-20261228.json,private.sealed_rows,d835c2598c92fca91c98335b19afcef7e4fd69aad935634ba052cc8e3a8e24fb
+RQ1-P2-FA-20261228-08,RQ1,P2-FA,실행 전후 변경된 원장,0,개,AD~FA 저장본,harness/regression/P2-EY-FA-20261228.json,private.changed_ledgers,d835c2598c92fca91c98335b19afcef7e4fd69aad935634ba052cc8e3a8e24fb
+RQ1-P2-FA-20261228-09,RQ1,P2-FA,일치한 재생성 요약,3,개,EY~FA의 FA 기준 재현,harness/regression/P2-EY-FA-20261228.json,private.matched_summaries,d835c2598c92fca91c98335b19afcef7e4fd69aad935634ba052cc8e3a8e24fb
+RQ1-P2-FA-20261228-10,RQ1,P2-FA,일치한 재생성 행,41,행,EY~FA의 FA 기준 재현,harness/regression/P2-EY-FA-20261228.json,private.matched_rows,d835c2598c92fca91c98335b19afcef7e4fd69aad935634ba052cc8e3a8e24fb
+RQ1-P2-FA-20261228-11,RQ1,P2-FA,최초 커밋에서 일치한 행,41,행,EY~FA의 최초 버전 재현,harness/regression/P2-EY-FA-20261228.json,private.historical_matched_rows,d835c2598c92fca91c98335b19afcef7e4fd69aad935634ba052cc8e3a8e24fb
+RQ1-P2-FA-20261228-12,RQ1,P2-FA,고유 체크포인트,32,건,EY와 FA,harness/regression/P2-EY-FA-20261228.json,replay.unique,d835c2598c92fca91c98335b19afcef7e4fd69aad935634ba052cc8e3a8e24fb
+RQ1-P2-FA-20261228-13,RQ1,P2-FA,엔진 복원 일치,32,건,EY와 FA,harness/regression/P2-EY-FA-20261228.json,replay.engine_restored,d835c2598c92fca91c98335b19afcef7e4fd69aad935634ba052cc8e3a8e24fb
+RQ1-P2-FA-20261228-14,RQ1,P2-FA,독립 재생 일치,32,건,EY와 FA 체크포인트,harness/regression/P2-EY-FA-20261228.json,replay.independent_state_matches,d835c2598c92fca91c98335b19afcef7e4fd69aad935634ba052cc8e3a8e24fb
+RQ1-P2-FA-20261228-15,RQ1,P2-FA,명령별 상태 해시 일치,1372,건,EY와 FA,harness/regression/P2-EY-FA-20261228.json,replay.independent_event_matches,d835c2598c92fca91c98335b19afcef7e4fd69aad935634ba052cc8e3a8e24fb
+RQ1-P2-FA-20261228-16,RQ1,P2-FA,독립 접경 관측 일치,668,건,EZ 관측 시점,harness/regression/P2-EY-FA-20261228.json,replay.ez_position_matches,d835c2598c92fca91c98335b19afcef7e4fd69aad935634ba052cc8e3a8e24fb
+RQ1-P2-FA-20261228-17,RQ1,P2-FA,난수 소비,408,바이트,EY와 FA,harness/regression/P2-EY-FA-20261228.json,replay.draw_bytes,d835c2598c92fca91c98335b19afcef7e4fd69aad935634ba052cc8e3a8e24fb
+RQ1-P2-FA-20261228-18,RQ1,P2-FA,거절된 난수,8,바이트,EY와 FA,harness/regression/P2-EY-FA-20261228.json,replay.rejected_bytes,d835c2598c92fca91c98335b19afcef7e4fd69aad935634ba052cc8e3a8e24fb
+RQ1-P2-FA-20261228-19,RQ1,P2-FA,기존 경로와 일치한 명령,1132,건,EY에서 훈련과 대기를 제외한 명령,harness/regression/P2-EY-FA-20261228.json,ey.prior_orders,d835c2598c92fca91c98335b19afcef7e4fd69aad935634ba052cc8e3a8e24fb
+RQ1-P2-FA-20261228-20,RQ1,P2-FA,신규 시험,16,건,EY 단일 단계,harness/regression/P2-EY-FA-20261228.json,stages.EY.added_tests,d835c2598c92fca91c98335b19afcef7e4fd69aad935634ba052cc8e3a8e24fb
+RQ1-P2-FA-20261228-21,RQ1,P2-FA,재현한 원장 행,8,행,EY 단일 단계,harness/regression/P2-EY-FA-20261228.json,stages.EY.rows,d835c2598c92fca91c98335b19afcef7e4fd69aad935634ba052cc8e3a8e24fb
+RQ1-P2-FA-20261228-22,RQ1,P2-FA,저장 체크포인트,8,건,EY 단일 단계,harness/regression/P2-EY-FA-20261228.json,stages.EY.checkpoints,d835c2598c92fca91c98335b19afcef7e4fd69aad935634ba052cc8e3a8e24fb
+RQ1-P2-FA-20261228-23,RQ1,P2-FA,신규 시험,18,건,EZ 단일 단계,harness/regression/P2-EY-FA-20261228.json,stages.EZ.added_tests,d835c2598c92fca91c98335b19afcef7e4fd69aad935634ba052cc8e3a8e24fb
+RQ1-P2-FA-20261228-24,RQ1,P2-FA,재현한 원장 행,9,행,EZ 단일 단계,harness/regression/P2-EY-FA-20261228.json,stages.EZ.rows,d835c2598c92fca91c98335b19afcef7e4fd69aad935634ba052cc8e3a8e24fb
+RQ1-P2-FA-20261228-25,RQ1,P2-FA,저장 체크포인트,0,건,EZ 단일 단계,harness/regression/P2-EY-FA-20261228.json,stages.EZ.checkpoints,d835c2598c92fca91c98335b19afcef7e4fd69aad935634ba052cc8e3a8e24fb
+RQ1-P2-FA-20261228-26,RQ1,P2-FA,신규 시험,22,건,FA 단일 단계,harness/regression/P2-EY-FA-20261228.json,stages.FA.added_tests,d835c2598c92fca91c98335b19afcef7e4fd69aad935634ba052cc8e3a8e24fb
+RQ1-P2-FA-20261228-27,RQ1,P2-FA,재현한 원장 행,24,행,FA 단일 단계,harness/regression/P2-EY-FA-20261228.json,stages.FA.rows,d835c2598c92fca91c98335b19afcef7e4fd69aad935634ba052cc8e3a8e24fb
+RQ1-P2-FA-20261228-28,RQ1,P2-FA,저장 체크포인트,24,건,FA 단일 단계,harness/regression/P2-EY-FA-20261228.json,stages.FA.checkpoints,d835c2598c92fca91c98335b19afcef7e4fd69aad935634ba052cc8e3a8e24fb
