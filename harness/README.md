@@ -12,6 +12,7 @@
 | P2-AD 이후 | [단계별 이력](land-history.md) · [심사 기준](../land/GATE.md) | [단계 JSON](land-results/) · [검토](../land/REVIEW.md) |
 | BF-03 재검증 | [보관소 이관 후 회귀 검증](build-log.md#bf03-20261228) | [공개 집계](regression/BF-03-20261228.json) · [기준 기록](land-results/BF.json) |
 | P2-AC 전체 재귀 검증 | [분할 실행과 선행 기록 대조](build-log.md#ac-recursive-20261228) | [공개 집계](regression/P2-AC-recursive-20261228.json) · [기준 기록](p2/ac-2026-12-17/result.json) |
+| P2-AD~EX 분할 검증 | [12개 구간과 BF 버전 비교](build-log.md#ad-ex-20261228) | [공개 집계](regression/P2-AD-EX-20261228.json) · [기준 기록](land-results/EX.json) |
 
 ## 수치 확인
 

@@ -12,7 +12,9 @@
 | [RQ4](research/RQ4.md) | 조기 종료와 최소성 | NOT_RUN | P7~P8 | G6·G7 |
 | [RQ5](research/RQ5.md) | 시간 가속과 병목 | NOT_RUN | P6~P9 | G5·G8·G9 |
 
-설계와 규칙 판정 요약의 기준점은 [P2-EL](../harness/land-results/EL.json)이다. RQ1에는 [보관소 이관 후 회귀 검증](../harness/build-log.md#bf03-20261228)과 [P2-AC 전체 재귀 검증](../harness/build-log.md#ac-recursive-20261228)을 추가했다. 이후 개발 단계는 [육상 이력](../harness/land-history.md)에서 확인한다. `PARTIAL`은 제한된 표본에서 관측이 있다는 뜻이며 `NOT_RUN`은 해당 질문의 정식 실험 전이라는 뜻이다.
+설계와 규칙 판정 요약은 [P2-EL](../harness/land-results/EL.json)을 기준으로 한다. RQ1의 재현성 검증은 [BF-03](../harness/build-log.md#bf03-20261228), [P2-AC](../harness/build-log.md#ac-recursive-20261228), [P2-AD~EX](../harness/build-log.md#ad-ex-20261228) 순서로 읽는다. AD~EX에서는 공개 시험과 독립 재생이 일치했으며 BF 호출 추적에서 버전 차이가 확인됐다. 이후 개발 단계는 [육상 이력](../harness/land-history.md)을 참조한다.
+
+`PARTIAL`은 제한된 표본에서 관측이 있다는 뜻이며 `NOT_RUN`은 해당 질문의 정식 실험 전이라는 뜻이다.
 
 ## 검증 자료를 읽는 순서
 

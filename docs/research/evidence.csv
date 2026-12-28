@@ -49,3 +49,41 @@ RQ1-P2-AC-20261228-14,RQ1,P2-AC,보고서 검증 시간,0.25,초,AC 분할 실�
 RQ1-P2-AC-20261228-15,RQ1,P2-AC,재귀 경로 검증 시간,251.58,초,AC 분할 실행,harness/regression/P2-AC-recursive-20261228.json,parts.--traces.elapsed_seconds,800087dfecf3102304f1b852af3da1d58e611856c57b7b335605c31ad67ebda0
 RQ1-P2-AC-20261228-16,RQ1,P2-AC,최종 상태가 일치한 경로 쌍,22,쌍,AC CLAIM 순서 비교 22쌍,harness/regression/P2-AC-recursive-20261228.json,comparison.equal_final_states,800087dfecf3102304f1b852af3da1d58e611856c57b7b335605c31ad67ebda0
 RQ1-P2-AC-20261228-17,RQ1,P2-AC,최종 상태가 달라진 경로 쌍,0,쌍,AC CLAIM 순서 비교 22쌍,harness/regression/P2-AC-recursive-20261228.json,comparison.different_final_states,800087dfecf3102304f1b852af3da1d58e611856c57b7b335605c31ad67ebda0
+RQ1-P2-EX-01,RQ1,P2-EX,종료 위치,8,건,첫 시나리오 종료 위치,harness/land-results/EX.json,local.cases,f20617e72c1e08074965d7afc61875f4ac34c2d14356b44d0b08b33deef65eb5
+RQ1-P2-EX-02,RQ1,P2-EX,목표 조건,6,개,첫 시나리오 종료 위치,harness/land-results/EX.json,local.goals,f20617e72c1e08074965d7afc61875f4ac34c2d14356b44d0b08b33deef65eb5
+RQ1-P2-EX-03,RQ1,P2-EX,해석,3,개,첫 시나리오 종료 위치,harness/land-results/EX.json,local.styles,f20617e72c1e08074965d7afc61875f4ac34c2d14356b44d0b08b33deef65eb5
+RQ1-P2-EX-04,RQ1,P2-EX,점령 조건 대조,144,건,첫 시나리오 종료 위치,harness/land-results/EX.json,local.conditions,f20617e72c1e08074965d7afc61875f4ac34c2d14356b44d0b08b33deef65eb5
+RQ1-P2-EX-05,RQ1,P2-EX,승패 부여,0,건,첫 시나리오 종료 위치,harness/land-results/EX.json,local.awards,f20617e72c1e08074965d7afc61875f4ac34c2d14356b44d0b08b33deef65eb5
+RQ1-P2-EX-20261228-01,RQ1,P2-EX,검증 구간,12,개,P2-AD~EX,harness/regression/P2-AD-EX-20261228.json,batch_count,b454735cc9eb63243d1965967d0a0936b5ecae888dce95843ef5555276c3f71b
+RQ1-P2-EX-20261228-02,RQ1,P2-EX,검증 단계,125,개,P2-AD~EX,harness/regression/P2-AD-EX-20261228.json,public.stages,b454735cc9eb63243d1965967d0a0936b5ecae888dce95843ef5555276c3f71b
+RQ1-P2-EX-20261228-03,RQ1,P2-EX,공개 기록 연결,124,쌍,P2-AD~EX,harness/regression/P2-AD-EX-20261228.json,public.previous_links,b454735cc9eb63243d1965967d0a0936b5ecae888dce95843ef5555276c3f71b
+RQ1-P2-EX-20261228-04,RQ1,P2-EX,등록 파일,480,개,P2-EX 누적,harness/regression/P2-AD-EX-20261228.json,public.registered_files,b454735cc9eb63243d1965967d0a0936b5ecae888dce95843ef5555276c3f71b
+RQ1-P2-EX-20261228-05,RQ1,P2-EX,통과한 공개 시험,2635,건,P2-EX 누적 고유 ID,harness/regression/P2-AD-EX-20261228.json,public.passed,b454735cc9eb63243d1965967d0a0936b5ecae888dce95843ef5555276c3f71b
+RQ1-P2-EX-20261228-06,RQ1,P2-EX,건너뛴 공개 시험,0,건,P2-EX 누적 고유 ID,harness/regression/P2-AD-EX-20261228.json,public.skipped,b454735cc9eb63243d1965967d0a0936b5ecae888dce95843ef5555276c3f71b
+RQ1-P2-EX-20261228-07,RQ1,P2-EX,기준 해시와 일치한 원장,125,개,P2-AD~EX 저장본,harness/regression/P2-AD-EX-20261228.json,private.anchor_matches,b454735cc9eb63243d1965967d0a0936b5ecae888dce95843ef5555276c3f71b
+RQ1-P2-EX-20261228-08,RQ1,P2-EX,비공개 원장 행,52490,행,P2-AD~EX 저장본,harness/regression/P2-AD-EX-20261228.json,private.rows,b454735cc9eb63243d1965967d0a0936b5ecae888dce95843ef5555276c3f71b
+RQ1-P2-EX-20261228-09,RQ1,P2-EX,실행 전후 변경된 원장,0,개,P2-AD~EX 저장본,harness/regression/P2-AD-EX-20261228.json,private.changed_ledgers,b454735cc9eb63243d1965967d0a0936b5ecae888dce95843ef5555276c3f71b
+RQ1-P2-EX-20261228-10,RQ1,P2-EX,재생성 결과와 일치한 요약,124,개,P2-EX 코드 기준,harness/regression/P2-AD-EX-20261228.json,private.matched_summaries,b454735cc9eb63243d1965967d0a0936b5ecae888dce95843ef5555276c3f71b
+RQ1-P2-EX-20261228-11,RQ1,P2-EX,재생성 결과와 일치한 행,52489,행,P2-EX 코드 기준,harness/regression/P2-AD-EX-20261228.json,private.matched_rows,b454735cc9eb63243d1965967d0a0936b5ecae888dce95843ef5555276c3f71b
+RQ1-P2-EX-20261228-12,RQ1,P2-EX,재생성 결과가 다른 행,1,행,P2-EX에서 BF 재검증,harness/regression/P2-AD-EX-20261228.json,bf.different_rows,b454735cc9eb63243d1965967d0a0936b5ecae888dce95843ef5555276c3f71b
+RQ1-P2-EX-20261228-13,RQ1,P2-EX,호출 추적 대상 단계,28,개,BF 호출 추적,harness/regression/P2-AD-EX-20261228.json,bf.trace_stages,b454735cc9eb63243d1965967d0a0936b5ecae888dce95843ef5555276c3f71b
+RQ1-P2-EX-20261228-14,RQ1,P2-EX,호출 함수 집합이 달라진 단계,7,개,P2-EX에서 BF 재검증,harness/regression/P2-AD-EX-20261228.json,bf.affected_stage_count,b454735cc9eb63243d1965967d0a0936b5ecae888dce95843ef5555276c3f71b
+RQ1-P2-EX-20261228-15,RQ1,P2-EX,당시 코드로 일치한 행,983,행,BF 원판 재현,harness/regression/P2-AD-EX-20261228.json,bf.historical_matched_rows,b454735cc9eb63243d1965967d0a0936b5ecae888dce95843ef5555276c3f71b
+RQ1-P2-EX-20261228-16,RQ1,P2-EX,호출 추적 대상 시험,513,건,BF 원판 재현,harness/regression/P2-AD-EX-20261228.json,bf.profiled_tests,b454735cc9eb63243d1965967d0a0936b5ecae888dce95843ef5555276c3f71b
+RQ1-P2-EX-20261228-17,RQ1,P2-EX,체크포인트가 있는 원장,56,개,P2-AD~EX 저장본,harness/regression/P2-AD-EX-20261228.json,independent_structure.ledgers,b454735cc9eb63243d1965967d0a0936b5ecae888dce95843ef5555276c3f71b
+RQ1-P2-EX-20261228-18,RQ1,P2-EX,체크포인트 출현,5683,건,중복 포함 구조 검산,harness/regression/P2-AD-EX-20261228.json,independent_structure.occurrences,b454735cc9eb63243d1965967d0a0936b5ecae888dce95843ef5555276c3f71b
+RQ1-P2-EX-20261228-19,RQ1,P2-EX,중복 출현,177,건,체크포인트 전체 내용 기준,harness/regression/P2-AD-EX-20261228.json,independent_structure.duplicates,b454735cc9eb63243d1965967d0a0936b5ecae888dce95843ef5555276c3f71b
+RQ1-P2-EX-20261228-20,RQ1,P2-EX,고유 체크포인트,5506,건,체크포인트 전체 내용 기준,harness/regression/P2-AD-EX-20261228.json,independent_structure.unique,b454735cc9eb63243d1965967d0a0936b5ecae888dce95843ef5555276c3f71b
+RQ1-P2-EX-20261228-21,RQ1,P2-EX,명령,49760,건,고유 체크포인트별 합계,harness/regression/P2-AD-EX-20261228.json,independent_structure.unique_commands,b454735cc9eb63243d1965967d0a0936b5ecae888dce95843ef5555276c3f71b
+RQ1-P2-EX-20261228-22,RQ1,P2-EX,난수 소비,22764,바이트,고유 체크포인트별 합계,harness/regression/P2-AD-EX-20261228.json,independent_structure.unique_draws,b454735cc9eb63243d1965967d0a0936b5ecae888dce95843ef5555276c3f71b
+RQ1-P2-EX-20261228-23,RQ1,P2-EX,거절한 난수,430,바이트,고유 체크포인트별 합계,harness/regression/P2-AD-EX-20261228.json,independent_structure.unique_rejections,b454735cc9eb63243d1965967d0a0936b5ecae888dce95843ef5555276c3f71b
+RQ1-P2-EX-20261228-24,RQ1,P2-EX,엔진 복원 일치,5683,건,중복 포함 체크포인트,harness/regression/P2-AD-EX-20261228.json,engine_restore.occurrences,b454735cc9eb63243d1965967d0a0936b5ecae888dce95843ef5555276c3f71b
+RQ1-P2-EX-20261228-25,RQ1,P2-EX,엔진 복원 명령,51245,건,중복 포함 체크포인트,harness/regression/P2-AD-EX-20261228.json,engine_restore.commands,b454735cc9eb63243d1965967d0a0936b5ecae888dce95843ef5555276c3f71b
+RQ1-P2-EX-20261228-26,RQ1,P2-EX,독립 상태 재생 일치,36,건,BC~BE 연계 표본,harness/regression/P2-AD-EX-20261228.json,independent_state.checkpoints,b454735cc9eb63243d1965967d0a0936b5ecae888dce95843ef5555276c3f71b
+RQ1-P2-EX-20261228-27,RQ1,P2-EX,독립 재생 명령,8327,건,BC~BE 연계 표본,harness/regression/P2-AD-EX-20261228.json,independent_state.commands,b454735cc9eb63243d1965967d0a0936b5ecae888dce95843ef5555276c3f71b
+RQ1-P2-EX-20261228-28,RQ1,P2-EX,독립 재생 난수 소비,2246,바이트,BC~BE 연계 표본,harness/regression/P2-AD-EX-20261228.json,independent_state.draws,b454735cc9eb63243d1965967d0a0936b5ecae888dce95843ef5555276c3f71b
+RQ1-P2-EX-20261228-29,RQ1,P2-EX,중단 상태 재현,1,건,BC~BE 연계 표본,harness/regression/P2-AD-EX-20261228.json,independent_state.status.BLOCKED,b454735cc9eb63243d1965967d0a0936b5ecae888dce95843ef5555276c3f71b
+RQ1-P2-EX-20261228-30,RQ1,P2-EX,독립 승패 경계 대조,146,건,BB 경계 표본,harness/regression/P2-AD-EX-20261228.json,independent_outcome.boundaries,b454735cc9eb63243d1965967d0a0936b5ecae888dce95843ef5555276c3f71b
+RQ1-P2-EX-20261228-31,RQ1,P2-EX,보류 판정 재현,1,건,BB 경계 표본,harness/regression/P2-AD-EX-20261228.json,independent_outcome.unresolved,b454735cc9eb63243d1965967d0a0936b5ecae888dce95843ef5555276c3f71b
+RQ1-P2-EX-20261228-32,RQ1,P2-EX,추가 구조 검산,4,건,BG 추가 표본,harness/regression/P2-AD-EX-20261228.json,bg_probes.checkpoints,b454735cc9eb63243d1965967d0a0936b5ecae888dce95843ef5555276c3f71b
+RQ1-P2-EX-20261228-33,RQ1,P2-EX,추가 구조 검산 명령,49,건,BG 추가 표본,harness/regression/P2-AD-EX-20261228.json,bg_probes.commands,b454735cc9eb63243d1965967d0a0936b5ecae888dce95843ef5555276c3f71b

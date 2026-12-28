@@ -1,0 +1,259 @@
+{
+  "stage": "P2-EX",
+  "run_id": "P2-AD-EX-20261228",
+  "study": "RQ1",
+  "date_kst": "2026-12-28",
+  "reference_commit": "14a62e44c62897b7fcdedce61d1c46f5e8a92b77",
+  "baseline": "harness/land-results/EX.json",
+  "baseline_sha256": "f20617e72c1e08074965d7afc61875f4ac34c2d14356b44d0b08b33deef65eb5",
+  "scope": "DEV-LAND",
+  "strict": "BLOCKED",
+  "access": "PRIVATE_RUN_PUBLIC_SUMMARY",
+  "python": "3.14.0",
+  "result": "PARTIAL",
+  "batch_count": 12,
+  "batches": [
+    {
+      "first": "AD",
+      "last": "AO",
+      "stages": 12,
+      "tests": 199,
+      "rows": 40915,
+      "checkpoints": 0,
+      "ex_matched_rows": 40915,
+      "ex_matched_summaries": 12,
+      "ex_rebuild": "PASS"
+    },
+    {
+      "first": "AP",
+      "last": "AZ",
+      "stages": 11,
+      "tests": 198,
+      "rows": 2055,
+      "checkpoints": 0,
+      "ex_matched_rows": 2055,
+      "ex_matched_summaries": 11,
+      "ex_rebuild": "PASS"
+    },
+    {
+      "first": "BA",
+      "last": "BE",
+      "stages": 5,
+      "tests": 116,
+      "rows": 190,
+      "checkpoints": 36,
+      "ex_matched_rows": 190,
+      "ex_matched_summaries": 5,
+      "ex_rebuild": "PASS"
+    },
+    {
+      "first": "BF",
+      "last": "BG",
+      "stages": 2,
+      "tests": 114,
+      "rows": 1031,
+      "checkpoints": 4,
+      "ex_matched_rows": 1030,
+      "ex_matched_summaries": 1,
+      "ex_rebuild": "PARTIAL"
+    },
+    {
+      "first": "BH",
+      "last": "BQ",
+      "stages": 10,
+      "tests": 160,
+      "rows": 331,
+      "checkpoints": 7,
+      "ex_matched_rows": 331,
+      "ex_matched_summaries": 10,
+      "ex_rebuild": "PASS"
+    },
+    {
+      "first": "BR",
+      "last": "BZ",
+      "stages": 9,
+      "tests": 164,
+      "rows": 901,
+      "checkpoints": 159,
+      "ex_matched_rows": 901,
+      "ex_matched_summaries": 9,
+      "ex_rebuild": "PASS"
+    },
+    {
+      "first": "CA",
+      "last": "CM",
+      "stages": 13,
+      "tests": 204,
+      "rows": 2833,
+      "checkpoints": 703,
+      "ex_matched_rows": 2833,
+      "ex_matched_summaries": 13,
+      "ex_rebuild": "PASS"
+    },
+    {
+      "first": "CN",
+      "last": "CZ",
+      "stages": 13,
+      "tests": 324,
+      "rows": 1812,
+      "checkpoints": 2427,
+      "ex_matched_rows": 1812,
+      "ex_matched_summaries": 13,
+      "ex_rebuild": "PASS"
+    },
+    {
+      "first": "DA",
+      "last": "DM",
+      "stages": 13,
+      "tests": 349,
+      "rows": 1962,
+      "checkpoints": 1902,
+      "ex_matched_rows": 1962,
+      "ex_matched_summaries": 13,
+      "ex_rebuild": "PASS"
+    },
+    {
+      "first": "DN",
+      "last": "DZ",
+      "stages": 13,
+      "tests": 330,
+      "rows": 46,
+      "checkpoints": 14,
+      "ex_matched_rows": 46,
+      "ex_matched_summaries": 13,
+      "ex_rebuild": "PASS"
+    },
+    {
+      "first": "EA",
+      "last": "EM",
+      "stages": 13,
+      "tests": 269,
+      "rows": 134,
+      "checkpoints": 303,
+      "ex_matched_rows": 134,
+      "ex_matched_summaries": 13,
+      "ex_rebuild": "PASS"
+    },
+    {
+      "first": "EN",
+      "last": "EX",
+      "stages": 11,
+      "tests": 208,
+      "rows": 280,
+      "checkpoints": 128,
+      "ex_matched_rows": 280,
+      "ex_matched_summaries": 11,
+      "ex_rebuild": "PASS"
+    }
+  ],
+  "public": {
+    "result": "PASS",
+    "stages": 125,
+    "previous_links": 124,
+    "tests": 2635,
+    "passed": 2635,
+    "skipped": 0,
+    "registered_files": 480
+  },
+  "private": {
+    "ledgers": 125,
+    "rows": 52490,
+    "anchor_matches": 125,
+    "changed_ledgers": 0,
+    "ex_rebuild": "PARTIAL",
+    "matched_rows": 52489,
+    "matched_summaries": 124
+  },
+  "bf": {
+    "ex_rebuild": "MISMATCH",
+    "attempts": 2,
+    "rows": 983,
+    "different_rows": 1,
+    "summary_field": "anchor",
+    "section": "trace",
+    "affected_stages": [
+      "AK",
+      "AL",
+      "AV",
+      "BB",
+      "BC",
+      "BD",
+      "BE"
+    ],
+    "affected_stage_count": 7,
+    "trace_stages": 28,
+    "historical_commit": "1346cec638692147a4e84176fe04ac8c1f5fea82",
+    "historical_initial_run": "STOPPED_INPUT_PATH",
+    "historical_rebuild": "PASS",
+    "historical_registered_files": 183,
+    "historical_matched_rows": 983,
+    "profiled_tests": 513
+  },
+  "independent_structure": {
+    "result": "PASS",
+    "ledgers": 56,
+    "occurrences": 5683,
+    "unique": 5506,
+    "duplicates": 177,
+    "domains": 55,
+    "unique_commands": 49760,
+    "unique_draws": 22764,
+    "unique_rejections": 430
+  },
+  "engine_restore": {
+    "result": "PASS",
+    "ranges": [
+      {
+        "first": "AD",
+        "last": "BG",
+        "occurrences": 40,
+        "result": "PASS"
+      },
+      {
+        "first": "BH",
+        "last": "DM",
+        "occurrences": 5198,
+        "result": "PASS"
+      },
+      {
+        "first": "DN",
+        "last": "EX",
+        "occurrences": 445,
+        "result": "PASS"
+      }
+    ],
+    "occurrences": 5683,
+    "commands": 51245,
+    "draws": 23103,
+    "rejections": 435
+  },
+  "independent_state": {
+    "result": "PASS",
+    "checkpoints": 36,
+    "by_stage": {
+      "BC": 20,
+      "BD": 2,
+      "BE": 14
+    },
+    "commands": 8327,
+    "draws": 2246,
+    "status": {
+      "BLOCKED": 1,
+      "CLOSED": 10,
+      "OS_COMPLETE": 9,
+      "RUNNING": 2,
+      "SHORT_COMPLETE": 11,
+      "TERMINAL": 3
+    }
+  },
+  "independent_outcome": {
+    "result": "PASS",
+    "boundaries": 146,
+    "unresolved": 1
+  },
+  "bg_probes": {
+    "result": "PASS",
+    "checkpoints": 4,
+    "commands": 49
+  }
+}
