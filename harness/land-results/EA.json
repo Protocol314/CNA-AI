@@ -1,0 +1,51 @@
+{
+  "added_tests": [
+    "tests_land.test_entry_dates.Dates.test_clocks_do_not_alias",
+    "tests_land.test_entry_dates.Dates.test_compare_against_boolean_timeline",
+    "tests_land.test_entry_dates.Dates.test_direct",
+    "tests_land.test_entry_dates.Dates.test_disagreement",
+    "tests_land.test_entry_dates.Dates.test_duplicate_row_or_mention",
+    "tests_land.test_entry_dates.Dates.test_invalid_clock",
+    "tests_land.test_entry_dates.Dates.test_later",
+    "tests_land.test_entry_dates.Dates.test_no_date_does_not_augment",
+    "tests_land.test_entry_dates.Dates.test_no_rule_overrides",
+    "tests_land.test_entry_dates.Dates.test_paper_order",
+    "tests_land.test_entry_dates.Dates.test_prior_must_match",
+    "tests_land.test_entry_dates.Dates.test_readers_are_separate",
+    "tests_land.test_entry_dates.Dates.test_readonly",
+    "tests_land.test_entry_dates.Dates.test_two_same_readings_against_index",
+    "tests_land.test_entry_dates.Dates.test_two_sources",
+    "tests_land.test_entry_dates.Dates.test_wrong_event",
+    "tests_land.test_entry_dates.Dates.test_wrong_scope"
+  ],
+  "files": {
+    "harness/land_entry_dates.py": "a42b1f2a3f8ee0312aa6f65b0c80dcd91e7d4c1b5ac015bce8138fa46345d900",
+    "harness/land_local_check.py": "499decbefdb616ea477e21e551579d866885ad2d080be481fabe11a37c753534",
+    "land/REVIEW.md": "5c6f0d4287148d7d7ca6f9a7e977be7b923407c8b4468dbd11566a620a85b575",
+    "land/entry_dates.py": "a29d4006fbf611155f4c2529c32cb1d81a96f74765ef5ba9fd1ec65823a7ca66",
+    "tests_land/test_entry_dates.py": "e85980b1fa52b3d63e6a109246163d851006773727f85e7f6bd6c446e65a3048"
+  },
+  "local": {
+    "activated": 0,
+    "anchor": "5acef761a7a8ae0683764717581bae76863741b4fee815656869baa0f805c5b4",
+    "compared": 2331,
+    "controls": 7,
+    "different": 22,
+    "direct": 7,
+    "earlier": 1,
+    "later": 6,
+    "pending": 2,
+    "reviewed": 9,
+    "strict_grants": 0
+  },
+  "passing": 2175,
+  "previous": "7aae5a512319fc6187f4172191ad71272617ba87f791ed6289c9f6e3216bda9c",
+  "refs": "§§4.42·4.43·4.45·20.11~13, D05·AX·DZ",
+  "result": "양측 개체 9개를 독립 판독했다. 직접 지정 7개는 증원표를 기준으로 1개가 빨라지고 6개가 늦어졌다. 2,331개 부대별 작전 단계 중 22개의 시점 판정이 달라진다. DZ의 후속 비교 대상 1개를 별개로 확정했다. 근거를 하나씩 뺀 비교 7건도 통과했다.",
+  "review": "모듈 부재와 검토 중 날짜 목록 공유를 재현했다. 독립 검산 5,108건을 대조하고 출력 날짜를 필드별로 분리했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-EA",
+  "strict": "BLOCKED",
+  "title": "증원표 직접 도착과 개별 일자 미정의 분리",
+  "unresolved": "개별 사건이 없는 2개는 상급 부대의 범위와 표식 교체 조건으로 분리한다. 투입일 및 정식 승인과 구별한다."
+}

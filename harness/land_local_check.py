@@ -97,6 +97,7 @@ _MODULES = (
     "deployment_search",
     "first_line",
     "entry_identity",
+    "entry_dates",
 )
 
 
