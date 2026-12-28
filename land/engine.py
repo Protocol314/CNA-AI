@@ -52,6 +52,7 @@ from . import opening_depots
 from . import opening_lift
 from . import opening_march
 from . import short_column
+from . import short_training
 from .kernel import Session, canonical, digest, replay, require, token
 
 _COMPONENTS = (calendar, column, convoys, custody, deployment, encounter, fleet, initial,
@@ -62,6 +63,7 @@ _LINKED = (operations, recommission, campaign, short_game)
 _REGISTRY = MappingProxyType({x.name:x for x in _COMPONENTS+_LINKED})
 require(len(_REGISTRY) == len(_COMPONENTS)+len(_LINKED), "DUPLICATE_COMPONENT")
 _REVIEW_GROUP = (
+    short_training,
     short_column,
     opening_march,
     opening_lift,
@@ -230,6 +232,8 @@ class Engine:
             return Disposition("OPENING_MARCH_REVIEW",self.state["status"])
         if self._domain is short_column:
             return Disposition("SHORT_COLUMN_REVIEW",self.state["phase"])
+        if self._domain is short_training:
+            return Disposition("SHORT_TRAINING_REVIEW",self.state["phase"])
         return assess(self._domain.name,self.state)
 
     def observe(self, actor):

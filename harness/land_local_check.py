@@ -121,6 +121,7 @@ _MODULES = (
     "short_placement",
     "short_column",
     "short_objectives",
+    "short_training",
 )
 
 

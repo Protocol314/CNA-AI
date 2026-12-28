@@ -1,0 +1,52 @@
+{
+  "added_tests": [
+    "tests_land.test_short_training.Class.test_capacity_at_arrival",
+    "tests_land.test_short_training.Class.test_inconsistent_cohort",
+    "tests_land.test_short_training.Class.test_late_credit_and_one_actor",
+    "tests_land.test_short_training.Class.test_location_and_tariff",
+    "tests_land.test_short_training.Class.test_morale_ceiling",
+    "tests_land.test_short_training.Class.test_no_prepayment",
+    "tests_land.test_short_training.Class.test_not_early_or_twice",
+    "tests_land.test_short_training.Class.test_only_replay_between_portions",
+    "tests_land.test_short_training.Class.test_parents",
+    "tests_land.test_short_training.Class.test_printed_rating_can_be_negative",
+    "tests_land.test_short_training.Class.test_private_plan_and_seal",
+    "tests_land.test_short_training.Class.test_remote",
+    "tests_land.test_short_training.Class.test_stationary",
+    "tests_land.test_short_training.Class.test_study_independent_of_other_moves",
+    "tests_land.test_short_training.Class.test_threshold",
+    "tests_land.test_short_training.Class.test_visibility"
+  ],
+  "files": {
+    "harness/land_local_check.py": "96374644d3898a823791eba93004889e7482b686a38bb97e322a15eaf647706f",
+    "harness/land_short_training.py": "88b681a0e51ab93a42d00b91d2464306a3acfe420679cb141884d1471a919cad",
+    "land/REVIEW.md": "c12e70cc4372cb0269f02dd17aeeaeb7bb424229189f829084b73fdacd210f38",
+    "land/engine.py": "e70fe4eb8de7f27ef6108756e1cc8657ce7075ed674ab8fff1238a1648bca89a",
+    "land/short_training.py": "5a1866c4aad2e66b448f03dea7a1b2b4b31882d4ead23a427abc45e1eeb47e20",
+    "tests_land/test_short_training.py": "9f76208fc66855c3a542672696f07de9a3a01fd88129594ca4950f06b605345c"
+  },
+  "local": {
+    "activated": 0,
+    "anchor": "e3aee02c1b30968ce15af2b738f7cc1d36a96b79bd2caf809457565c530dae0b",
+    "cases": 8,
+    "classes": 72,
+    "draws": 408,
+    "graduates": 0,
+    "improvements": 12,
+    "instructed": 4,
+    "orders": 1276,
+    "strict_grants": 0,
+    "tutors": 2,
+    "waits": 72
+  },
+  "passing": 2651,
+  "previous": "f20617e72c1e08074965d7afc61875f4ac34c2d14356b44d0b08b33deef65eb5",
+  "refs": "§§4.46·5.2·9·17.31~36·60.22·60.41, ADR EY-01, DD·DW·EQ·EV·EW",
+  "result": "EW 8건에서 학생 10개체를 한 과정으로 검증했다. 4건은 같은 칸의 실물 교관 후보 2개체를 나누어 기용해 유효 훈련 72회와 사기 상승 12회를 기록했다. 나머지 4건은 72회 대기했다. 총 1,276명령, 수료 0건이다. 훈련 명령을 제외하면 기존 명령·난수·종점이 모두 일치했다.",
+  "review": "신규 모듈 부재와 감편 대대가 있는 도시를 거절하던 오류를 거쳐 적재와 자격을 분리했다. 독립 검토의 합성 변형 32건과 기본 사기의 부호를 확인했다. 시간 한도로 미완료였던 6구간 조합을 별도 실행해 64종·384개 구간을 전수 검산했다.",
+  "scope": "DEV-LAND",
+  "stage": "P2-EY",
+  "strict": "BLOCKED",
+  "title": "개전 훈련 사단과 실제 교관, 이동·증원·작전 마감의 연속 검증",
+  "unresolved": "타 병과 교관과 감편 우선순위, CP 지출·중단 후 누적과 다른 전선은 보류한다. 훈련 효과는 이 경로에서만 인정하며 실제 승리나 정식 승인으로 계수하지 않는다."
+}
